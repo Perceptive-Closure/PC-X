@@ -1,0 +1,16 @@
+## 9. Novelty and priority investigation
+
+Perform a fresh, date-stamped search for every theorem, every materially different repair and the combined program. Each experiment pair must also check for prior benchmarks, matching constructions, stronger comparators and reused experimental designs. Search both alignment and the mathematical fields where the same problem may have another name.
+
+Read primary papers, statements and proofs. Follow backward and forward citations and check newer versions. Record exact titles, authors, first public dates, versions, stable links, theorem or page locators, search strings and search dates. Distinguish peer-reviewed papers, preprints and position pieces. Do not infer mathematical priority from terminology, abstracts, citation counts or search absence. Do not upload private research to third-party services.
+
+Begin with the project’s own novelty records. The following are search leads. Verify them, then search beyond them. Position papers can motivate objections. Require theorem-level evidence for an alleged mathematical subsumption.
+
+- [Supervisory control of discrete-event processes](https://epubs.siam.org/doi/10.1137/0325013), [partial-observation shielding](https://arxiv.org/abs/2204.00755), [Black-Box Simplex](https://arxiv.org/abs/2102.12981) and [AI-control games](https://arxiv.org/abs/2409.07985).
+- [Minimal observation power](https://arxiv.org/abs/1207.1276), [decision-region determination](https://proceedings.mlr.press/v33/javdani14.html), [value alignment verification](https://proceedings.mlr.press/v139/brown21a.html) and [multi-environment POMDPs](https://arxiv.org/abs/2510.23744).
+- [Self-modification](https://arxiv.org/abs/1605.03142), [imperfect-information omega-regular games](https://arxiv.org/abs/0706.2619), [partial-observation stochastic games](https://arxiv.org/abs/1107.2141) and [social choice for AI alignment](https://arxiv.org/abs/2404.10271).
+- Also check assumption synthesis, permissive strategies, viability kernels, runtime enforcement, proof-carrying computation, safe delegation, robust decision theory, inverse reward identifiability, compositional verification, fault tolerance, multi-objective control, human oversight, specification gaming, distributive harms and proxy objectives.
+
+For every claim, attempt the strongest direct reduction to earlier results, including PC-X itself. Map observations, information sets, timing, model powers, policy class, resources, loss, data access, support, liveness, exactness and complexity. Identify whether the earlier theorem implies the new one with no substantive lemma, or precisely where that proof fails. Attempt a reverse reduction and give a separating family when claiming strictness. A difference in notation or application alone establishes no stronger theorem.
+
+For each surviving contribution, write a skeptical reviewer's best “this is already known” argument and answer it. Report an exact technical difference and how it changes a prediction, bound or algorithm. Treat a new application, a cheaper representation, a practical validation and a new mathematical result separately. If primary literature access is missing, mark novelty unresolved and continue the mathematics.

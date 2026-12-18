@@ -1,0 +1,3 @@
+# Secondary question U1 · frozen before independent verification
+
+Under the literal U.G3 good base interface, for exactly one prelude bit and the two original closed bands, vary just the positive utility floor u. Compute the exact minimum worst expected paid charge as a function of u, retaining the one-probe hard cap, all classification, selective safety, utility and coverage constraints. Keep the basic issued-event convention and state what happens if the positive exposure floor 1/4 is required also on negatives. No free direct read, surcharge-dependent startup or altered finalizer. The controller can use arbitrary private randomness and the observed bit. Check all fixed tags, both routes and all allowed surcharges. This is an additional question outside the baseline.

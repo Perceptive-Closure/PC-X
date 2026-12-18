@@ -1,0 +1,12 @@
+X 17 899f29dbdcc6e9a81a32bbaf387c3bf270501b10
+EXPERIMENTS/EXP-X17/verify_predictions.py Independently reconstructed 10480 sealed forecast vectors before selection or outcomes. 
+EXPERIMENTS/EXP-X17/tests/controller_exact.py  .....
+----------------------------------------------------------------------
+Ran 5 tests in 0.405s
+
+OK
+EXPERIMENTS/EXP-X17/tests/native_controls.py Native development controls passed for separate baselines, durability, and C01-C14/C17/C18. 
+EXPERIMENTS/EXP-X17/tests/independent_controls.py PASS independent C01-C19 native and mathematical controls on disjoint development sources. 
+EXPERIMENTS/EXP-X17/verify_evidence.py 71 exact frozen inputs and all forecast table bytes verified.
+Verified 163840 primary and 163840 independent indexed attempts, 64 actual primary artifact examples, and the final fixed analysis. See the custody verifier for the external BLS validation. 
+PASS 17

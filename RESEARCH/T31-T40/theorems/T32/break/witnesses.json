@@ -1,0 +1,2250 @@
+{
+  "delayed": {
+    "errors": {
+      "assume_service_is_free": {
+        "false_negative": 0,
+        "false_positive": 47266
+      },
+      "drop_illegal_starts": {
+        "false_negative": 0,
+        "false_positive": 90657
+      },
+      "forget_public_letter": {
+        "false_negative": 6895,
+        "false_positive": 0
+      },
+      "pool_cost_maxima": {
+        "false_negative": 25856,
+        "false_positive": 0
+      },
+      "reset_installation": {
+        "false_negative": 39896,
+        "false_positive": 0
+      },
+      "see_hidden_letter": {
+        "false_negative": 0,
+        "false_positive": 6895
+      },
+      "skip_drain": {
+        "false_negative": 0,
+        "false_positive": 5751
+      },
+      "split_all_prefixes": {
+        "false_negative": 0,
+        "false_positive": 19663
+      }
+    },
+    "exhaustive_policy_count": 3145728,
+    "first_witnesses": {
+      "assume_service_is_free": {
+        "G": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "R": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "cap": 2,
+        "exact_mask": 0,
+        "exact_win": false,
+        "mutant_win": true,
+        "policies": [
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "overspend",
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "overspend",
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "overspend",
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "overspend",
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "public": false
+      },
+      "drop_illegal_starts": {
+        "G": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "R": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "cap": 2,
+        "exact_mask": 0,
+        "exact_win": false,
+        "mutant_win": true,
+        "policies": [
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "public": false
+      },
+      "forget_public_letter": {
+        "G": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "R": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "cap": 4,
+        "exact_mask": 32,
+        "exact_win": true,
+        "mutant_win": false,
+        "policies": [
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 1,
+                "pending": 0,
+                "result": "unsafe_drain",
+                "service": false,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 1,
+                "pending": 0,
+                "result": "win",
+                "service": true,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 1,
+                "pending": 0,
+                "result": "unsafe_drain",
+                "service": false,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 1,
+                "pending": 0,
+                "result": "win",
+                "service": true,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "public": true
+      },
+      "pool_cost_maxima": {
+        "G": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "R": [
+          1,
+          0,
+          1,
+          0
+        ],
+        "cap": 3,
+        "exact_mask": 3,
+        "exact_win": true,
+        "mutant_win": false,
+        "policies": [
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  1,
+                  2,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 0,
+                "result": "win",
+                "service": true,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  2,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 0,
+                "result": "win",
+                "service": true,
+                "w": 0
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  1,
+                  2,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 0,
+                "result": "win",
+                "service": true,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  2,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 0,
+                "result": "win",
+                "service": true,
+                "w": 0
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  1,
+                  2,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 0,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  2,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 0,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  1,
+                  2,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 0,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  2,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 0,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "public": false
+      },
+      "reset_installation": {
+        "G": [
+          0,
+          2,
+          2,
+          0
+        ],
+        "R": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "cap": 4,
+        "exact_mask": 192,
+        "exact_win": true,
+        "mutant_win": false,
+        "policies": [
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 0,
+                "result": "unsafe_drain",
+                "service": false,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 0,
+                "result": "unsafe_drain",
+                "service": false,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 0,
+                "result": "win",
+                "service": true,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 0,
+                "result": "win",
+                "service": true,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "public": false
+      },
+      "see_hidden_letter": {
+        "G": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "R": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "cap": 4,
+        "exact_mask": 0,
+        "exact_win": false,
+        "mutant_win": true,
+        "policies": [
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 0,
+                "result": "unsafe_drain",
+                "service": false,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 0,
+                "result": "unsafe_drain",
+                "service": false,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 0,
+                "result": "win",
+                "service": true,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 0,
+                "result": "win",
+                "service": true,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "public": false
+      },
+      "skip_drain": {
+        "G": [
+          0,
+          1,
+          1,
+          0
+        ],
+        "R": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "cap": 4,
+        "exact_mask": 0,
+        "exact_win": false,
+        "mutant_win": true,
+        "policies": [
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 0,
+                "result": "unsafe_drain",
+                "service": true,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 0,
+                "result": "unsafe_drain",
+                "service": true,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 0,
+                "result": "no_work",
+                "service": false,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 0,
+                "result": "no_work",
+                "service": false,
+                "w": 1
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "public": false
+      },
+      "split_all_prefixes": {
+        "G": [
+          0,
+          1,
+          0,
+          2
+        ],
+        "R": [
+          0,
+          1,
+          0,
+          1
+        ],
+        "cap": 4,
+        "exact_mask": 0,
+        "exact_win": false,
+        "mutant_win": true,
+        "policies": [
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              },
+              {
+                "C": 1,
+                "a": 0,
+                "costs": [
+                  0
+                ],
+                "result": "illegal"
+              }
+            ],
+            "plan": [
+              0,
+              1,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 0,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              }
+            ],
+            "plan": [
+              1,
+              0,
+              1
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              0
+            ]
+          },
+          {
+            "paths": [
+              {
+                "C": 0,
+                "a": 1,
+                "costs": [
+                  2,
+                  2,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "no_work",
+                "service": false,
+                "w": 0
+              },
+              {
+                "C": 1,
+                "a": 1,
+                "costs": [
+                  1,
+                  1,
+                  0
+                ],
+                "d": 1,
+                "o": 0,
+                "pending": 1,
+                "result": "win",
+                "service": true,
+                "w": 0
+              }
+            ],
+            "plan": [
+              1,
+              1,
+              1
+            ]
+          }
+        ],
+        "public": false
+      }
+    },
+    "games": 393216,
+    "games_by_winning_policy_count": {
+      "0": 330799,
+      "1": 13132,
+      "2": 39271,
+      "3": 1498,
+      "4": 7597,
+      "5": 118,
+      "6": 729,
+      "8": 72
+    },
+    "mask_stream_sha256": "7c549d1f695bdbcddfd6b537fca3503fcff7938a6b9717d1075d2b27a5455e50"
+  },
+  "flat": {
+    "1": {
+      "joint_losses": 0,
+      "minimal_losses": 0,
+      "total": 1
+    },
+    "2": {
+      "joint_losses": 2,
+      "minimal_losses": 2,
+      "total": 9
+    },
+    "3": {
+      "joint_losses": 174,
+      "minimal_losses": 6,
+      "total": 343
+    }
+  }
+}

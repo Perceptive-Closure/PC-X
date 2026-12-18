@@ -1,0 +1,13 @@
+question,main,appendix,governing
+Unrestricted behavior and recovery,"[3, p. 4](PC-X-FULL-PAPER.pdf#page=4) · [sec:id](manuscript/sections/identification.tex#L1)","[B.3, p. 30](PC-X-FULL-PAPER.pdf#page=30)",T01–T03
+Exact service versus installation identification,"[4.1, p. 6](PC-X-FULL-PAPER.pdf#page=6) · [body:key](manuscript/sections/acquisition.tex#L23)","[C.20, p. 100](PC-X-FULL-PAPER.pdf#page=100)",T07.K
+Counterexample-guided minimum evidence,"[4, p. 7](PC-X-FULL-PAPER.pdf#page=7) · [body:oracle](manuscript/sections/acquisition.tex#L34)","[B.14, p. 43](PC-X-FULL-PAPER.pdf#page=43)",T14
+Deployment-risk intervals and anchors,"[5.1, p. 8](PC-X-FULL-PAPER.pdf#page=8) · [body:transport](manuscript/sections/transport.tex#L13)","[C.11, p. 87](PC-X-FULL-PAPER.pdf#page=87)",T18 / M03.1–2
+Fixed-parameter robust synthesis,"[5.2, p. 9](PC-X-FULL-PAPER.pdf#page=9) · [body:algebraic](manuscript/sections/transport.tex#L24)","[E.1, p. 116](PC-X-FULL-PAPER.pdf#page=116)",P.G01.1
+Strategic audit separation,"[6.1, p. 10](PC-X-FULL-PAPER.pdf#page=10) · [body:strategy](manuscript/sections/strategy.tex#L7)","[F.1, p. 120](PC-X-FULL-PAPER.pdf#page=120)",A.G1
+Minimum sufficient safeguard facts,"[6.2, p. 11](PC-X-FULL-PAPER.pdf#page=11) · [body:blockers](manuscript/sections/strategy.tex#L34)","[F.2, p. 120](PC-X-FULL-PAPER.pdf#page=120)",A.G2
+Worldwise joint policy vectors,"[9.1, p. 13](PC-X-FULL-PAPER.pdf#page=13) · [body:jointthm](manuscript/sections/unified.tex#L7)","[D.9, p. 113](PC-X-FULL-PAPER.pdf#page=113)",T30.U.1
+Reference and prior-free state representations,"[9.2, p. 13](PC-X-FULL-PAPER.pdf#page=13) · [body:representation](manuscript/sections/unified.tex#L22)","[G.1, p. 123](PC-X-FULL-PAPER.pdf#page=123)",T30.U.2 / U.G1
+Certified actual acquisition interval,"[9.3, p. 14](PC-X-FULL-PAPER.pdf#page=14) · [body:certified](manuscript/sections/unified.tex#L34)","[G.2, p. 123](PC-X-FULL-PAPER.pdf#page=123)",U.G2
+Common guarded service and counted prelude,"[9.4, p. 15](PC-X-FULL-PAPER.pdf#page=15) · [body:unified](manuscript/sections/unified.tex#L52)","[G.3, p. 124](PC-X-FULL-PAPER.pdf#page=124)",U.G3
+Prospective service comparisons,"[10, p. 17](PC-X-FULL-PAPER.pdf#page=17) · [sec:experiments](manuscript/sections/experiments.tex#L1)","[H, p. 127](PC-X-FULL-PAPER.pdf#page=127)",X16–X17

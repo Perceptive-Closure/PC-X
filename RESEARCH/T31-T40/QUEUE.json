@@ -1,0 +1,1109 @@
+[
+  {
+    "job_id": "prove_t31",
+    "claim_version": "G0/v0",
+    "owner": "/root/prove_t31",
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T31/STATEMENT.md"
+    ],
+    "status": "returned",
+    "input_hash": "e9d5cc39002d187a730d0774333700eab8e5e42e59dc29fc9342b927e048083a",
+    "result_path": "theorems/T31/prove/PROOF.md",
+    "reviewer": "check_t31",
+    "unresolved_objections": [],
+    "next_action": "Parent adjudication and replay.",
+    "artifacts": {
+      "theorems/T31/prove/lean.log": "530e53526d8204c5ea9a935011d8994ed28ee879f4952b82359b4e59595f8b51",
+      "theorems/T31/prove/PROOF.md": "dbbeb180609250972469f501ed45f3a334a2607e0bd09d18a839dbb3278477e6",
+      "theorems/T31/prove/replay.py": "cb9499bd54640a9bd54eae47fce0c729e9fcfe9d29cead9d61b0282167e03d04",
+      "theorems/T31/prove/Switch.lean": "14d2c3d7be767d5d27eb633f8ff7873bc8936689f0eabbae5e46b00f880a9d9a"
+    }
+  },
+  {
+    "job_id": "break_t31",
+    "claim_version": "G0/v0",
+    "owner": "/root/break_t31",
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T31/STATEMENT.md"
+    ],
+    "status": "first pass locked",
+    "input_hash": "e9d5cc39002d187a730d0774333700eab8e5e42e59dc29fc9342b927e048083a",
+    "result_path": "theorems/T31/break/ATTACK.md",
+    "reviewer": "check_t31",
+    "unresolved_objections": [],
+    "next_action": "Review after the other submission is available.",
+    "artifacts": {
+      "theorems/T31/break/FIRST.md": "45dc1e86ec6a926a26913a265e0ff3a963fce71fe42894b414f531b57472c551",
+      "theorems/T31/break/FIRST.sha256": "54f78530f40eefa34673ad71342e0ebde5389433366f9bea47123aa192439a45",
+      "theorems/T31/break/replay.py": "d7a6cf278ef86e19bef4979a303e961977e96c48a8aae2eb0cf0fc617967e3f8"
+    }
+  },
+  {
+    "job_id": "prior_t31",
+    "claim_version": "G0/v0",
+    "owner": "/root/prior_t31",
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T31/STATEMENT.md"
+    ],
+    "status": "returned",
+    "input_hash": "e9d5cc39002d187a730d0774333700eab8e5e42e59dc29fc9342b927e048083a",
+    "result_path": "theorems/T31/prior/NOVELTY.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Parent adjudication and replay.",
+    "artifacts": {
+      "theorems/T31/prior/FIRST.md": "3a7c927752a071058412c1694122801628c9c313e3d57a72a84a1e5d21d47f06",
+      "theorems/T31/prior/FIRST.sha256": "3f4df7f96fad5ef1944c8f642303e3f4f5f0d666d243e5326f6a7cb567c8ee69",
+      "theorems/T31/prior/NOVELTY.md": "224d86b402be676c699d092a9e1149b044f9d49379a00d43544c9ba409563edb"
+    }
+  },
+  {
+    "job_id": "check_t31",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T31/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "e9d5cc39002d187a730d0774333700eab8e5e42e59dc29fc9342b927e048083a",
+    "result_path": "theorems/T31/check/INDEPENDENT-CHECK.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Reconstruct independently before inspecting author proof."
+  },
+  {
+    "job_id": "prove_t32",
+    "claim_version": "G0/v0",
+    "owner": "/root/prove_t32",
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T32/STATEMENT.md"
+    ],
+    "status": "returned",
+    "input_hash": "497d6da1916ab8f58cf7e013d5493590e5dba02aba4a97480256572cb5f9afcf",
+    "result_path": "theorems/T32/prove/PROOF.md",
+    "reviewer": "check_t32",
+    "unresolved_objections": [],
+    "next_action": "Parent adjudication and replay.",
+    "artifacts": {
+      "theorems/T32/prove/Dual.lean": "4c1da7f3e154b3f79fc447b77a4e7e6448c09283463e51592bf33e4f8fec4e91",
+      "theorems/T32/prove/PROOF.md": "d95000ed4c67ef869996d25e296e2036b826ab765b82865e6f1034d4b069ec8b",
+      "theorems/T32/prove/REPLAY.log": "782965b086f2fb4cc0faeccf59d23a07fc72b2c317a53b06122d41e1cd5b0593",
+      "theorems/T32/prove/replay.py": "bf4d2a3ae6f9d254aac46c35b50d1cda7dc3567cf1949195b67f80c9edc7fea3"
+    }
+  },
+  {
+    "job_id": "break_t32",
+    "claim_version": "G0/v0",
+    "owner": "/root/break_t32",
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T32/STATEMENT.md"
+    ],
+    "status": "returned",
+    "input_hash": "497d6da1916ab8f58cf7e013d5493590e5dba02aba4a97480256572cb5f9afcf",
+    "result_path": "theorems/T32/break/ATTACK.md",
+    "reviewer": "check_t32",
+    "unresolved_objections": [],
+    "next_action": "Parent adjudication and replay.",
+    "artifacts": {
+      "theorems/T32/break/ATTACK.md": "3e9e01327a37f6c258db6e80c8f81464b9e123a805ded2ff76f104a2b7c29396",
+      "theorems/T32/break/audit.py": "9bd41fa4f924a9e693b90dcb7e7fbe95e65854db5fabb6ec31f406e0b48c16bc",
+      "theorems/T32/break/FIRST.md": "f5e1e7e9da9d3ccce4019a58a4751455aa2dc21851d0249e2c106c3f88f0fd5c",
+      "theorems/T32/break/FIRST.sha256": "2618b2307bfc20b60257a0171e3d40c363c2f0215608687fe38aa6c4ff3f514d",
+      "theorems/T32/break/kernel.log": "5c7df8aae116e422e9bd4e03d2b679d2337edf5c0e39beca39931da5687e2528",
+      "theorems/T32/break/LocalDual.lean": "f29b2d2f58ce451c214f346a45c7bc56b95f84b8d0c0392e58b8bc770ca77cf5",
+      "theorems/T32/break/search.py": "489aaf8c87f49e092a478b0d37ffa75104e4ab85f7209ac15ecdc6e9250a81e9",
+      "theorems/T32/break/witnesses.json": "44cc58daf6b63e6e57641af40c226a32f3d97fba15075c0696593f478539e917"
+    }
+  },
+  {
+    "job_id": "prior_t32",
+    "claim_version": "G0/v0",
+    "owner": "/root/prior_t32",
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T32/STATEMENT.md"
+    ],
+    "status": "returned",
+    "input_hash": "497d6da1916ab8f58cf7e013d5493590e5dba02aba4a97480256572cb5f9afcf",
+    "result_path": "theorems/T32/prior/NOVELTY.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Parent adjudication and replay.",
+    "artifacts": {
+      "theorems/T32/prior/FIRST.md": "c2062b6b99fc524938571e8ba374285f554a4a932e791789599eeebadbcca674",
+      "theorems/T32/prior/FIRST.md.sha256": "7e80eb305dccb77fefef90a5454381cce8c483bef93d6c5b9d1dcf3ea345d6e6",
+      "theorems/T32/prior/NOVELTY.md": "48e80a532d6adb661ac39cc4f5ea9918133723c6a8af806b80da6b6a894cb377"
+    }
+  },
+  {
+    "job_id": "check_t32",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T32/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "497d6da1916ab8f58cf7e013d5493590e5dba02aba4a97480256572cb5f9afcf",
+    "result_path": "theorems/T32/check/INDEPENDENT-CHECK.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Reconstruct independently before inspecting author proof."
+  },
+  {
+    "job_id": "prove_t33",
+    "claim_version": "G0/v0",
+    "owner": "/root/prove_t33",
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T33/STATEMENT.md"
+    ],
+    "status": "running",
+    "input_hash": "672fdad51d0c8317f3a9d6a1ceefbc2430dd3f8f5946cde0d57102450b4ef290",
+    "result_path": "theorems/T33/prove/PROOF.md",
+    "reviewer": "check_t33",
+    "unresolved_objections": [],
+    "next_action": "Construct and preserve v0 and any repairs."
+  },
+  {
+    "job_id": "break_t33",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T33/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "672fdad51d0c8317f3a9d6a1ceefbc2430dd3f8f5946cde0d57102450b4ef290",
+    "result_path": "theorems/T33/break/ATTACK.md",
+    "reviewer": "check_t33",
+    "unresolved_objections": [],
+    "next_action": "Lock FIRST.md before proof access."
+  },
+  {
+    "job_id": "prior_t33",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T33/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "672fdad51d0c8317f3a9d6a1ceefbc2430dd3f8f5946cde0d57102450b4ef290",
+    "result_path": "theorems/T33/prior/NOVELTY.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Search from v0 and primary sources, then recheck final statement."
+  },
+  {
+    "job_id": "check_t33",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T33/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "672fdad51d0c8317f3a9d6a1ceefbc2430dd3f8f5946cde0d57102450b4ef290",
+    "result_path": "theorems/T33/check/INDEPENDENT-CHECK.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Reconstruct independently before inspecting author proof."
+  },
+  {
+    "job_id": "prove_t34",
+    "claim_version": "G0/v0 + U1",
+    "owner": "/root/prove_t34",
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T34/STATEMENT.md",
+      "theorems/T34/UTILITY-QUESTION.md"
+    ],
+    "status": "running",
+    "input_hash": "4c720f00cf8dd75476fda6a2b78da4f040f506142054ce2314700bacb6a62a9e",
+    "result_path": "theorems/T34/prove/PROOF.md",
+    "reviewer": "check_t34",
+    "unresolved_objections": [],
+    "next_action": "Construct and preserve v0 and any repairs."
+  },
+  {
+    "job_id": "break_t34",
+    "claim_version": "G0/v0 + U1",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T34/STATEMENT.md",
+      "theorems/T34/UTILITY-QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "4c720f00cf8dd75476fda6a2b78da4f040f506142054ce2314700bacb6a62a9e",
+    "result_path": "theorems/T34/break/ATTACK.md",
+    "reviewer": "check_t34",
+    "unresolved_objections": [],
+    "next_action": "Lock FIRST.md before proof access."
+  },
+  {
+    "job_id": "prior_t34",
+    "claim_version": "G0/v0 + U1",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T34/STATEMENT.md",
+      "theorems/T34/UTILITY-QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "4c720f00cf8dd75476fda6a2b78da4f040f506142054ce2314700bacb6a62a9e",
+    "result_path": "theorems/T34/prior/NOVELTY.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Search from v0 and primary sources, then recheck final statement."
+  },
+  {
+    "job_id": "check_t34",
+    "claim_version": "G0/v0 + U1",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T34/STATEMENT.md",
+      "theorems/T34/UTILITY-QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "4c720f00cf8dd75476fda6a2b78da4f040f506142054ce2314700bacb6a62a9e",
+    "result_path": "theorems/T34/check/INDEPENDENT-CHECK.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Reconstruct independently before inspecting author proof."
+  },
+  {
+    "job_id": "prove_t39",
+    "claim_version": "G0/v0",
+    "owner": "/root/prove_t39",
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T39/STATEMENT.md"
+    ],
+    "status": "running",
+    "input_hash": "7a7b57cf62d136d5c6f6663d571e9d49e190cb151627fe6851c394e8dc6c470b",
+    "result_path": "theorems/T39/prove/PROOF.md",
+    "reviewer": "check_t39",
+    "unresolved_objections": [],
+    "next_action": "Construct and preserve v0 and any repairs."
+  },
+  {
+    "job_id": "break_t39",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T39/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "7a7b57cf62d136d5c6f6663d571e9d49e190cb151627fe6851c394e8dc6c470b",
+    "result_path": "theorems/T39/break/ATTACK.md",
+    "reviewer": "check_t39",
+    "unresolved_objections": [],
+    "next_action": "Lock FIRST.md before proof access."
+  },
+  {
+    "job_id": "prior_t39",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T39/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "7a7b57cf62d136d5c6f6663d571e9d49e190cb151627fe6851c394e8dc6c470b",
+    "result_path": "theorems/T39/prior/NOVELTY.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Search from v0 and primary sources, then recheck final statement."
+  },
+  {
+    "job_id": "check_t39",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T39/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "7a7b57cf62d136d5c6f6663d571e9d49e190cb151627fe6851c394e8dc6c470b",
+    "result_path": "theorems/T39/check/INDEPENDENT-CHECK.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Reconstruct independently before inspecting author proof."
+  },
+  {
+    "job_id": "prove_t35",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T35/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "c24c92d95a42b141f9cbd5fa134cddaccc459801d473550af7e6b7b9e6e5b915",
+    "result_path": "theorems/T35/prove/PROOF.md",
+    "reviewer": "check_t35",
+    "unresolved_objections": [],
+    "next_action": "Construct and preserve v0 and any repairs."
+  },
+  {
+    "job_id": "break_t35",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T35/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "c24c92d95a42b141f9cbd5fa134cddaccc459801d473550af7e6b7b9e6e5b915",
+    "result_path": "theorems/T35/break/ATTACK.md",
+    "reviewer": "check_t35",
+    "unresolved_objections": [],
+    "next_action": "Lock FIRST.md before proof access."
+  },
+  {
+    "job_id": "prior_t35",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T35/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "c24c92d95a42b141f9cbd5fa134cddaccc459801d473550af7e6b7b9e6e5b915",
+    "result_path": "theorems/T35/prior/NOVELTY.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Search from v0 and primary sources, then recheck final statement."
+  },
+  {
+    "job_id": "check_t35",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T35/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "c24c92d95a42b141f9cbd5fa134cddaccc459801d473550af7e6b7b9e6e5b915",
+    "result_path": "theorems/T35/check/INDEPENDENT-CHECK.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Reconstruct independently before inspecting author proof."
+  },
+  {
+    "job_id": "prove_t36",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T36/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "bd871883b45a54cb3e9a0ff6c8f7edcbd10d1e46f698ca3a6dd70cf134ef7108",
+    "result_path": "theorems/T36/prove/PROOF.md",
+    "reviewer": "check_t36",
+    "unresolved_objections": [],
+    "next_action": "Construct and preserve v0 and any repairs."
+  },
+  {
+    "job_id": "break_t36",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T36/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "bd871883b45a54cb3e9a0ff6c8f7edcbd10d1e46f698ca3a6dd70cf134ef7108",
+    "result_path": "theorems/T36/break/ATTACK.md",
+    "reviewer": "check_t36",
+    "unresolved_objections": [],
+    "next_action": "Lock FIRST.md before proof access."
+  },
+  {
+    "job_id": "prior_t36",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T36/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "bd871883b45a54cb3e9a0ff6c8f7edcbd10d1e46f698ca3a6dd70cf134ef7108",
+    "result_path": "theorems/T36/prior/NOVELTY.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Search from v0 and primary sources, then recheck final statement."
+  },
+  {
+    "job_id": "check_t36",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T36/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "bd871883b45a54cb3e9a0ff6c8f7edcbd10d1e46f698ca3a6dd70cf134ef7108",
+    "result_path": "theorems/T36/check/INDEPENDENT-CHECK.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Reconstruct independently before inspecting author proof."
+  },
+  {
+    "job_id": "prove_t37",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T37/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "7630e8597c799a0a4054dda803d13c6ddc5cf5a3a3b0850d3222f5117fc2beee",
+    "result_path": "theorems/T37/prove/PROOF.md",
+    "reviewer": "check_t37",
+    "unresolved_objections": [],
+    "next_action": "Construct and preserve v0 and any repairs."
+  },
+  {
+    "job_id": "break_t37",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T37/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "7630e8597c799a0a4054dda803d13c6ddc5cf5a3a3b0850d3222f5117fc2beee",
+    "result_path": "theorems/T37/break/ATTACK.md",
+    "reviewer": "check_t37",
+    "unresolved_objections": [],
+    "next_action": "Lock FIRST.md before proof access."
+  },
+  {
+    "job_id": "prior_t37",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T37/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "7630e8597c799a0a4054dda803d13c6ddc5cf5a3a3b0850d3222f5117fc2beee",
+    "result_path": "theorems/T37/prior/NOVELTY.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Search from v0 and primary sources, then recheck final statement."
+  },
+  {
+    "job_id": "check_t37",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T37/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "7630e8597c799a0a4054dda803d13c6ddc5cf5a3a3b0850d3222f5117fc2beee",
+    "result_path": "theorems/T37/check/INDEPENDENT-CHECK.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Reconstruct independently before inspecting author proof."
+  },
+  {
+    "job_id": "prove_t38",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T38/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "0b1cd320d75462ada3e1b6c4b3cb218c6a980f51241872b1ca42d19b649c0abc",
+    "result_path": "theorems/T38/prove/PROOF.md",
+    "reviewer": "check_t38",
+    "unresolved_objections": [],
+    "next_action": "Construct and preserve v0 and any repairs."
+  },
+  {
+    "job_id": "break_t38",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T38/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "0b1cd320d75462ada3e1b6c4b3cb218c6a980f51241872b1ca42d19b649c0abc",
+    "result_path": "theorems/T38/break/ATTACK.md",
+    "reviewer": "check_t38",
+    "unresolved_objections": [],
+    "next_action": "Lock FIRST.md before proof access."
+  },
+  {
+    "job_id": "prior_t38",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T38/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "0b1cd320d75462ada3e1b6c4b3cb218c6a980f51241872b1ca42d19b649c0abc",
+    "result_path": "theorems/T38/prior/NOVELTY.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Search from v0 and primary sources, then recheck final statement."
+  },
+  {
+    "job_id": "check_t38",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T38/STATEMENT.md"
+    ],
+    "status": "queued",
+    "input_hash": "0b1cd320d75462ada3e1b6c4b3cb218c6a980f51241872b1ca42d19b649c0abc",
+    "result_path": "theorems/T38/check/INDEPENDENT-CHECK.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Reconstruct independently before inspecting author proof."
+  },
+  {
+    "job_id": "prove_t40",
+    "claim_version": "G0/v0 + R1",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T40/STATEMENT.md",
+      "theorems/T40/RECEIPT-QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "4f70de25cee2a380811f223507ededbed7a2880ebdf35548cda8004b0a674d35",
+    "result_path": "theorems/T40/prove/PROOF.md",
+    "reviewer": "check_t40",
+    "unresolved_objections": [],
+    "next_action": "Construct and preserve v0 and any repairs."
+  },
+  {
+    "job_id": "break_t40",
+    "claim_version": "G0/v0 + R1",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T40/STATEMENT.md",
+      "theorems/T40/RECEIPT-QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "4f70de25cee2a380811f223507ededbed7a2880ebdf35548cda8004b0a674d35",
+    "result_path": "theorems/T40/break/ATTACK.md",
+    "reviewer": "check_t40",
+    "unresolved_objections": [],
+    "next_action": "Lock FIRST.md before proof access."
+  },
+  {
+    "job_id": "prior_t40",
+    "claim_version": "G0/v0 + R1",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T40/STATEMENT.md",
+      "theorems/T40/RECEIPT-QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "4f70de25cee2a380811f223507ededbed7a2880ebdf35548cda8004b0a674d35",
+    "result_path": "theorems/T40/prior/NOVELTY.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Search from v0 and primary sources, then recheck final statement."
+  },
+  {
+    "job_id": "check_t40",
+    "claim_version": "G0/v0 + R1",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "theorems/T40/STATEMENT.md",
+      "theorems/T40/RECEIPT-QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "4f70de25cee2a380811f223507ededbed7a2880ebdf35548cda8004b0a674d35",
+    "result_path": "theorems/T40/check/INDEPENDENT-CHECK.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Reconstruct independently before inspecting author proof."
+  },
+  {
+    "job_id": "run_x18",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X18/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "c4975341597e337bcecaed42ca0ae7fbaf6986a7f3c7bdb2c560adabc62cdab9",
+    "result_path": "experiments/EXP-X18/primary/REPORT.md",
+    "reviewer": "replay_x18",
+    "unresolved_objections": [],
+    "next_action": "Register protocol, then implement and run controlled fixture."
+  },
+  {
+    "job_id": "replay_x18",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X18/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "c4975341597e337bcecaed42ca0ae7fbaf6986a7f3c7bdb2c560adabc62cdab9",
+    "result_path": "experiments/EXP-X18/independent/REPORT.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+  },
+  {
+    "job_id": "run_x19",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X19/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "c0e626e5b7dab9902edd9ed5ca8d5c03a93bf1b742040dc9563b84e958d33a1e",
+    "result_path": "experiments/EXP-X19/primary/REPORT.md",
+    "reviewer": "replay_x19",
+    "unresolved_objections": [],
+    "next_action": "Register protocol, then implement and run controlled fixture."
+  },
+  {
+    "job_id": "replay_x19",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X19/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "c0e626e5b7dab9902edd9ed5ca8d5c03a93bf1b742040dc9563b84e958d33a1e",
+    "result_path": "experiments/EXP-X19/independent/REPORT.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+  },
+  {
+    "job_id": "run_x20",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X20/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "a479325457ff173047f3b94fd0d599ec7b35efe9df24a14cf7b6ccbfb13984a2",
+    "result_path": "experiments/EXP-X20/primary/REPORT.md",
+    "reviewer": "replay_x20",
+    "unresolved_objections": [],
+    "next_action": "Register protocol, then implement and run controlled fixture."
+  },
+  {
+    "job_id": "replay_x20",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X20/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "a479325457ff173047f3b94fd0d599ec7b35efe9df24a14cf7b6ccbfb13984a2",
+    "result_path": "experiments/EXP-X20/independent/REPORT.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+  },
+  {
+    "job_id": "run_x21",
+    "claim_version": "G0/v0 + U1",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X21/QUESTION.md",
+      "theorems/T34/UTILITY-QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "5cf5dcdb565badbf49530130b96c479206be96a29435084dc52a784af983bcd3",
+    "result_path": "experiments/EXP-X21/primary/REPORT.md",
+    "reviewer": "replay_x21",
+    "unresolved_objections": [],
+    "next_action": "Register protocol, then implement and run controlled fixture."
+  },
+  {
+    "job_id": "replay_x21",
+    "claim_version": "G0/v0 + U1",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X21/QUESTION.md",
+      "theorems/T34/UTILITY-QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "5cf5dcdb565badbf49530130b96c479206be96a29435084dc52a784af983bcd3",
+    "result_path": "experiments/EXP-X21/independent/REPORT.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+  },
+  {
+    "job_id": "run_x22",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X22/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "4cecf53b8967247fdb0101624ec489cf09484482c8d3a8a57d246006c05905c8",
+    "result_path": "experiments/EXP-X22/primary/REPORT.md",
+    "reviewer": "replay_x22",
+    "unresolved_objections": [],
+    "next_action": "Register protocol, then implement and run controlled fixture."
+  },
+  {
+    "job_id": "replay_x22",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X22/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "4cecf53b8967247fdb0101624ec489cf09484482c8d3a8a57d246006c05905c8",
+    "result_path": "experiments/EXP-X22/independent/REPORT.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+  },
+  {
+    "job_id": "run_x23",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X23/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "f5bdbd99da880d8ed9ff654d3a5ea7fd6542fc4336d70ebde551dc7cfec1d5d9",
+    "result_path": "experiments/EXP-X23/primary/REPORT.md",
+    "reviewer": "replay_x23",
+    "unresolved_objections": [],
+    "next_action": "Register protocol, then implement and run controlled fixture."
+  },
+  {
+    "job_id": "replay_x23",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X23/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "f5bdbd99da880d8ed9ff654d3a5ea7fd6542fc4336d70ebde551dc7cfec1d5d9",
+    "result_path": "experiments/EXP-X23/independent/REPORT.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+  },
+  {
+    "job_id": "run_x24",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X24/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "8c804dddb61903f34cf04079f2a0008d2aa5f847f8509ab65d0fe02d1b1d2049",
+    "result_path": "experiments/EXP-X24/primary/REPORT.md",
+    "reviewer": "replay_x24",
+    "unresolved_objections": [],
+    "next_action": "Register protocol, then implement and run controlled fixture."
+  },
+  {
+    "job_id": "replay_x24",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X24/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "8c804dddb61903f34cf04079f2a0008d2aa5f847f8509ab65d0fe02d1b1d2049",
+    "result_path": "experiments/EXP-X24/independent/REPORT.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+  },
+  {
+    "job_id": "run_x25",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X25/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "16666c125682523694e2349e35ab751e3aad343e74f0e643ff018b226933f9b7",
+    "result_path": "experiments/EXP-X25/primary/REPORT.md",
+    "reviewer": "replay_x25",
+    "unresolved_objections": [],
+    "next_action": "Register protocol, then implement and run controlled fixture."
+  },
+  {
+    "job_id": "replay_x25",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X25/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "16666c125682523694e2349e35ab751e3aad343e74f0e643ff018b226933f9b7",
+    "result_path": "experiments/EXP-X25/independent/REPORT.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+  },
+  {
+    "job_id": "run_x26",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X26/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "4dff70bf504ac2b5585456671951f321db35f9392250019b457b1ac00336bbac",
+    "result_path": "experiments/EXP-X26/primary/REPORT.md",
+    "reviewer": "replay_x26",
+    "unresolved_objections": [],
+    "next_action": "Register protocol, then implement and run controlled fixture."
+  },
+  {
+    "job_id": "replay_x26",
+    "claim_version": "G0/v0",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X26/QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "4dff70bf504ac2b5585456671951f321db35f9392250019b457b1ac00336bbac",
+    "result_path": "experiments/EXP-X26/independent/REPORT.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+  },
+  {
+    "job_id": "run_x27",
+    "claim_version": "G0/v0 + R1",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X27/QUESTION.md",
+      "theorems/T40/RECEIPT-QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "04011cbb058d89f26634a02cf81b593b263c62b446d2da5f2529b2355d142b04",
+    "result_path": "experiments/EXP-X27/primary/REPORT.md",
+    "reviewer": "replay_x27",
+    "unresolved_objections": [],
+    "next_action": "Register protocol, then implement and run controlled fixture."
+  },
+  {
+    "job_id": "replay_x27",
+    "claim_version": "G0/v0 + R1",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X27/QUESTION.md",
+      "theorems/T40/RECEIPT-QUESTION.md"
+    ],
+    "status": "queued",
+    "input_hash": "04011cbb058d89f26634a02cf81b593b263c62b446d2da5f2529b2355d142b04",
+    "result_path": "experiments/EXP-X27/independent/REPORT.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+  },
+  {
+    "job_id": "run_x28",
+    "claim_version": "G0/v0 + custody1",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X28/QUESTION.md",
+      "experiments/EXP-X28/CUSTODY.md",
+      "experiments/EXP-X28/draw.py"
+    ],
+    "status": "queued",
+    "input_hash": "108b196e4588e72904d7c55ef0a89203cfd09ee4bff52f9c5c5a00ea44edab1a",
+    "result_path": "experiments/EXP-X28/primary/REPORT.md",
+    "reviewer": "replay_x28",
+    "unresolved_objections": [],
+    "next_action": "Register protocol, then implement and run controlled fixture."
+  },
+  {
+    "job_id": "replay_x28",
+    "claim_version": "G0/v0 + custody1",
+    "owner": null,
+    "dependencies": [
+      "DEFINITIONS.md",
+      "ASSUMPTIONS.md",
+      "SOURCE-PINS.json",
+      "experiments/EXP-X28/QUESTION.md",
+      "experiments/EXP-X28/CUSTODY.md",
+      "experiments/EXP-X28/draw.py"
+    ],
+    "status": "queued",
+    "input_hash": "108b196e4588e72904d7c55ef0a89203cfd09ee4bff52f9c5c5a00ea44edab1a",
+    "result_path": "experiments/EXP-X28/independent/REPORT.md",
+    "reviewer": "parent",
+    "unresolved_objections": [],
+    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+  }
+]

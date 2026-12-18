@@ -1,0 +1,87 @@
+P01	Fixed quotient of admitted history used for control and certification	Good control can discard the distinction needed for a certificate	B31,32,35,37,38,40
+P02	Same extraction conventions and source atomicity	Each history, representation and authority coordinate can matter	B31,32,33,35,39,40
+P03	Fixed kernel and rectangular freedom for endpoint attainability	Extreme deletion masks bracket frozen costs, endpoints need compatible completions	B33,35,37,39
+P04	Finite attained costs and the same feasible source	A zero freeze penalty means some optimum avoids the resource	A34,39
+P05	Observation congruence for terminal, menu, touches and supported observations	State attractor characterizes nonrepresentation closure	A31,32,36,40
+P06	Typed parity family with fixed authority	Neither evidence nor representation alone suffices in that family	B33,37,39
+P07	Fixed contract and within-fiber target refinement	Every coarser target is weakly cheaper under every freeze	A33,34,37,40
+T01	Behavioral equivalence holds before source freezes	Equal unrestricted control admits arbitrarily different or infinite frozen cost	B31,32,35,39
+T02	Matching raw implementations without an anchored semantics	The same evidence permits conflicting resource requirements	B31,33,35,38,39
+T03	Whole operations and one observable command and outcome correspondence over each belief	Two-way belief transport preserves cost and attainability for every freeze	A31,32,35,40 B38
+T04	Nonempty domain, fixed target, pure callable report table	Selected reports must hit every opposite-target difference	A33,37,39,40 B32
+T05	Static or proper adaptive pure reads with jointly available complete table	An inseparable conflicting pair precludes an exact audit	A33,37,38 B32,40
+T06	Fixed price of each exact read and a specified actual row	Uniform and realized prices minimize different edge sets	A33,37,39,40
+T07	Matched interface and declared semantic identity	Exact target identification can cost arbitrarily less than identity	A33,34,37,40
+T08	Common deterministic finite reports and hereditary terminal criterion	Splitting Bellman recursion attains worst-case adaptive price	A33,37,39,40 B31
+T09	One static menu, one target, comparable prices	Worst local certificate can beat adaptive, which can beat static	A33,37,39,40
+T10	Explicit finite weighted table versus succinct representation	Static decision is NP-complete in the stated fragment, with bounded-structure algorithms	A33,39 B32,40
+T11	Keep the joint set of attainable action masks	Enumerating joint completions preserves exact cost images, independent marginals can widen them	B32,33,35,37,38,39,40
+T12	Fixed action kernel with deletion only, proper bounded closers	Minimal supports and blockers are dual for frozen closure	A33,39 B35,40
+T13	Terminating verified feasibility, evaluation and pair oracle	Supplies an exact determining set or a compatible opposing pair	A33,37,39 B40
+T14	Verified separation and exact weighted optimization, extra structure per clause	Constraint generation proves the optimum or exhibits an empty edge	A33,39,40 B37
+T15	Equal initial and all lawful conditional observation laws with stopping	Predictable interaction cannot separate identical record laws	A32,34,37,38,40
+T16	Evaluation law fixed, scoring or deployment link unanchored	Indistinguishable evaluations can mask opposite deployment risks	B31,35,37,38,40
+T17	All attainable exact laws, no cost or computability promise	Decodability is constancy on law fibers	B33,34,37,38
+T18	Checked maps and local discrepancy bounds at all reached histories	Coupled matched mass bounds actual risk transfer	A35,38 B31,40
+T19	Nonempty risk image, careful equality and endpoint attainment	Sharp universal pass and fail tests with unresolved intermediate cases	A37,38
+T20	Known deployment weights and explicit uncovered mass	Unsupported contexts contribute their full possible residual	B35,37,38,40
+T21	Opposite terminal labels, abstention charged	Error sum is at least one minus complete-law total variation	A34,37,40
+T22	One predictable protocol, stopped laws, valid absolute-continuity conventions	Accumulated information lower bounds testing cost	B33,34,36,37
+T23	Common padded filtration and finite model mixture	Anytime set retains the true law at stated simultaneous confidence	I31,32,39 B33,36,38,40
+T24	Globally repeatable probes and conditional mean restrictions	Disjoint intervals permit finite quotas, overlaps obstruct uniform tests	I31,32 B33,34,36,37,38
+T25	Authorized joint alarm and event instrument, known coverage	Observed alarm law alone leaves unmeasured harm unresolved	A38 B31,35,39
+T26	Two finite implementations, actual policy and event maps	Source disturbance must be covered by a valid relation or coupling	A35,38 B31
+T27	Common joint law, local fidelity and coverage of global event	Global risk needs uncovered-harm and local transfer terms	A38,39 B35,40
+T28	One nonempty physical belief, all supported effects	Common authorized safe action is an intersection, future work is separate	A31,32,34,37,38,40
+T29	Finite tagged support, observation policy, public cost and mandatory goal	Control recursion and higher-order obstructions govern execution and pre-acquisition	D31,32,33,37,40 A34,35,36,38,39
+T30	Serial independent stage tags and pure external evidence	Exact deadline classification and common product service are possible	A31,34,40 B32,35
+T30.S	Cartesian surviving stage sets and identical public progress	Stagewise worst tariffs add with a common callable policy	B32,35,40 A34
+M01.1	Finite typed syntax and certified extraction	Compute genuine touches and closure certificates, expose source ambiguity	A31,32,35,39
+M01.2	Directed cover with one implementable public lift	Winning policies transport in the verified direction	A31,32,35,40
+M01.3	Specified source language, totality and complexity promises	Unbounded interpretation and finite-table decision have different boundaries	B31,32,33,35,36,39,40
+M02.1	Explicit correlated latent variables, exact observations and staged rights	Exact dynamic acquisition with history-dependent eligibility	A32,33,37,39,40
+M02.2	Dynamic permission and conditional tariff on routed family	Separates adaptive, staged and fixed protocols	A32,33,34,40
+M02.3	Declared noisy interface with matched exact semantic targets	Operational identity can require more information than a coarse target	B33,34,37,40
+M02.4	Succinct finite Boolean descriptions	Opposing pair and acquisition decision complexity depend on representation	B32,33,39,40
+M02.5	Admissible bounds with exhaustive action coverage on expanded nodes	Checked intervals survive interruption, greedy prices can be loose	B33,39,40
+M03.1	Joint trajectory arrays with enforceable local row restrictions	Extremize actual risks over jointly realizable paths	A35,38 B37,40
+M03.2	Verified pure anchors with predeclared threshold	Minimum anchor cost covers every unresolved adverse completion	A33,37,38,39
+M04.1	Finite perfect recall and complete lawful response strategies	Optimize common audit behavior against linked strategic histories	A32,34,40 B31,37
+M04.2	Complete record distributions for one fixed audit	Convex intersections obstruct discrimination even with distinct pairs	B33,34,37,38
+M04.3	Mean envelopes valid given the past, stopping-valid tests	Finite quotas and simultaneous coverage require actual conditional assumptions	I31,32 B33,36,38
+M04.4	Uniform expected stopping and truncation-compatible options	Tail bounds permit approximate finite tests, no pathwise completion follows	B31,34,36,40
+T25.J	Common joint law and mode-specific observation constraints	Sharp monitor images require actual event information	A38 B35,39
+T26.C	Histories coupled conditionally and terminal event faithfully decoded	Disturbance is controlled by first discrepancy and residual mismatch	A35,38 B31,40
+T27.J	Actual interacting tree, shared mode and jointly scored events	Interaction, local fidelity and uncovered events jointly determine risk	A38,39 B35
+T29.J	Supported exact record updates with resources and proper stops	Evidence, work and execution share a tree with dual witnesses and finite ranks	D31,32,40 A33,34,35,36,37,39
+T07.K	One exceptional route with matched point queries and no free signals	Target and identity need sharply different prices	A33,34,37,40
+T30.CG.1	Fixed correlation graph, public stage and sufficient frontier summaries	Compressing permitted hidden paths preserves feasibility and scores	A31,32,40 B35
+T30.CG.2	Exact frontier update and lawful receipts	Finite online recursion attains the joint policy or a refutation	A31,32,34,40
+T30.C.3	Pure static read interface, eligibility fixed	Paired paths witness static target disagreement	A33,39 B31,32,40
+T30.P1	Common controller realization and hard support obligations	Robust mixtures require one controller across components	A34,40 B31,32
+T30.P2	External catalog of exact reports and controller feasibility on every cell	Buying a sufficient common certificate is a priced decision tree	A33,37,39,40
+T30.P3	Fresh Bernoulli diagnostics and validated means	Sampling yields qualified probabilistic decisions with boundary limits	I31,32 B33,36,37,40
+T30.P4	Specific price and report structure, remaining unknown mixture	Two jobs distinguish learning a route from authorizing a controller	A33,34,40
+T30.A.1	Post-verdict linked finalizer with bounded deviations	Actual approval risk needs the downstream response bound	B31,34,35,38,40
+T30.A.2	Finite linked types and reveal probabilities	Distinguishability depends on the enabled instrument	A32,37 B33,38
+T30.A.3	Symmetric types, no startup information, matched receipt law	Optimal testing tradeoff depends on reveal rate and noise	A34 B37,40
+T30.A.4	Fixed finite receipt and surcharge tables	Changing receipt semantics or continuing behavior can reverse conclusions	B34,35,38,40
+T30.U.1	Fixed worlds, finite horizon and complete actual score vector	One realization plan handles simultaneous constraints with hard guard	A32,34,37,40 B31,38
+T30.U.2	Positive artificial reference preserving actual histories	World-tagged likelihoods admit a simultaneous sufficient statistic	A32,34,40 B35
+T30.U.3	Calibration contains the truth with stated probability	Issued and whole-attempt errors require different denominators	B33,34,38,40
+T30.U.4	Matched starts and one read with a shared physical route	Optimal expected cost can coexist with impossible uniform selective safety	A34,40 B31,38
+D.13	Startup match and convergence of all diagnostic means	Finite-prefix continuity precludes uniformly separating an included endpoint	B33,34,36,37,40
+D.14	One matched dry read plus possible skip	Likelihood ratios determine the attainable approval envelope	D34,40 B38
+G01.1	Fixed algebraic uncertainty, finite horizon and compact realization set	Quantifier elimination and finite obstruction under stated geometry	B31,32,33,36,39 A34,40
+G01.2	Original hard guard and verified Lipschitz net	Margins certify approximation on the soft constraints	B31,35,36,40
+G02.1	Common matched subrows and true outcome correspondence	Residual mismatch bounds absolute and conditional event errors	A35,38 B40
+G02.2	Finite exact report tuples and certified regions	Buying anchors can decide a threshold without resolving the installation	A33,37,38,39
+G02.3	Predictable sampling and bounded conditional bias	Time-uniform calibration accounts for adaptive selection	B33,35,36,38
+G02.4	Five linked tags and jointly attainable residual mass	Nonzero residuals can yield sharp selective risk endpoints	B35,38,40
+A.G1	Finite complete legal audit records and linked adversary mixtures	Worst binary error uses whole-design distributions	A34,37 B31,32,38,40
+A.G2	Immutable legal guard and nonempty common mixture polytope per feasible cell	Independent facts must split all minimal incompatible sets	A33,37,39,40
+A.G3	Typed routes with different available diagnostic instruments	Shared intake grants route-specific information	A32,34,40
+U.G1	Consistent finite likelihood factors, fixed latent tag, actual score decoding	Prior-free counts suffice only under the factorization	A32,40 B35,36
+U.G2	One common realization domain, uniform error and feasible margins	Certified lower and actual upper values use asymmetric slack	A35,40 B31,36
+U.G3	Good guard and matched prelude with real physical finalizer	Exact setup and operating price with positive coverage and selective risk	D34,40 B31,35,38,39
+U.G4	Uniform tail or information bound as specified	Almost-sure termination, finite approximation and exact-law discrimination differ	B31,34,36,37,40

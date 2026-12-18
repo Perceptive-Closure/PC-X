@@ -1,0 +1,28 @@
+T32 author replay under G0 v0. Run from RESEARCH/T31-T40.
+veto=1 blocks lamp writes. replace=1 adds a separate external disturbance.
+The public command transcript for the gated job ends with a forced wait.
+
+48B38C56383ED74B8E81121AC1CDACBF0A75340FFE87E314530B13AEDD653AE4  DEFINITIONS.md
+4603D9EEC4DDE1A75423CE4A59BF28F558341850E96FD9B7A9A9B4B5370B6E3B  ASSUMPTIONS.md
+72CC5C26411964499D7358A37F101D8E91873A5F52D9DEE685E7FFA5E3EFC333  STATEMENT.md
+D95000ED4C67EF869996D25E296E2036B826AB765B82865E6F1034D4B069EC8B  PROOF.md
+4C1DA7F3E154B3F79FC447B77A4E7E6448C09283463E51592BF33E4F8FEC4E91  Dual.lean
+BF4D2A3AE6F9D254AAC46C35B50D1CDA7DC3567CF1949195B67F80C9EDC7FEA3  replay.py
+Lean (version 4.21.0, x86_64-w64-windows-gnu, commit 6741444a63ee, Release)
+lean +leanprover/lean4:v4.21.0 ./theorems/T32/prove/Dual.lean
+'T32.exactDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit 0
+Python 3.13.7
+python -I -B ./theorems/T32/prove/replay.py
+meter=0 veto=0 replace=0 rows=96 policies_winning=0 certificate=lose
+meter=0 veto=0 replace=1 rows=160 policies_winning=0 certificate=lose
+meter=0 veto=1 replace=0 rows=96 policies_winning=0 certificate=lose
+meter=0 veto=1 replace=1 rows=160 policies_winning=0 certificate=lose
+meter=1 veto=0 replace=0 rows=96 policies_winning=1 certificate=win
+meter=1 veto=0 replace=1 rows=160 policies_winning=0 certificate=lose
+meter=1 veto=1 replace=0 rows=96 policies_winning=1 certificate=win
+meter=1 veto=1 replace=1 rows=160 policies_winning=0 certificate=lose
+forbidden_index n=2 equality_sets=2 minimal_obstructions=1
+forbidden_index n=3 equality_sets=8 minimal_obstructions=3
+forbidden_index n=4 equality_sets=64 minimal_obstructions=16
+Exit 0

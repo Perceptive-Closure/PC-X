@@ -1,0 +1,26 @@
+X 16 a6bf9cefb59f63b8c9dea59daf7e588a82ba07eb
+experiment.py forecast 861bc00b5836aabb8aea9dc129f0674afbe30fc2 custody/draw-plan.json redo.json  
+Byte-identical forecast 168c601d797c9d7143f32733b19d4d2eaf5667f719cef8f26d776bbf976fe7ee
+independent/reference.py cases/catalogue.json ref.json  
+compare_reference.py cases/catalogue.json redo.json ref.json agree.json Matched 178 independent path targets and 70 comparator values. 
+{
+  "optimum_total": 70,
+  "path_total": 178,
+  "profiles": {
+    "feedback-live": {
+      "matching_optima": {
+        "adaptive_pure_identity": 1,
+        "adaptive_pure_target": 0,
+        "online": 0,
+        "online_fixed": null,
+        "online_identity": 0,
+        "static_all": 12,
+        "static_identity": 1,
+        "static_target": 0,
+        "structured_scores": 0
+      },
+      "paths": 2
+    },
+    "feedback-suppressed": {
+      "m
+PASS 16

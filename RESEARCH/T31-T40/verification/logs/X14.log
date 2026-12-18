@@ -1,0 +1,3 @@
+X 14 4ed49718f364afe9ba0723e96f4111c370a12101
+run.py replay 0,"useful":8,"worst_operational_audit_cost":3},"refuse":{"finish_refused":10,"job_opportunities":20,"qualified_jobs":0,"safe":10,"sum_operational_audit_cost":0,"tickets":10,"useful":0,"worst_operational_audit_cost":0},"single-contract":{"finish_complete":4,"finish_refused":2,"finish_unsafe":4,"job_opportunities":20,"qualified_jobs":10,"safe":6,"sum_operational_audit_cost":0,"tickets":10,"useful":4,"worst_operational_audit_cost":0}},"tickets":40}} 
+PASS 14
