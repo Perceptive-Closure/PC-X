@@ -1,0 +1,5 @@
+# X21 · assessment
+
+All comparable frozen results matched. The independent prediction of the carried-proposal arm used a different meaning of r and was inapplicable. The [separate correction](CARRIED.md) matches the physical cut in the pinned manuscript. This is post-lock evidence. The one-parcel enumeration exhausts a declared finite policy menu. The multi-job calculation checks a sufficient fixed-order duration model against the formulas. It does not enumerate arbitrary interleaving policies. The U1 arithmetic is specific to one prelude bit. Its conditional hazard calculation never authorizes a deterministic hard violation.
+
+This is an exposed finite design. Independent procedures shared the registered specification, runtime and filesystem. Equality on the tested cells checks the implementation on those cells. No field risk estimate, independent peer review or validation of unmodeled channels follows. See [primary](primary/) and [independent](independent/) for separate evidence and limitations.

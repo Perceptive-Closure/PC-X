@@ -46,3 +46,10 @@ Run X19 certificate attacks and continue check/prior waves, then adjudicate with
 Complete X20 and X21 independent reviews. For X22–X27 use the frozen experimental questions, the amendments recorded on the queue and disjoint fresh workers. Continue remaining T35–T40 audits. CLAIMS.csv is progressive, and status is authoritative only after decision receipts.
 
 22 adjudicated, 12 returned, 3 running, 25 queued.
+
+
+## 2026-12-18T20:52:05+00:00 · Independent price and handoff decisions
+
+Finish the pending T36–38 reviews and X22–27 pairs. T40's attack, search and reconstruction must cover all price supplements, with independent lock before the proof, and must separate the known hard search bound from the conditional expected proof. Integration stays provisional until dependency review.
+
+34 adjudicated, 8 returned, 3 running, 17 queued.

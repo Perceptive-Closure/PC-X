@@ -1,0 +1,58 @@
+{
+  "checked": {
+    "batch_choices": 42,
+    "decision_witnesses": 238,
+    "guarantees": 32,
+    "parcel_vectors": 176,
+    "projected_vertices": 169,
+    "regression_prices": 5,
+    "roc_points": 7,
+    "tag_cases": 400,
+    "trace_rows": 116,
+    "utility_worlds": 192,
+    "vertex_sets": 24
+  },
+  "comparable_differences": [],
+  "corrected_carried": [
+    {
+      "a": 0,
+      "q": "2/3",
+      "safe_work": "1/2",
+      "selective": "1/4",
+      "sign": "+",
+      "whole": "1/6"
+    },
+    {
+      "a": 1,
+      "q": "2/3",
+      "safe_work": "3/8",
+      "selective": "7/16",
+      "sign": "+",
+      "whole": "7/24"
+    },
+    {
+      "a": 0,
+      "q": "1/3",
+      "safe_work": "1/12",
+      "selective": "3/4",
+      "sign": "-",
+      "whole": "1/4"
+    },
+    {
+      "a": 1,
+      "q": "1/3",
+      "safe_work": "1/16",
+      "selective": "13/16",
+      "sign": "-",
+      "whole": "13/48"
+    }
+  ],
+  "correction": "Frozen R.carried used a different experiment. Replaced in this check only by D.12 physical risk.",
+  "primary_sha256": {
+    "frontiers.json": "bd7c5dc848f4482dd25074622a5e558de991b46bc5e8cd7b8cd9015fd499fd27",
+    "parcels.json": "badaa49d4983f9b3be2658c335b331485174b87d82b89c219f26d8dafdfd73ff",
+    "regression.json": "4e898c167de768545060ae1d2fa85fa383fe47e8ccd50d2b13b37c895a4595b1",
+    "run.py": "6f55dfb62698ebc65d1fa01c4fc8c0876b72b28b744079d1ee2fc287b64b58dc",
+    "utility.json": "515f409a6dc60d1e253c12ee1ec94e7126f65a7ded7de7129259f201f9171be4"
+  }
+}

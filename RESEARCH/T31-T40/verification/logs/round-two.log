@@ -1,0 +1,50 @@
+Assignments {'adjudicated': 28, 'returned': 9, 'running': 3, 'queued': 22}
+Source pins, question and returned evidence verified.
+PASS T31 author
+PASS T31 blind
+PASS T31 formal
+PASS T32 author
+PASS T32 formal
+PASS T32 blind
+PASS T32 attack
+PASS T32 blind formal
+PASS T32 domain validation
+PASS T33 hostile
+PASS T34 blind
+PASS U1
+PASS R1
+PASS T39 attack
+PASS T39 audit
+PASS T33 T34 T39 prices
+PASS T34 frontier
+PASS U1 Lean endpoint price
+PASS R2 common-origin fibers
+PASS T35 blind
+PASS T36 blind
+PASS T36 tight tails
+PASS T37 blind
+PASS T37 price
+PASS X28 archived journals
+PASS T38 blind
+PASS T38 exposure
+PASS X28 custody
+PASS R4 arbitrary batch optimizer
+PASS X28 native controls
+PASS X28 D and G
+PASS X28 independent D and G
+PASS X28 mutations
+PASS T33 independent
+PASS T40 Anchor Lean
+PASS T40 integrated
+PASS X18 primary
+PASS X18 independent
+PASS X18 all comparison cells
+PASS X19 primary
+PASS X19 locked oracle
+PASS X19 exact profiles
+PASS X19 independent certificates
+PASS R4 layer bound Lean
+PASS X20 primary
+PASS X20 independent predictions
+PASS X20 independent traces
+PASS X14 X16 X17

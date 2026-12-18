@@ -466,5 +466,55 @@
     "expect": [
       "adaptive traces plus guards"
     ]
+  },
+  {
+    "name": "X21 primary",
+    "cwd": "experiments/EXP-X21/primary",
+    "args": [
+      "python",
+      "run.py",
+      "--check"
+    ],
+    "expect": [
+      "1219/1536",
+      "7765/9216"
+    ]
+  },
+  {
+    "name": "X21 independent parcel and hull",
+    "cwd": "experiments/EXP-X21/independent",
+    "args": [
+      "python",
+      "oracle.py"
+    ],
+    "expect": [
+      "X21 exact checks passed"
+    ]
+  },
+  {
+    "name": "X21 comparison",
+    "cwd": "experiments/EXP-X21/independent",
+    "args": [
+      "python",
+      "compare.py"
+    ],
+    "expect": [
+      "\"comparable_differences\": []"
+    ]
+  },
+  {
+    "name": "X22 primary",
+    "cwd": "experiments/EXP-X22/primary",
+    "args": [
+      "python",
+      "run.py"
+    ],
+    "expect": [
+      "minimum witnesses"
+    ],
+    "identical": [
+      "raw.csv",
+      "witnesses.json"
+    ]
   }
 ]

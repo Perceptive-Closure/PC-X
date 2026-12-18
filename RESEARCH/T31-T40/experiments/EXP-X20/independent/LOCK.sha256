@@ -1,0 +1,6 @@
+# 2026-12-18 20:40:24 UTC • generated reference and implementation before primary inspection
+64daa7d83f5dc1ef36b709f0a830a6a25979a957d4c8c679459288acba6411ec  FIRST.md
+688c60bafb8d284f3d7ddadbe7521ec22c72bd1d0c95336588ad81dac2d5d960  oracle.py
+c5ea4a76bc1eb5c411edbe23cf5299d688445240833e38677722fe9c9aa533ee  reference.json
+3872c6d823d9db8f55e643ab24a566f7f9bbab5da700a3bacea185bbd9e869ec  evidence.json
+04dbaedcb875bfad09635cf1040902d93650779350c63cc7fd9e4f3054c98615  ../primary/PROTOCOL.md

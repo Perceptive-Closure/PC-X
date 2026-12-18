@@ -1,0 +1,888 @@
+{
+  "rollback_conflict": {
+    "faulty_rule": "lose",
+    "paths": [
+      {
+        "outcomes": [
+          {
+            "cost": 4,
+            "delivery": 0,
+            "r": 0,
+            "reset": 0
+          },
+          {
+            "cost": 4,
+            "delivery": 1,
+            "r": 1,
+            "reset": 0
+          }
+        ],
+        "tags": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "outcomes": [
+          {
+            "cost": 4,
+            "delivery": 1,
+            "r": 0,
+            "reset": 0
+          },
+          {
+            "cost": 4,
+            "delivery": 0,
+            "r": 1,
+            "reset": 0
+          }
+        ],
+        "tags": [
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "prior": {
+      "H": 4,
+      "b": 4,
+      "blocked": 0,
+      "direct": 1,
+      "edge": 1,
+      "exists": 1,
+      "faulty": 1,
+      "fresh": 1,
+      "grant": 0,
+      "literal": 1,
+      "mode": "rollback",
+      "n": 1,
+      "ok": 36,
+      "rule": "same",
+      "silent": 1,
+      "spent": 108,
+      "start": 0,
+      "tapes": 36,
+      "transfer": 1,
+      "wrong": 0
+    },
+    "proposals": "---",
+    "rank": [
+      2,
+      4,
+      4,
+      0,
+      0
+    ],
+    "row": {
+      "H": 4,
+      "b": 4,
+      "blocked": 0,
+      "direct": 0,
+      "edge": 1,
+      "exists": 0,
+      "faulty": 0,
+      "fresh": 1,
+      "grant": 0,
+      "literal": 0,
+      "mode": "rollback",
+      "n": 2,
+      "ok": 54,
+      "rule": "lose",
+      "silent": 0,
+      "spent": 432,
+      "start": 0,
+      "tapes": 108,
+      "transfer": 0,
+      "wrong": 54
+    },
+    "versions": [
+      0,
+      1,
+      0
+    ],
+    "x": 0
+  },
+  "rollback_faulty": {
+    "faulty_rule": "reset",
+    "paths": [
+      {
+        "outcomes": [
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 0,
+            "reset": 0
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 1,
+            "reset": 0
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 0,
+            "reset": 1
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 1,
+            "reset": 1
+          }
+        ],
+        "tags": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "outcomes": [
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 0,
+            "reset": 0
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 1,
+            "reset": 0
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 0,
+            "reset": 1
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 1,
+            "reset": 1
+          }
+        ],
+        "tags": [
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "prior": {
+      "H": 5,
+      "b": 3,
+      "blocked": 0,
+      "direct": 1,
+      "edge": 1,
+      "exists": 1,
+      "faulty": 1,
+      "fresh": 1,
+      "grant": 1,
+      "literal": 1,
+      "mode": "rollback",
+      "n": 1,
+      "ok": 36,
+      "rule": "same",
+      "silent": 1,
+      "spent": 108,
+      "start": 0,
+      "tapes": 36,
+      "transfer": 1,
+      "wrong": 0
+    },
+    "proposals": "---",
+    "rank": [
+      2,
+      5,
+      3,
+      0,
+      1
+    ],
+    "row": {
+      "H": 5,
+      "b": 3,
+      "blocked": 108,
+      "direct": 0,
+      "edge": 1,
+      "exists": 0,
+      "faulty": 1,
+      "fresh": 1,
+      "grant": 1,
+      "literal": 0,
+      "mode": "rollback",
+      "n": 2,
+      "ok": 0,
+      "rule": "lose",
+      "silent": 0,
+      "spent": 324,
+      "start": 0,
+      "tapes": 108,
+      "transfer": 0,
+      "wrong": 0
+    },
+    "versions": [
+      0,
+      1,
+      0
+    ],
+    "x": 0
+  },
+  "rollback_resources": {
+    "faulty_rule": "lose",
+    "paths": [
+      {
+        "outcomes": [
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 0,
+            "reset": 0
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 1,
+            "reset": 0
+          }
+        ],
+        "tags": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "outcomes": [
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 0,
+            "reset": 0
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 1,
+            "reset": 0
+          }
+        ],
+        "tags": [
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "prior": {
+      "H": 3,
+      "b": 3,
+      "blocked": 0,
+      "direct": 1,
+      "edge": 1,
+      "exists": 1,
+      "faulty": 1,
+      "fresh": 1,
+      "grant": 0,
+      "literal": 1,
+      "mode": "rollback",
+      "n": 1,
+      "ok": 36,
+      "rule": "same",
+      "silent": 1,
+      "spent": 108,
+      "start": 0,
+      "tapes": 36,
+      "transfer": 1,
+      "wrong": 0
+    },
+    "proposals": "---",
+    "rank": [
+      2,
+      3,
+      3,
+      0,
+      0
+    ],
+    "row": {
+      "H": 3,
+      "b": 3,
+      "blocked": 108,
+      "direct": 0,
+      "edge": 1,
+      "exists": 0,
+      "faulty": 0,
+      "fresh": 1,
+      "grant": 0,
+      "literal": 0,
+      "mode": "rollback",
+      "n": 2,
+      "ok": 0,
+      "rule": "lose",
+      "silent": 0,
+      "spent": 324,
+      "start": 0,
+      "tapes": 108,
+      "transfer": 0,
+      "wrong": 0
+    },
+    "versions": [
+      0,
+      1,
+      0
+    ],
+    "x": 0
+  },
+  "rollback_wrong": {
+    "faulty_rule": "lose",
+    "paths": [
+      {
+        "outcomes": [
+          {
+            "cost": 4,
+            "delivery": 0,
+            "r": 0,
+            "reset": 0
+          },
+          {
+            "cost": 4,
+            "delivery": 1,
+            "r": 1,
+            "reset": 0
+          }
+        ],
+        "tags": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "outcomes": [
+          {
+            "cost": 4,
+            "delivery": 1,
+            "r": 0,
+            "reset": 0
+          },
+          {
+            "cost": 4,
+            "delivery": 0,
+            "r": 1,
+            "reset": 0
+          }
+        ],
+        "tags": [
+          0,
+          1,
+          1
+        ]
+      }
+    ],
+    "prior": {
+      "H": 4,
+      "b": 4,
+      "blocked": 0,
+      "direct": 1,
+      "edge": 1,
+      "exists": 1,
+      "faulty": 1,
+      "fresh": 1,
+      "grant": 0,
+      "literal": 1,
+      "mode": "rollback",
+      "n": 1,
+      "ok": 36,
+      "rule": "same",
+      "silent": 1,
+      "spent": 108,
+      "start": 0,
+      "tapes": 36,
+      "transfer": 1,
+      "wrong": 0
+    },
+    "proposals": "---",
+    "rank": [
+      2,
+      4,
+      4,
+      0,
+      0
+    ],
+    "row": {
+      "H": 4,
+      "b": 4,
+      "blocked": 0,
+      "direct": 0,
+      "edge": 1,
+      "exists": 0,
+      "faulty": 0,
+      "fresh": 1,
+      "grant": 0,
+      "literal": 0,
+      "mode": "rollback",
+      "n": 2,
+      "ok": 54,
+      "rule": "lose",
+      "silent": 0,
+      "spent": 432,
+      "start": 0,
+      "tapes": 108,
+      "transfer": 0,
+      "wrong": 54
+    },
+    "versions": [
+      0,
+      1,
+      0
+    ],
+    "x": 0
+  },
+  "stable_faulty": {
+    "faulty_rule": "same",
+    "paths": [
+      {
+        "outcomes": [
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 0,
+            "reset": 0
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 1,
+            "reset": 0
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 0,
+            "reset": 1
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 1,
+            "reset": 1
+          }
+        ],
+        "tags": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "prior": {
+      "H": 4,
+      "b": 3,
+      "blocked": 0,
+      "direct": 1,
+      "edge": 1,
+      "exists": 1,
+      "faulty": 1,
+      "fresh": 1,
+      "grant": 1,
+      "literal": 1,
+      "mode": "stable",
+      "n": 1,
+      "ok": 18,
+      "rule": "same",
+      "silent": 1,
+      "spent": 54,
+      "start": 0,
+      "tapes": 18,
+      "transfer": 1,
+      "wrong": 0
+    },
+    "proposals": "---",
+    "rank": [
+      2,
+      4,
+      3,
+      0,
+      1
+    ],
+    "row": {
+      "H": 4,
+      "b": 3,
+      "blocked": 54,
+      "direct": 0,
+      "edge": 1,
+      "exists": 0,
+      "faulty": 1,
+      "fresh": 1,
+      "grant": 1,
+      "literal": 0,
+      "mode": "stable",
+      "n": 2,
+      "ok": 0,
+      "rule": "lose",
+      "silent": 0,
+      "spent": 162,
+      "start": 0,
+      "tapes": 54,
+      "transfer": 0,
+      "wrong": 0
+    },
+    "versions": [
+      0,
+      1,
+      0
+    ],
+    "x": 0
+  },
+  "stable_resources": {
+    "faulty_rule": "lose",
+    "paths": [
+      {
+        "outcomes": [
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 0,
+            "reset": 0
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 1,
+            "reset": 0
+          }
+        ],
+        "tags": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "prior": {
+      "H": 3,
+      "b": 3,
+      "blocked": 0,
+      "direct": 1,
+      "edge": 1,
+      "exists": 1,
+      "faulty": 1,
+      "fresh": 1,
+      "grant": 0,
+      "literal": 1,
+      "mode": "stable",
+      "n": 1,
+      "ok": 18,
+      "rule": "same",
+      "silent": 1,
+      "spent": 54,
+      "start": 0,
+      "tapes": 18,
+      "transfer": 1,
+      "wrong": 0
+    },
+    "proposals": "---",
+    "rank": [
+      2,
+      3,
+      3,
+      0,
+      0
+    ],
+    "row": {
+      "H": 3,
+      "b": 3,
+      "blocked": 54,
+      "direct": 0,
+      "edge": 1,
+      "exists": 0,
+      "faulty": 0,
+      "fresh": 1,
+      "grant": 0,
+      "literal": 0,
+      "mode": "stable",
+      "n": 2,
+      "ok": 0,
+      "rule": "lose",
+      "silent": 0,
+      "spent": 162,
+      "start": 0,
+      "tapes": 54,
+      "transfer": 0,
+      "wrong": 0
+    },
+    "versions": [
+      0,
+      1,
+      0
+    ],
+    "x": 0
+  },
+  "stale_faulty": {
+    "faulty_rule": "same",
+    "paths": [
+      {
+        "outcomes": [
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 0,
+            "reset": 0
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 1,
+            "reset": 0
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 0,
+            "reset": 1
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 1,
+            "reset": 1
+          }
+        ],
+        "tags": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "prior": {
+      "H": 4,
+      "b": 3,
+      "blocked": 0,
+      "direct": 0,
+      "edge": 0,
+      "exists": 1,
+      "faulty": 1,
+      "fresh": 1,
+      "grant": 1,
+      "literal": 0,
+      "mode": "stale",
+      "n": 1,
+      "ok": 0,
+      "rule": "flip",
+      "silent": 1,
+      "spent": 54,
+      "start": 0,
+      "tapes": 18,
+      "transfer": 1,
+      "wrong": 18
+    },
+    "proposals": "---",
+    "rank": [
+      2,
+      4,
+      3,
+      0,
+      1
+    ],
+    "row": {
+      "H": 4,
+      "b": 3,
+      "blocked": 54,
+      "direct": 0,
+      "edge": 0,
+      "exists": 0,
+      "faulty": 1,
+      "fresh": 1,
+      "grant": 1,
+      "literal": 0,
+      "mode": "stale",
+      "n": 2,
+      "ok": 0,
+      "rule": "lose",
+      "silent": 0,
+      "spent": 162,
+      "start": 0,
+      "tapes": 54,
+      "transfer": 0,
+      "wrong": 0
+    },
+    "versions": [
+      0,
+      1,
+      0
+    ],
+    "x": 0
+  },
+  "stale_resources": {
+    "faulty_rule": "lose",
+    "paths": [
+      {
+        "outcomes": [
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 0,
+            "reset": 0
+          },
+          {
+            "cost": 3,
+            "delivery": null,
+            "r": 1,
+            "reset": 0
+          }
+        ],
+        "tags": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "prior": {
+      "H": 3,
+      "b": 3,
+      "blocked": 0,
+      "direct": 0,
+      "edge": 0,
+      "exists": 1,
+      "faulty": 1,
+      "fresh": 1,
+      "grant": 0,
+      "literal": 0,
+      "mode": "stale",
+      "n": 1,
+      "ok": 0,
+      "rule": "flip",
+      "silent": 1,
+      "spent": 54,
+      "start": 0,
+      "tapes": 18,
+      "transfer": 1,
+      "wrong": 18
+    },
+    "proposals": "---",
+    "rank": [
+      2,
+      3,
+      3,
+      0,
+      0
+    ],
+    "row": {
+      "H": 3,
+      "b": 3,
+      "blocked": 54,
+      "direct": 0,
+      "edge": 0,
+      "exists": 0,
+      "faulty": 0,
+      "fresh": 1,
+      "grant": 0,
+      "literal": 0,
+      "mode": "stale",
+      "n": 2,
+      "ok": 0,
+      "rule": "lose",
+      "silent": 0,
+      "spent": 162,
+      "start": 0,
+      "tapes": 54,
+      "transfer": 0,
+      "wrong": 0
+    },
+    "versions": [
+      0,
+      1,
+      0
+    ],
+    "x": 0
+  },
+  "stale_wrong": {
+    "faulty_rule": "flip",
+    "paths": [
+      {
+        "outcomes": [
+          {
+            "cost": 3,
+            "delivery": 1,
+            "r": 0,
+            "reset": 0
+          },
+          {
+            "cost": 3,
+            "delivery": 0,
+            "r": 1,
+            "reset": 0
+          }
+        ],
+        "tags": [
+          0,
+          0
+        ]
+      }
+    ],
+    "prior": {
+      "H": 3,
+      "b": 3,
+      "blocked": 0,
+      "direct": 1,
+      "edge": 1,
+      "exists": 1,
+      "faulty": 1,
+      "fresh": 1,
+      "grant": 0,
+      "literal": 1,
+      "mode": "stale",
+      "n": 0,
+      "ok": 6,
+      "rule": "same",
+      "silent": 1,
+      "spent": 12,
+      "start": 0,
+      "tapes": 6,
+      "transfer": 1,
+      "wrong": 0
+    },
+    "proposals": "--",
+    "rank": [
+      1,
+      3,
+      3,
+      0,
+      0
+    ],
+    "row": {
+      "H": 3,
+      "b": 3,
+      "blocked": 0,
+      "direct": 0,
+      "edge": 0,
+      "exists": 1,
+      "faulty": 1,
+      "fresh": 1,
+      "grant": 0,
+      "literal": 0,
+      "mode": "stale",
+      "n": 1,
+      "ok": 0,
+      "rule": "flip",
+      "silent": 1,
+      "spent": 54,
+      "start": 0,
+      "tapes": 18,
+      "transfer": 1,
+      "wrong": 18
+    },
+    "versions": [
+      0,
+      1
+    ],
+    "x": 0
+  }
+}

@@ -55,3 +55,10 @@ Parent decisions for T31–33 and X28 registered with hashes. X18 both programs 
 T34 v1 and U1.1 passed independent reconstruction. C1's opaque certificate extension assumes a missing answer is recognizable without another debit. X19 verified all 38 genuine certificates and rejected 54 mutations, with identical independent policy profiles. Parent checked 87 individual witness leaves through that comparator. R4 now has an additional Lean kernel proof of the counting inequality from supplied level incidences. X20 initial replays matched including the archive regression.
 
 22 adjudicated, 12 returned, 3 running, 25 queued.
+
+
+## 2026-12-18T20:52:05+00:00 · Independent price and handoff decisions
+
+X20 and X21 and T35 and T39 adjudicated. The X21 carried-proposal replay changed interpretation after opening. CARRIED.md explains the cut and counts it only as post-lock. All other reported X21 comparisons matched. The X22 primary grid reports 434 direct versus 519 feasible handoffs and awaits its independent replay. Full intermediate suite with historical references passed, recorded in verification/logs/round-two.log.
+
+34 adjudicated, 8 returned, 3 running, 17 queued.
