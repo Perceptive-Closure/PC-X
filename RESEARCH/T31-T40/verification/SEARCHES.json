@@ -47,6 +47,11 @@
     "\"2^n-1\" mortality threshold nondeterministic finite automata n letters clearing lower bits NFA state subsets perfect exponential bounds",
     "universality of NFA shortest nonaccepted word exponential exact maximum 2^n-1 n letter automaton all states final subset game",
     "partial observation sure winning Buchi games universal coBuchi breakpoint reset bound 2^n uniform cutoff visits ranked strategies",
-    "vertex ranking path theorem floor log2 n tree depth path unique maximum colored intervals exact number Alon vertex rankings paths PDF"
+    "vertex ranking path theorem floor log2 n tree depth path unique maximum colored intervals exact number Alon vertex rankings paths PDF",
+    "Young Ko Efficient Linearization Implies the Multiphase Conjecture Lemma 3.3 adaptive linear data structures PDF",
+    "parallel randomized query complexity complete tree path search average number of queries uniform distribution rounds expected pointer path hidden permutations limited rounds adaptivity",
+    "\"path-search\" parallel search tree average case random answers Gerbner Keszegh expected queries minimum rounds",
+    "\"Dynamic Schemes for Speculative Execution of Code\" tree processors optimal independent branches parallel speedup multiple rounds",
+    "\"speculative\" execution complete binary trees path expected speedup branch probabilities multiple processors tree scheduling speedup optimum log expected"
   ]
 }

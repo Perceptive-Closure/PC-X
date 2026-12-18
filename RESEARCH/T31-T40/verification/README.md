@@ -9,6 +9,8 @@ python -B -X utf8 verification/native17.py
 python -B -X utf8 experiments/EXP-X28/execute.py rerun
 ~~~
 
+After the final report, run **python -B -X utf8 verification/report.py** to check the decision table, claims, reviewer targets, artifact ownership and local links. After the closing commit use **python -B -X utf8 verification/archive.py --tracked** to compare every registered research file with the local manifest, Git path inventory and HEAD. A manifest kept with the files helps detect drift. It cannot establish an independent timestamp.
+
 The first command checks assignment and source digests and executes the tractable checks in a temporary copy. The second includes Lean and the historical subset. The third recreates both historical native cohorts in separate temporary directories. The last one re-executes X28 from the stored seed without replacing observations. Use --audit-only to skip execution and repeat --select with test-name substrings for partial runs. The selected programs and expected output fragments live in [checks.json](checks.json). Remove --finished for an interrupted campaign. Do not pass -O or enable PYTHONOPTIMIZE.
 
 ## Historical controls

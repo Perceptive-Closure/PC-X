@@ -49,7 +49,7 @@ def audit(finished):
             for path,h in j['decision_record'].items():
                 require(fingerprint(ROOT/path)==h, key+' decision modified '+path)
         if finished:
-            require(j['status'] in {'returned','adjudicated'},f'{key}: {j["status"]}')
+            require(j['status']=='adjudicated' and j.get('decision_record'),f'{key}: {j["status"]}')
             require(j['owner']=='/root/'+key and j['result_path'] in j['artifacts'],f'{key}: missing receipt')
     print('Assignments',dict(Counter(j['status'] for j in entries)))
     for filename,count in [('PCX-COVERAGE.csv',87),('PCX-ALIASES.csv',110),('PCX-DOSSIERS.csv',21),

@@ -21,3 +21,10 @@ The links give full inputs, adversary choices, traces and replay commands. A pol
 - Replace neither fixed hidden tags by arbitrary independent rows nor an asynchronous stream by transitions with perfect freshness. The first may introduce impossible paths. The second may drop an actual bad one. A one-way conservative simulation can certify a plan, while an impossibility or exact optimum needs reverse transfer.
 - A refusal-only controller can enforce some guards at zero paid price. In the service games it earns no mandatory work. A vacuous compatible world set, a physically impossible admissibility clause or a filter admitting no difficult instances cannot discharge a service theorem.
 - A time bound on every eligible job creates a safety monitor only if one keeps the pending jobs and charges until response or expiry. Unlimited deadlines, population guarantees and average utility require their own quantifiers. A finite successful run proves none of them.
+
+
+## Additional boundaries found during review
+
+- **T36 R.** With n commands, a single public symbol and n physical states the [counter](theorems/T36/RESET-PROOF.md) can guarantee $2^n-2$ obligation resets safely. Any longer attempt has a compatible history on which progress stops. This tests the exact cutoff, separately from the failure of raw quotas.
+- **T40 R1.** A one-bit pre-read can be the only way to serve a job. Deleting that answer before applying the linear decoder breaks the construction at price one. [Scope 1.1](theorems/T40/SCOPE-v1.1.md) retains the entire record.
+- **T40 H4 and R4.** Limiting tests by window, even with only binary unit-price answers, gives a fixed cost K+1 for adaptive cost two. A scalar deadline by itself can block the fixed plan but does not give that unbounded finite gap. With nonuniform tariffs a sharp worst-case calendar bound may overestimate even the mean price of a pathwise-correct strategy. [Attacks](theorems/T40/break/ATTACK.md) give both schedules and the actual inputs.

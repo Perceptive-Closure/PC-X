@@ -83,3 +83,10 @@ Original blind breaker returned a separate sealed T36 reset attack, followed by 
 Closed T37. X25 reproduced 139 records, including the one coupled allocation rejected by an independent-event envelope. The T38 prior search identified a direct polymatroid reduction. On X26 the primary reported 667 wins and 239 false passes with obsolete cuts. Its byte comparison and both T40 attack programs passed on parent replay. Accepted the T40 attack on pre-answer storage and the limits of a capacity argument. SCOPE-v1.1 keeps the proofs pinned and supplies an isolated unit-cost availability example and the corrected weak inequality.
 
 50 adjudicated, 6 returned, 3 queued, 3 running.
+
+
+## 2026-12-18T21:19:00+00:00 · X26 verified and X27 registration fixed
+
+Reconstructed all 28,684 design verdicts, 39,070 winning commands and 66 baseline decisions. The registered greedy tie coexists with a one-credit loss under later repricing. Protocol e9932bf0 fixes the 76 X27 cases. The independent worker locked a first forecast. Parent checked Ko Lemma 3.3 and Raghavan–Shachnai–Yaniv Theorem 1 after the T40 search found close precedents. The local span obstruction and single-batch ordering receive no novelty credit.
+
+52 adjudicated, 5 returned, 2 queued, 3 running.

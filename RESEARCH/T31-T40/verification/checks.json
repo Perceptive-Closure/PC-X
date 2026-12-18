@@ -678,5 +678,26 @@
       "run.py"
     ],
     "expect": []
+  },
+  {
+    "name": "X26 independent",
+    "cwd": "experiments/EXP-X26/independent",
+    "args": [
+      "python",
+      "oracle.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "X26 all masks",
+    "cwd": "experiments/EXP-X26/independent",
+    "args": [
+      "python",
+      "compare.py"
+    ],
+    "expect": [
+      "controls OK",
+      "Supplementary repricing B"
+    ]
   }
 ]

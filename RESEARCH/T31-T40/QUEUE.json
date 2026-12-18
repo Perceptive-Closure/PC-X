@@ -1802,12 +1802,14 @@
       "experiments/EXP-X26/QUESTION.md",
       "theorems/T39/SCOPE-v1.1.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "43403a1af7a4f9fc4342fde04fe51dc04f7bb373ea524c9b874996f41360e74f",
     "result_path": "experiments/EXP-X26/primary/REPORT.md",
     "reviewer": "replay_x26",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "Costs and support stipulated. The greedy separation and six-action supplementary replay were checked after the prediction lock."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "review_target": "theorems/T39/SCOPE-v1.1.md",
     "review_digest": "ba0b9c864965a1a2d319a3e37a143c8f32c394a4642a229524d6ead04db3b172",
     "artifacts": {
@@ -1818,6 +1820,10 @@
       "experiments/EXP-X26/primary/run.py": "3907cda0aa107b61d12919c6786255ac09f141ed436f0a7cd1525645b4d5d9f2",
       "experiments/EXP-X26/primary/summary.json": "97c8f38a610bd0706c8bbb41c6075a8a518a8251582730209415dd707e505af1",
       "experiments/EXP-X26/primary/worlds.csv": "5c928cbc72c74345d29ba44802ee07eb81fc288799476785f76127298bf044e2"
+    },
+    "decision_record": {
+      "experiments/EXP-X26/REPRODUCE.md": "b1f76d9b15dde40a13e26a5b5a2c180bcfa7c7d32b6486e9b22998afda2a6128",
+      "experiments/EXP-X26/LIMITATIONS.md": "c3483dfdd9df7515df53baf99f0995457e3cb9d0d4ebd4cca6f910de794b9ffe"
     }
   },
   {
@@ -1831,14 +1837,37 @@
       "experiments/EXP-X26/QUESTION.md",
       "experiments/EXP-X26/primary/PROTOCOL.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "c94a811851c60bef0de5ef92829f3584e0a6656049af8acca241ddd4a304c33f",
     "result_path": "experiments/EXP-X26/independent/REPORT.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Require frozen protocol, lock prediction and implementation before comparison.",
+    "unresolved_objections": [
+      "Costs and support stipulated. The greedy separation and six-action supplementary replay were checked after the prediction lock."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "review_target": "theorems/T39/SCOPE-v1.1.md",
-    "review_digest": "ba0b9c864965a1a2d319a3e37a143c8f32c394a4642a229524d6ead04db3b172"
+    "review_digest": "ba0b9c864965a1a2d319a3e37a143c8f32c394a4642a229524d6ead04db3b172",
+    "artifacts": {
+      "experiments/EXP-X26/independent/compare.py": "d19a6f032e83c39d82062af08bba88bc55f9c2fd9c925a088a2dd67398082eea",
+      "experiments/EXP-X26/independent/FORECAST.md": "888735353bd498f43ead7f0183e8692e827ad358dd22612b22c00d33e8913c2b",
+      "experiments/EXP-X26/independent/LOCK.md": "5616466a36577cbb62f190b17b93631a6cfebed178c7244e5c015af19a4a4235",
+      "experiments/EXP-X26/independent/oracle.py": "7bbfdc35232f1214cb047ed094d346283083c8e6919ebd5b552103237a6833fa",
+      "experiments/EXP-X26/independent/OUTPUT-LOCK.md": "7fe7ac5cef6916c70e04e33a8b22d0451baac2752639cde54da69001af249645",
+      "experiments/EXP-X26/independent/predictions.json": "d7c268b138d55e2668ca1d3c683b54a76ca6c7655665b1c87d17ad8e33cbe3af",
+      "experiments/EXP-X26/independent/predictions.jsonl.gz": "6990dfa638e97061f94a8d1939af30d3c2b03711d506b3be16d647953eb62f96",
+      "experiments/EXP-X26/independent/REPORT.md": "e94fd05c9b0c6d430003ed822239b8b4ab490c3486bea6ebf07f6d7fabd0f343"
+    },
+    "reviewed_files": {
+      "experiments/EXP-X26/primary/PROTOCOL.md": "d06cc3a5cf988f7a16a5d0e1a72c88b5656a5bfebbd6c07440e88f771fd283c5",
+      "experiments/EXP-X26/primary/worlds.csv": "5c928cbc72c74345d29ba44802ee07eb81fc288799476785f76127298bf044e2",
+      "experiments/EXP-X26/primary/designs.csv": "4a5fba280bfed4cef469b149e58cda70fc8b7f290ea3588a072895b71b5e8feb",
+      "experiments/EXP-X26/primary/summary.json": "97c8f38a610bd0706c8bbb41c6075a8a518a8251582730209415dd707e505af1",
+      "experiments/EXP-X26/primary/run.py": "3907cda0aa107b61d12919c6786255ac09f141ed436f0a7cd1525645b4d5d9f2"
+    },
+    "decision_record": {
+      "experiments/EXP-X26/REPRODUCE.md": "b1f76d9b15dde40a13e26a5b5a2c180bcfa7c7d32b6486e9b22998afda2a6128",
+      "experiments/EXP-X26/LIMITATIONS.md": "c3483dfdd9df7515df53baf99f0995457e3cb9d0d4ebd4cca6f910de794b9ffe"
+    }
   },
   {
     "job_id": "run_x27",
@@ -1863,7 +1892,7 @@
   {
     "job_id": "replay_x27",
     "claim_version": "G0/v0 + R1 R2 R3 R4",
-    "owner": null,
+    "owner": "/root/replay_x27",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
@@ -1871,10 +1900,11 @@
       "experiments/EXP-X27/QUESTION.md",
       "theorems/T40/RECEIPT-QUESTION.md",
       "theorems/T40/ANCHOR-QUESTION.md",
-      "theorems/T40/ROUND-QUESTION.md"
+      "theorems/T40/ROUND-QUESTION.md",
+      "experiments/EXP-X27/primary/PROTOCOL.md"
     ],
-    "status": "queued",
-    "input_hash": "c0dd77806825e2f1067bcdd2811710ad1faad7cb89c321cc8426fd76a2b95378",
+    "status": "running",
+    "input_hash": "2c1fc00a7a9b7f982bafa409e726f3dc9fa1392b83e48967906834553cf0f0d0",
     "result_path": "experiments/EXP-X27/independent/REPORT.md",
     "reviewer": "parent",
     "unresolved_objections": [],
