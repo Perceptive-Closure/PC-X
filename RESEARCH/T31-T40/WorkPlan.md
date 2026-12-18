@@ -67,3 +67,10 @@ Require an additional locked attack and separate check of the T36 supplement bef
 Current queue has nine waiting assignments. Complete T37 and T38 checks, X25 and X26, then the T40 integration audit and X27 matched solvers. Keep implementation, numerical outcomes and academic priority separate.
 
 44 adjudicated, 6 returned, 3 running, 9 queued.
+
+
+## 2026-12-18T21:13:48+00:00 · T37, X25, X26 controls and the receipt decoder
+
+Finish independent checks for T38 and T40 and the priority search for T40. Reconstruct X26. Lock X27, compare its independent and primary solvers, then rerun the entire registered suite including the kernel and historical checks.
+
+50 adjudicated, 6 returned, 3 queued, 3 running.

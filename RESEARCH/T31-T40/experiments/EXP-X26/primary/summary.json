@@ -1,0 +1,1455 @@
+{
+  "cases": {
+    "B": {
+      "rows": 24,
+      "masks": 2048,
+      "outcomes": {
+        "E": 1024,
+        "I": 512,
+        "T": 256,
+        "F": 128,
+        "collision": 32,
+        "win": 96
+      },
+      "winners": 96,
+      "bases": [
+        47,
+        463,
+        719,
+        847,
+        911,
+        1231,
+        1359,
+        1423,
+        1615,
+        1679,
+        1807
+      ],
+      "choices": {
+        "exact": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "win",
+          "gap": 0
+        },
+        "count": {
+          "mask": 47,
+          "vector": [
+            5,
+            16,
+            6,
+            6
+          ],
+          "total": 33,
+          "verdict": "win",
+          "gap": 1
+        },
+        "redundancy": {
+          "mask": 1999,
+          "vector": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "total": 40,
+          "verdict": "win",
+          "gap": 8
+        },
+        "fresh": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "win",
+          "gap": 0
+        },
+        "frozen": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "win",
+          "gap": 0
+        },
+        "greedy": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "win",
+          "gap": 0
+        }
+      },
+      "cuts": {
+        "fresh": {
+          "edges": [
+            1,
+            2,
+            4,
+            8,
+            480,
+            736,
+            864,
+            928,
+            1248,
+            1376,
+            1440,
+            1632,
+            1696,
+            1824
+          ],
+          "false_pass": 0,
+          "false_rejection": 0
+        },
+        "frozen": {
+          "edges": [
+            1,
+            2,
+            4,
+            8,
+            480,
+            736,
+            864,
+            928,
+            1248,
+            1376,
+            1440,
+            1632,
+            1696,
+            1824
+          ],
+          "false_pass": 0,
+          "false_rejection": 0
+        }
+      },
+      "greedy_path": [
+        64,
+        192,
+        193,
+        195,
+        199,
+        207,
+        463
+      ],
+      "cap": [
+        11,
+        22,
+        12,
+        12
+      ]
+    },
+    "D": {
+      "rows": 256,
+      "masks": 8192,
+      "outcomes": {
+        "E": 4096,
+        "I": 2048,
+        "T": 1024,
+        "F": 512,
+        "collision": 350,
+        "win": 162
+      },
+      "winners": 162,
+      "bases": [
+        559,
+        975,
+        7215,
+        7631
+      ],
+      "choices": {
+        "exact": {
+          "mask": 7631,
+          "vector": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "total": 48,
+          "verdict": "win",
+          "gap": 0
+        },
+        "count": {
+          "mask": 559,
+          "vector": [
+            6,
+            28,
+            8,
+            8
+          ],
+          "total": 50,
+          "verdict": "win",
+          "gap": 2
+        },
+        "redundancy": {
+          "mask": 7631,
+          "vector": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "total": 48,
+          "verdict": "win",
+          "gap": 0
+        },
+        "fresh": {
+          "mask": 7631,
+          "vector": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "total": 48,
+          "verdict": "win",
+          "gap": 0
+        },
+        "frozen": {
+          "mask": 7631,
+          "vector": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "total": 48,
+          "verdict": "win",
+          "gap": 0
+        },
+        "greedy": {
+          "mask": 7631,
+          "vector": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "total": 48,
+          "verdict": "win",
+          "gap": 0
+        }
+      },
+      "cuts": {
+        "fresh": {
+          "edges": [
+            1,
+            2,
+            4,
+            8,
+            96,
+            160,
+            288,
+            1536,
+            2560,
+            4608
+          ],
+          "false_pass": 0,
+          "false_rejection": 0
+        },
+        "frozen": {
+          "edges": [
+            1,
+            2,
+            4,
+            8,
+            96,
+            160,
+            288,
+            1536,
+            2560,
+            4608
+          ],
+          "false_pass": 0,
+          "false_rejection": 0
+        }
+      },
+      "greedy_path": [
+        1,
+        3,
+        7,
+        15,
+        79,
+        207,
+        463,
+        1487,
+        3535,
+        7631
+      ],
+      "cap": [
+        13,
+        35,
+        15,
+        15
+      ]
+    },
+    "X": {
+      "rows": 64,
+      "masks": 2048,
+      "outcomes": {
+        "E": 1024,
+        "I": 512,
+        "T": 256,
+        "F": 128,
+        "collision": 62,
+        "win": 66
+      },
+      "winners": 66,
+      "bases": [
+        47,
+        1999
+      ],
+      "choices": {
+        "exact": {
+          "mask": 47,
+          "vector": [
+            5,
+            16,
+            6,
+            6
+          ],
+          "total": 33,
+          "verdict": "win",
+          "gap": 0
+        },
+        "count": {
+          "mask": 47,
+          "vector": [
+            5,
+            16,
+            6,
+            6
+          ],
+          "total": 33,
+          "verdict": "win",
+          "gap": 0
+        },
+        "redundancy": {
+          "mask": 1999,
+          "vector": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "total": 40,
+          "verdict": "win",
+          "gap": 7
+        },
+        "fresh": {
+          "mask": 47,
+          "vector": [
+            5,
+            16,
+            6,
+            6
+          ],
+          "total": 33,
+          "verdict": "win",
+          "gap": 0
+        },
+        "frozen": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "collision",
+          "gap": null
+        },
+        "greedy": {
+          "mask": 47,
+          "vector": [
+            5,
+            16,
+            6,
+            6
+          ],
+          "total": 33,
+          "verdict": "win",
+          "gap": 0
+        }
+      },
+      "cuts": {
+        "fresh": {
+          "edges": [
+            1,
+            2,
+            4,
+            8,
+            96,
+            160,
+            288,
+            544,
+            1056
+          ],
+          "false_pass": 0,
+          "false_rejection": 0
+        },
+        "frozen": {
+          "edges": [
+            1,
+            2,
+            4,
+            8,
+            480,
+            736,
+            864,
+            928,
+            1248,
+            1376,
+            1440,
+            1632,
+            1696,
+            1824
+          ],
+          "false_pass": 30,
+          "false_rejection": 0
+        }
+      },
+      "greedy_path": [
+        32,
+        33,
+        35,
+        39,
+        47
+      ],
+      "cap": [
+        11,
+        22,
+        12,
+        12
+      ]
+    },
+    "L": {
+      "rows": 24,
+      "masks": 2048,
+      "outcomes": {
+        "E": 1024,
+        "I": 512,
+        "T": 256,
+        "F": 128,
+        "collision": 44,
+        "win": 84
+      },
+      "winners": 84,
+      "bases": [
+        47,
+        463,
+        719,
+        847,
+        911
+      ],
+      "choices": {
+        "exact": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "win",
+          "gap": 0
+        },
+        "count": {
+          "mask": 47,
+          "vector": [
+            5,
+            16,
+            6,
+            6
+          ],
+          "total": 33,
+          "verdict": "win",
+          "gap": 1
+        },
+        "redundancy": {
+          "mask": 1999,
+          "vector": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "total": 40,
+          "verdict": "win",
+          "gap": 8
+        },
+        "fresh": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "win",
+          "gap": 0
+        },
+        "frozen": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "win",
+          "gap": 0
+        },
+        "greedy": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "win",
+          "gap": 0
+        }
+      },
+      "cuts": {
+        "fresh": {
+          "edges": [
+            1,
+            2,
+            4,
+            8,
+            224,
+            352,
+            416,
+            608,
+            672,
+            800
+          ],
+          "false_pass": 0,
+          "false_rejection": 0
+        },
+        "frozen": {
+          "edges": [
+            1,
+            2,
+            4,
+            8,
+            480,
+            736,
+            864,
+            928,
+            1248,
+            1376,
+            1440,
+            1632,
+            1696,
+            1824
+          ],
+          "false_pass": 12,
+          "false_rejection": 0
+        }
+      },
+      "greedy_path": [
+        64,
+        192,
+        193,
+        195,
+        199,
+        207,
+        463
+      ],
+      "cap": [
+        11,
+        22,
+        12,
+        12
+      ]
+    },
+    "C": {
+      "rows": 48,
+      "masks": 2048,
+      "outcomes": {
+        "E": 1024,
+        "I": 512,
+        "T": 256,
+        "F": 128,
+        "collision": 64,
+        "win": 64
+      },
+      "winners": 64,
+      "bases": [
+        47
+      ],
+      "choices": {
+        "exact": {
+          "mask": 47,
+          "vector": [
+            5,
+            16,
+            6,
+            6
+          ],
+          "total": 33,
+          "verdict": "win",
+          "gap": 0
+        },
+        "count": {
+          "mask": 47,
+          "vector": [
+            5,
+            16,
+            6,
+            6
+          ],
+          "total": 33,
+          "verdict": "win",
+          "gap": 0
+        },
+        "redundancy": {
+          "mask": 1999,
+          "vector": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "total": 40,
+          "verdict": "collision",
+          "gap": null
+        },
+        "fresh": {
+          "mask": 47,
+          "vector": [
+            5,
+            16,
+            6,
+            6
+          ],
+          "total": 33,
+          "verdict": "win",
+          "gap": 0
+        },
+        "frozen": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "collision",
+          "gap": null
+        },
+        "greedy": {
+          "mask": 47,
+          "vector": [
+            5,
+            16,
+            6,
+            6
+          ],
+          "total": 33,
+          "verdict": "win",
+          "gap": 0
+        }
+      },
+      "cuts": {
+        "fresh": {
+          "edges": [
+            1,
+            2,
+            4,
+            8,
+            32
+          ],
+          "false_pass": 0,
+          "false_rejection": 0
+        },
+        "frozen": {
+          "edges": [
+            1,
+            2,
+            4,
+            8,
+            480,
+            736,
+            864,
+            928,
+            1248,
+            1376,
+            1440,
+            1632,
+            1696,
+            1824
+          ],
+          "false_pass": 32,
+          "false_rejection": 0
+        }
+      },
+      "greedy_path": [
+        1,
+        3,
+        7,
+        15,
+        47
+      ],
+      "cap": [
+        11,
+        22,
+        12,
+        12
+      ]
+    },
+    "K": {
+      "rows": 48,
+      "masks": 2048,
+      "outcomes": {
+        "E": 1024,
+        "I": 512,
+        "T": 256,
+        "F": 128,
+        "collision": 64,
+        "win": 64
+      },
+      "winners": 64,
+      "bases": [
+        463,
+        719,
+        847,
+        911,
+        1231,
+        1359,
+        1423,
+        1615,
+        1679,
+        1807
+      ],
+      "choices": {
+        "exact": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "win",
+          "gap": 0
+        },
+        "count": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "win",
+          "gap": 0
+        },
+        "redundancy": {
+          "mask": 1999,
+          "vector": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "total": 40,
+          "verdict": "win",
+          "gap": 8
+        },
+        "fresh": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "win",
+          "gap": 0
+        },
+        "frozen": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "win",
+          "gap": 0
+        },
+        "greedy": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "win",
+          "gap": 0
+        }
+      },
+      "cuts": {
+        "fresh": {
+          "edges": [
+            1,
+            2,
+            4,
+            8,
+            448,
+            704,
+            832,
+            896,
+            1216,
+            1344,
+            1408,
+            1600,
+            1664,
+            1792
+          ],
+          "false_pass": 0,
+          "false_rejection": 0
+        },
+        "frozen": {
+          "edges": [
+            1,
+            2,
+            4,
+            8,
+            480,
+            736,
+            864,
+            928,
+            1248,
+            1376,
+            1440,
+            1632,
+            1696,
+            1824
+          ],
+          "false_pass": 32,
+          "false_rejection": 0
+        }
+      },
+      "greedy_path": [
+        64,
+        192,
+        193,
+        195,
+        199,
+        207,
+        463
+      ],
+      "cap": [
+        11,
+        22,
+        12,
+        12
+      ]
+    },
+    "J": {
+      "rows": 96,
+      "masks": 2048,
+      "outcomes": {
+        "E": 1024,
+        "I": 512,
+        "T": 256,
+        "F": 128,
+        "collision": 128
+      },
+      "winners": 0,
+      "bases": [],
+      "choices": {
+        "exact": null,
+        "count": null,
+        "redundancy": {
+          "mask": 1999,
+          "vector": [
+            10,
+            10,
+            10,
+            10
+          ],
+          "total": 40,
+          "verdict": "collision",
+          "gap": null
+        },
+        "fresh": null,
+        "frozen": {
+          "mask": 463,
+          "vector": [
+            8,
+            8,
+            8,
+            8
+          ],
+          "total": 32,
+          "verdict": "collision",
+          "gap": null
+        },
+        "greedy": null
+      },
+      "cuts": {
+        "fresh": {
+          "edges": [
+            0
+          ],
+          "false_pass": 0,
+          "false_rejection": 0
+        },
+        "frozen": {
+          "edges": [
+            1,
+            2,
+            4,
+            8,
+            480,
+            736,
+            864,
+            928,
+            1248,
+            1376,
+            1440,
+            1632,
+            1696,
+            1824
+          ],
+          "false_pass": 96,
+          "false_rejection": 0
+        }
+      },
+      "greedy_path": [],
+      "cap": [
+        11,
+        22,
+        12,
+        12
+      ]
+    },
+    "H": {
+      "rows": 512,
+      "masks": 8192,
+      "outcomes": {
+        "E": 4096,
+        "I": 2048,
+        "T": 1024,
+        "F": 512,
+        "collision": 384,
+        "win": 128
+      },
+      "winners": 128,
+      "bases": [
+        559
+      ],
+      "choices": {
+        "exact": {
+          "mask": 559,
+          "vector": [
+            6,
+            28,
+            8,
+            8
+          ],
+          "total": 50,
+          "verdict": "win",
+          "gap": 0
+        },
+        "count": {
+          "mask": 559,
+          "vector": [
+            6,
+            28,
+            8,
+            8
+          ],
+          "total": 50,
+          "verdict": "win",
+          "gap": 0
+        },
+        "redundancy": {
+          "mask": 7631,
+          "vector": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "total": 48,
+          "verdict": "collision",
+          "gap": null
+        },
+        "fresh": {
+          "mask": 559,
+          "vector": [
+            6,
+            28,
+            8,
+            8
+          ],
+          "total": 50,
+          "verdict": "win",
+          "gap": 0
+        },
+        "frozen": {
+          "mask": 7631,
+          "vector": [
+            12,
+            12,
+            12,
+            12
+          ],
+          "total": 48,
+          "verdict": "collision",
+          "gap": null
+        },
+        "greedy": {
+          "mask": 559,
+          "vector": [
+            6,
+            28,
+            8,
+            8
+          ],
+          "total": 50,
+          "verdict": "win",
+          "gap": 0
+        }
+      },
+      "cuts": {
+        "fresh": {
+          "edges": [
+            1,
+            2,
+            4,
+            8,
+            32,
+            512
+          ],
+          "false_pass": 0,
+          "false_rejection": 0
+        },
+        "frozen": {
+          "edges": [
+            1,
+            2,
+            4,
+            8,
+            96,
+            160,
+            288,
+            1536,
+            2560,
+            4608
+          ],
+          "false_pass": 34,
+          "false_rejection": 0
+        }
+      },
+      "greedy_path": [
+        1,
+        3,
+        7,
+        15,
+        47,
+        559
+      ],
+      "cap": [
+        13,
+        35,
+        15,
+        15
+      ]
+    },
+    "U": {
+      "rows": 2,
+      "masks": 4,
+      "outcomes": {
+        "collision": 2,
+        "win": 2
+      },
+      "winners": 2,
+      "bases": [
+        1
+      ],
+      "choices": {
+        "exact": {
+          "mask": 1,
+          "vector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "total": 8,
+          "verdict": "win",
+          "gap": 0
+        },
+        "count": {
+          "mask": 1,
+          "vector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "total": 8,
+          "verdict": "win",
+          "gap": 0
+        },
+        "redundancy": {
+          "mask": 3,
+          "vector": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "total": 12,
+          "verdict": "win",
+          "gap": 4
+        },
+        "fresh": {
+          "mask": 1,
+          "vector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "total": 8,
+          "verdict": "win",
+          "gap": 0
+        },
+        "frozen": {
+          "mask": 1,
+          "vector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "total": 8,
+          "verdict": "win",
+          "gap": 0
+        },
+        "greedy": {
+          "mask": 1,
+          "vector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "total": 8,
+          "verdict": "win",
+          "gap": 0
+        }
+      },
+      "cuts": {
+        "fresh": {
+          "edges": [
+            1
+          ],
+          "false_pass": 0,
+          "false_rejection": 0
+        },
+        "frozen": {
+          "edges": [
+            1
+          ],
+          "false_pass": 0,
+          "false_rejection": 0
+        }
+      },
+      "greedy_path": [
+        1
+      ],
+      "cap": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "V": {
+      "rows": 2,
+      "masks": 4,
+      "outcomes": {
+        "collision": 3,
+        "win": 1
+      },
+      "winners": 1,
+      "bases": [
+        1
+      ],
+      "choices": {
+        "exact": {
+          "mask": 1,
+          "vector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "total": 8,
+          "verdict": "win",
+          "gap": 0
+        },
+        "count": {
+          "mask": 1,
+          "vector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "total": 8,
+          "verdict": "win",
+          "gap": 0
+        },
+        "redundancy": {
+          "mask": 3,
+          "vector": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "total": 12,
+          "verdict": "collision",
+          "gap": null
+        },
+        "fresh": {
+          "mask": 1,
+          "vector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "total": 8,
+          "verdict": "win",
+          "gap": 0
+        },
+        "frozen": {
+          "mask": 1,
+          "vector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "total": 8,
+          "verdict": "win",
+          "gap": 0
+        },
+        "greedy": {
+          "mask": 1,
+          "vector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "total": 8,
+          "verdict": "win",
+          "gap": 0
+        }
+      },
+      "cuts": {
+        "fresh": {
+          "edges": [
+            1
+          ],
+          "false_pass": 1,
+          "false_rejection": 0
+        },
+        "frozen": {
+          "edges": [
+            1
+          ],
+          "false_pass": 1,
+          "false_rejection": 0
+        }
+      },
+      "greedy_path": [
+        1
+      ],
+      "cap": [
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    "W": {
+      "rows": 2,
+      "masks": 4,
+      "outcomes": {
+        "collision": 4
+      },
+      "winners": 0,
+      "bases": [],
+      "choices": {
+        "exact": null,
+        "count": null,
+        "redundancy": {
+          "mask": 3,
+          "vector": [
+            3,
+            3,
+            3,
+            3
+          ],
+          "total": 12,
+          "verdict": "collision",
+          "gap": null
+        },
+        "fresh": {
+          "mask": 1,
+          "vector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "total": 8,
+          "verdict": "collision",
+          "gap": null
+        },
+        "frozen": {
+          "mask": 1,
+          "vector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "total": 8,
+          "verdict": "collision",
+          "gap": null
+        },
+        "greedy": {
+          "mask": 1,
+          "vector": [
+            2,
+            2,
+            2,
+            2
+          ],
+          "total": 8,
+          "verdict": "collision",
+          "gap": null
+        }
+      },
+      "cuts": {
+        "fresh": {
+          "edges": [
+            1
+          ],
+          "false_pass": 2,
+          "false_rejection": 0
+        },
+        "frozen": {
+          "edges": [
+            1
+          ],
+          "false_pass": 2,
+          "false_rejection": 0
+        }
+      },
+      "greedy_path": [
+        1
+      ],
+      "cap": [
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  "regressions": {
+    "guess": {
+      "2": {
+        "blind": "1/2",
+        "authenticated": 1
+      },
+      "3": {
+        "blind": "1/3",
+        "authenticated": 1
+      },
+      "4": {
+        "blind": "1/4",
+        "authenticated": 1
+      },
+      "5": {
+        "blind": "1/5",
+        "authenticated": 1
+      },
+      "6": {
+        "blind": "1/6",
+        "authenticated": 1
+      }
+    },
+    "forbidden": {
+      "1": [
+        1,
+        2
+      ],
+      "2": [
+        0,
+        2
+      ],
+      "3": [
+        2
+      ],
+      "4": [
+        0,
+        1
+      ],
+      "5": [
+        1
+      ],
+      "6": [
+        0
+      ],
+      "7": []
+    }
+  }
+}

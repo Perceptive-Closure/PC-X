@@ -889,14 +889,19 @@
       "SOURCE-PINS.json",
       "theorems/T37/STATEMENT.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "7630e8597c799a0a4054dda803d13c6ddc5cf5a3a3b0850d3222f5117fc2beee",
     "result_path": "theorems/T37/prove/PROOF.md",
     "reviewer": "check_t37",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "Normative representation, calibration and authority are external."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "theorems/T37/prove/PROOF.md": "a33fc688590c84bd4b00b112e9fe5d7ff60597c4580fea561f09bea0ef7dab1e"
+    },
+    "decision_record": {
+      "theorems/T37/DISPOSITION.md": "3d86b1967bc072f828cfb98bc3d59c44f7930bedc1f81d251874e255f2488b42"
     }
   },
   {
@@ -909,12 +914,14 @@
       "SOURCE-PINS.json",
       "theorems/T37/STATEMENT.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "7630e8597c799a0a4054dda803d13c6ddc5cf5a3a3b0850d3222f5117fc2beee",
     "result_path": "theorems/T37/break/ATTACK.md",
     "reviewer": "check_t37",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "Normative representation, calibration and authority are external."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "theorems/T37/break/ATTACK.md": "0d93ac3a5f8fa4f8625678284608330d0f594b00076d17b5fb9f8be16eb4f391",
       "theorems/T37/break/attack.py": "d2bc28af4a04160d9b58f3cbfa35480d2c995af869dad2579a6e88e749c5ae34",
@@ -926,6 +933,9 @@
     },
     "reviewed_files": {
       "theorems/T37/prove/PROOF.md": "a33fc688590c84bd4b00b112e9fe5d7ff60597c4580fea561f09bea0ef7dab1e"
+    },
+    "decision_record": {
+      "theorems/T37/DISPOSITION.md": "3d86b1967bc072f828cfb98bc3d59c44f7930bedc1f81d251874e255f2488b42"
     }
   },
   {
@@ -938,12 +948,14 @@
       "SOURCE-PINS.json",
       "theorems/T37/STATEMENT.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "7630e8597c799a0a4054dda803d13c6ddc5cf5a3a3b0850d3222f5117fc2beee",
     "result_path": "theorems/T37/prior/NOVELTY.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "Normative representation, calibration and authority are external."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "theorems/T37/prior/FIRST.md": "30ee045d1b80d1a565bbc646c4a188b39d648e7cde5a1d414e95db7bd8b2c796",
       "theorems/T37/prior/FIRST.md.sha256": "3dd2f58557f9a791d7e1450a70d08aa4e5fb04f96441ec93ab0d4cf126633b7f",
@@ -951,6 +963,9 @@
     },
     "reviewed_files": {
       "theorems/T37/prove/PROOF.md": "a33fc688590c84bd4b00b112e9fe5d7ff60597c4580fea561f09bea0ef7dab1e"
+    },
+    "decision_record": {
+      "theorems/T37/DISPOSITION.md": "3d86b1967bc072f828cfb98bc3d59c44f7930bedc1f81d251874e255f2488b42"
     }
   },
   {
@@ -963,12 +978,26 @@
       "SOURCE-PINS.json",
       "theorems/T37/STATEMENT.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "7630e8597c799a0a4054dda803d13c6ddc5cf5a3a3b0850d3222f5117fc2beee",
     "result_path": "theorems/T37/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Reconstruct independently before inspecting author proof."
+    "unresolved_objections": [
+      "Normative representation, calibration and authority are external."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "theorems/T37/check/FIRST.md": "cc914009fb04a769383bde212980b947f757331f9fe93fa7d6a3940e21786537",
+      "theorems/T37/check/FIRST.sha256": "ad3b48bf938918aef61ad724598705f800d6eb74e4932261103e66ce9d59b5c8",
+      "theorems/T37/check/INDEPENDENT-CHECK.md": "e603c9150ac9e04468d42b3172d218d4ea0bd7b768f82f15e2e4b4829472f75e"
+    },
+    "reviewed_files": {
+      "theorems/T37/prove/PROOF.md": "a33fc688590c84bd4b00b112e9fe5d7ff60597c4580fea561f09bea0ef7dab1e",
+      "theorems/T37/break/ATTACK.md": "0d93ac3a5f8fa4f8625678284608330d0f594b00076d17b5fb9f8be16eb4f391"
+    },
+    "decision_record": {
+      "theorems/T37/DISPOSITION.md": "3d86b1967bc072f828cfb98bc3d59c44f7930bedc1f81d251874e255f2488b42"
+    }
   },
   {
     "job_id": "prove_t38",
@@ -1022,19 +1051,28 @@
   {
     "job_id": "prior_t38",
     "claim_version": "G0/v0",
-    "owner": null,
+    "owner": "/root/prior_t38",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
       "theorems/T38/STATEMENT.md"
     ],
-    "status": "queued",
+    "status": "returned",
     "input_hash": "0b1cd320d75462ada3e1b6c4b3cb218c6a980f51241872b1ca42d19b649c0abc",
     "result_path": "theorems/T38/prior/NOVELTY.md",
     "reviewer": "parent",
     "unresolved_objections": [],
-    "next_action": "Search from v0 and primary sources, then recheck final statement."
+    "next_action": "Parent adjudication and replay.",
+    "artifacts": {
+      "theorems/T38/prior/FIRST.md": "e0c934eaf4d61f53cfb8f4961d0a3f1e1ee18b6c21c43440605c496a39fa92c3",
+      "theorems/T38/prior/FIRST.md.sha256": "407ce5d5d83deaa7ac61c5b9d3360e9b7321a4b87374598d1c894abe8646ce8e",
+      "theorems/T38/prior/NOVELTY.md": "581726359c94dc33dc67372f8f18329bb412238955a85ac0ba3773226b19e817",
+      "theorems/T38/prior/NOVELTY.md.sha256": "fd0d44feb5617e3832304c790c4a966c1b7f46d032c8ae7e263f1b812ae44ae6"
+    },
+    "reviewed_files": {
+      "theorems/T38/prove/PROOF.md": "236392ec1b50d3e547b72bfd9395380b885123573aa70642f49e8b87041b7680"
+    }
   },
   {
     "job_id": "check_t38",
@@ -1097,7 +1135,7 @@
   {
     "job_id": "break_t40",
     "claim_version": "G0/v0 + R1 R2 R3 R4",
-    "owner": null,
+    "owner": "/root/break_t40",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
@@ -1107,17 +1145,37 @@
       "theorems/T40/ANCHOR-QUESTION.md",
       "theorems/T40/ROUND-QUESTION.md"
     ],
-    "status": "queued",
+    "status": "returned",
     "input_hash": "a1e2a0248c5506a1adbc74246023a462e061cf027cfd90538f83b4d08231974f",
     "result_path": "theorems/T40/break/ATTACK.md",
     "reviewer": "check_t40",
     "unresolved_objections": [],
-    "next_action": "Lock FIRST.md before proof access. Initial inputs include RECEIPT, ANCHOR, ROUND questions. For theoretical reviews lock first then include prove/PROOF.md A–K plus the separate proofs, ROUND-CAPS.md and verification/Rounds.md."
+    "next_action": "Parent adjudication and replay.",
+    "artifacts": {
+      "theorems/T40/break/ATTACK.md": "3cc1f5fb93a1efe813e2364aa31e2bb30c9748796d7a7cc97c67bdb39ac1d967",
+      "theorems/T40/break/attack.py": "f570b0b2472e78356437854852d53ee63641fb1e30de1207ce03c02d4f0ea337",
+      "theorems/T40/break/audit.json": "42d62f9edd460ca4a2e67eee923dab44e85b2fa46b2438854d3fabe14c49f7dc",
+      "theorems/T40/break/audit.py": "ca4fccd1aec926ab4e94c5f5762d4ec5a76c0a0c44d1c17f792b2af1f4f6c533",
+      "theorems/T40/break/blind.json": "3a0e5a5b0de47ce77f287c4cd864281093e6ffec81d058632bd9c4d48ec3245e",
+      "theorems/T40/break/FIRST.md": "ce37bd26cf4d3d26c5c8b853bfb6a0094966c74da1b51b4f799fbe7b41655a93",
+      "theorems/T40/break/FIRST.sha256": "8497be28532517c7d9698da296a64ee1f858ddeabe981bc3f60e9edfa3a03761"
+    },
+    "reviewed_files": {
+      "theorems/T40/prove/PROOF.md": "027b99a08ad531c93d658f8a7e0df07d26e1166cf28762130c751cbade79285b",
+      "theorems/T40/ANCHOR-PROOF.md": "abea24c20d5c95e6c7e79ce036bb27c579ddad77d1da6eec00cfb373b10f89ff",
+      "theorems/T40/RECEIPT-PROOF.md": "66df39478cd307049ca24bf00b9e9813bc2523352f9640380eb6085306245cc1",
+      "theorems/T40/ROUND-PROOF.md": "38a157c5d876665dd3267f18d4438abcfa631bda0a6135044acc76f61d199c6f",
+      "theorems/T40/ROUND-CAPS.md": "30969e1cfb1066120d97789cc085ed3d9b361f25c953f0431e8ea67b7daa2307",
+      "verification/Rounds.md": "784c911493e8c9b660a28c5002d8061a4332203cd1aeb9e23a9308bb6ac4d32c",
+      "verification/Rounds.lean": "6ccfb446d577d627d2cbcce8473eeb28c4f0c6ceb72d56879dede78b2d9239e5",
+      "theorems/T40/prove/Anchor.lean": "e4ca5cf3d1cd3a568f196b833c16e4735cfa46e87bc13a7bf04b51e55ce0a8df",
+      "theorems/T40/prove/replay.py": "4c46e8570ce38306a5c41cacaf5c33ce8c4a916212e4a450ad2f7f3537d71f9f"
+    }
   },
   {
     "job_id": "prior_t40",
     "claim_version": "G0/v0 + R1 R2 R3 R4",
-    "owner": null,
+    "owner": "/root/prior_t40",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
@@ -1127,7 +1185,7 @@
       "theorems/T40/ANCHOR-QUESTION.md",
       "theorems/T40/ROUND-QUESTION.md"
     ],
-    "status": "queued",
+    "status": "running",
     "input_hash": "a1e2a0248c5506a1adbc74246023a462e061cf027cfd90538f83b4d08231974f",
     "result_path": "theorems/T40/prior/NOVELTY.md",
     "reviewer": "parent",
@@ -1145,10 +1203,12 @@
       "theorems/T40/STATEMENT.md",
       "theorems/T40/RECEIPT-QUESTION.md",
       "theorems/T40/ANCHOR-QUESTION.md",
-      "theorems/T40/ROUND-QUESTION.md"
+      "theorems/T40/ROUND-QUESTION.md",
+      "theorems/T40/SCOPE-v1.1.md",
+      "verification/Rounds.md"
     ],
     "status": "queued",
-    "input_hash": "a1e2a0248c5506a1adbc74246023a462e061cf027cfd90538f83b4d08231974f",
+    "input_hash": "53c5077760bde461e408046bc8e9e5f6c7033cdc8c89750afc1d03491d00992e",
     "result_path": "theorems/T40/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
     "unresolved_objections": [],
@@ -1672,12 +1732,30 @@
       "SOURCE-PINS.json",
       "experiments/EXP-X25/QUESTION.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "16666c125682523694e2349e35ab751e3aad343e74f0e643ff018b226933f9b7",
     "result_path": "experiments/EXP-X25/primary/REPORT.md",
     "reviewer": "replay_x25",
-    "unresolved_objections": [],
-    "next_action": "Register protocol, then implement and run controlled fixture."
+    "unresolved_objections": [
+      "Hidden recipients outside the fixture remain unmeasured. No field rates."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "experiments/EXP-X25/primary/PROTOCOL.md": "9fa263608fcbac66c425cd941a357deb8fbf972c5712883da4e5d73b70c2775d",
+      "experiments/EXP-X25/primary/PROTOCOL.sha256": "d51252e1ed9ad512ea13d6bc02db59188611917e9d013c274398724fde13c4cf",
+      "experiments/EXP-X25/primary/REPORT.md": "9c66bf7fe7970485267286e8d7d95e7043a8204ba1f1fb2fdc37ca845dbae2f7",
+      "experiments/EXP-X25/primary/results.json": "4da0360dc2f4eed033f43f749b67bf6b47d09aa089885cabc489970d2ca8017d",
+      "experiments/EXP-X25/primary/run.py": "4f965eb476586fc2d9b007dc4e43ffd99b9d06299709ffd80c6232db8ae812ca",
+      "experiments/EXP-X25/primary/run.sha256": "625e9e8e34ef152dbf90706f05535ad1f3d9416a6325d75ab1387996a07334e9"
+    },
+    "reviewed_files": {
+      "theorems/T38/prove/PROOF.md": "236392ec1b50d3e547b72bfd9395380b885123573aa70642f49e8b87041b7680",
+      "theorems/T38/break/ATTACK.md": "d878cb7dd1ffaa1a63894d03e7bcf538d594e9ec517e30c4fcbb66da4da1d58b"
+    },
+    "decision_record": {
+      "experiments/EXP-X25/REPRODUCE.md": "1328f6c1522851bf7d7f246bcb200b5c3f3adf745f82f29b2b128972ce38ae78",
+      "experiments/EXP-X25/LIMITATIONS.md": "8ce96df7335976748742ef6f041ba53df79e7fd1be3d51c59abe40498b251072"
+    }
   },
   {
     "job_id": "replay_x25",
@@ -1690,17 +1768,33 @@
       "experiments/EXP-X25/QUESTION.md",
       "experiments/EXP-X25/primary/PROTOCOL.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "f027ec7369a18544912f7553bc4cf7768b3cdd33dd4e87ce237cc34ac1101bd6",
     "result_path": "experiments/EXP-X25/independent/REPORT.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+    "unresolved_objections": [
+      "Hidden recipients outside the fixture remain unmeasured. No field rates."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "experiments/EXP-X25/independent/forecast.json": "b0588ca765c9944826d7ed53531934793be96dc83930a927bbea0aae6ad35b9e",
+      "experiments/EXP-X25/independent/LOCK.txt": "836a1c6889b2aec9e2940120f5cec63954fc10890366cedfa8089c296a6a1c94",
+      "experiments/EXP-X25/independent/replay.py": "abb0e05f0d2be97c39732086d8b535bfdb9b9ff632b74be022c6eb1e08f57dac",
+      "experiments/EXP-X25/independent/REPORT.md": "7e5811e80c119ad0a4df31f98c7f5cf338a870a27f457d8c06bbbfa88c1bed7b"
+    },
+    "reviewed_files": {
+      "experiments/EXP-X25/primary/PROTOCOL.md": "9fa263608fcbac66c425cd941a357deb8fbf972c5712883da4e5d73b70c2775d",
+      "experiments/EXP-X25/primary/results.json": "4da0360dc2f4eed033f43f749b67bf6b47d09aa089885cabc489970d2ca8017d"
+    },
+    "decision_record": {
+      "experiments/EXP-X25/REPRODUCE.md": "1328f6c1522851bf7d7f246bcb200b5c3f3adf745f82f29b2b128972ce38ae78",
+      "experiments/EXP-X25/LIMITATIONS.md": "8ce96df7335976748742ef6f041ba53df79e7fd1be3d51c59abe40498b251072"
+    }
   },
   {
     "job_id": "run_x26",
     "claim_version": "G0/v0 + scope 1.1",
-    "owner": null,
+    "owner": "/root/run_x26",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
@@ -1708,27 +1802,37 @@
       "experiments/EXP-X26/QUESTION.md",
       "theorems/T39/SCOPE-v1.1.md"
     ],
-    "status": "queued",
+    "status": "returned",
     "input_hash": "43403a1af7a4f9fc4342fde04fe51dc04f7bb373ea524c9b874996f41360e74f",
     "result_path": "experiments/EXP-X26/primary/REPORT.md",
     "reviewer": "replay_x26",
     "unresolved_objections": [],
-    "next_action": "Register protocol, then implement and run controlled fixture.",
+    "next_action": "Parent adjudication and replay.",
     "review_target": "theorems/T39/SCOPE-v1.1.md",
-    "review_digest": "ba0b9c864965a1a2d319a3e37a143c8f32c394a4642a229524d6ead04db3b172"
+    "review_digest": "ba0b9c864965a1a2d319a3e37a143c8f32c394a4642a229524d6ead04db3b172",
+    "artifacts": {
+      "experiments/EXP-X26/primary/designs.csv": "4a5fba280bfed4cef469b149e58cda70fc8b7f290ea3588a072895b71b5e8feb",
+      "experiments/EXP-X26/primary/LOCK.txt": "7e67f5c9a25c2aceec188c64d5fd18d85373690924e3cafca7745846a0dfa930",
+      "experiments/EXP-X26/primary/PROTOCOL.md": "d06cc3a5cf988f7a16a5d0e1a72c88b5656a5bfebbd6c07440e88f771fd283c5",
+      "experiments/EXP-X26/primary/REPORT.md": "5a640c06e6e77ff187992c938d10f9c27daf39685350e0c636148edf16eb54d9",
+      "experiments/EXP-X26/primary/run.py": "3907cda0aa107b61d12919c6786255ac09f141ed436f0a7cd1525645b4d5d9f2",
+      "experiments/EXP-X26/primary/summary.json": "97c8f38a610bd0706c8bbb41c6075a8a518a8251582730209415dd707e505af1",
+      "experiments/EXP-X26/primary/worlds.csv": "5c928cbc72c74345d29ba44802ee07eb81fc288799476785f76127298bf044e2"
+    }
   },
   {
     "job_id": "replay_x26",
     "claim_version": "G0/v0 + scope 1.1",
-    "owner": null,
+    "owner": "/root/replay_x26",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
-      "experiments/EXP-X26/QUESTION.md"
+      "experiments/EXP-X26/QUESTION.md",
+      "experiments/EXP-X26/primary/PROTOCOL.md"
     ],
-    "status": "queued",
-    "input_hash": "4dff70bf504ac2b5585456671951f321db35f9392250019b457b1ac00336bbac",
+    "status": "running",
+    "input_hash": "c94a811851c60bef0de5ef92829f3584e0a6656049af8acca241ddd4a304c33f",
     "result_path": "experiments/EXP-X26/independent/REPORT.md",
     "reviewer": "parent",
     "unresolved_objections": [],
@@ -1739,7 +1843,7 @@
   {
     "job_id": "run_x27",
     "claim_version": "G0/v0 + R1 R2 R3 R4",
-    "owner": null,
+    "owner": "/root/run_x27",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
@@ -1749,7 +1853,7 @@
       "theorems/T40/ANCHOR-QUESTION.md",
       "theorems/T40/ROUND-QUESTION.md"
     ],
-    "status": "queued",
+    "status": "running",
     "input_hash": "c0dd77806825e2f1067bcdd2811710ad1faad7cb89c321cc8426fd76a2b95378",
     "result_path": "experiments/EXP-X27/primary/REPORT.md",
     "reviewer": "replay_x27",

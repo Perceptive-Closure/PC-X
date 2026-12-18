@@ -1,0 +1,82 @@
+{
+  "schedule": [
+    {
+      "q": 2,
+      "d": 2,
+      "cases": 144,
+      "mismatches": 0,
+      "average_scope": {
+        "caps": [
+          2,
+          1
+        ],
+        "prices": [
+          0,
+          1
+        ],
+        "first": [
+          0,
+          1
+        ],
+        "worst": 1,
+        "uniform_mean": "1/2"
+      }
+    },
+    {
+      "q": 2,
+      "d": 3,
+      "cases": 576,
+      "mismatches": 0
+    },
+    {
+      "q": 3,
+      "d": 2,
+      "cases": 225,
+      "mismatches": 0
+    }
+  ],
+  "availability": [
+    {
+      "k": 2,
+      "fixed_plan": [
+        3,
+        false,
+        0,
+        [
+          2,
+          3
+        ]
+      ],
+      "adaptive": "read j then parity j"
+    },
+    {
+      "k": 3,
+      "fixed_plan": [
+        4,
+        false,
+        0,
+        [
+          3,
+          4,
+          5
+        ]
+      ],
+      "adaptive": "read j then parity j"
+    },
+    {
+      "k": 4,
+      "fixed_plan": [
+        5,
+        false,
+        0,
+        [
+          4,
+          5,
+          6,
+          7
+        ]
+      ],
+      "adaptive": "read j then parity j"
+    }
+  ]
+}

@@ -623,5 +623,60 @@
       "compare.py"
     ],
     "expect": []
+  },
+  {
+    "name": "X25 primary",
+    "cwd": "experiments/EXP-X25/primary",
+    "args": [
+      "python",
+      "run.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "X25 independent",
+    "cwd": "experiments/EXP-X25/independent",
+    "args": [
+      "python",
+      "replay.py"
+    ],
+    "expect": [
+      "0 unmatched"
+    ]
+  },
+  {
+    "name": "T40 blind",
+    "cwd": "theorems/T40/break",
+    "args": [
+      "python",
+      "../../../verification/json_output.py",
+      "blind.json",
+      "attack.py"
+    ],
+    "expect": [
+      "blind.json"
+    ]
+  },
+  {
+    "name": "T40 audit",
+    "cwd": "theorems/T40/break",
+    "args": [
+      "python",
+      "../../../verification/json_output.py",
+      "audit.json",
+      "audit.py"
+    ],
+    "expect": [
+      "audit.json"
+    ]
+  },
+  {
+    "name": "X26 primary",
+    "cwd": "experiments/EXP-X26/primary",
+    "args": [
+      "python",
+      "run.py"
+    ],
+    "expect": []
   }
 ]

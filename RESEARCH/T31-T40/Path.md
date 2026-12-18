@@ -76,3 +76,10 @@ The prior-work worker noticed that the outer T36 iteration needs only diagonal s
 Original blind breaker returned a separate sealed T36 reset attack, followed by an audit of afade0a5. Independent check covered 151,875 two-state cases and the construction through n=10. Parent replay passed the separate scripts. T36 adopted in corrected scope. X24 all 48 prices agree. Solver path or delivery choices sometimes differ among equally optimal decisions. The T37 prior study gives a veto-recovery reduction to decision-tree direct sum.
 
 44 adjudicated, 6 returned, 3 running, 9 queued.
+
+
+## 2026-12-18T21:13:48+00:00 · T37, X25, X26 controls and the receipt decoder
+
+Closed T37. X25 reproduced 139 records, including the one coupled allocation rejected by an independent-event envelope. The T38 prior search identified a direct polymatroid reduction. On X26 the primary reported 667 wins and 239 false passes with obsolete cuts. Its byte comparison and both T40 attack programs passed on parent replay. Accepted the T40 attack on pre-answer storage and the limits of a capacity argument. SCOPE-v1.1 keeps the proofs pinned and supplies an isolated unit-cost availability example and the corrected weak inequality.
+
+50 adjudicated, 6 returned, 3 queued, 3 running.
