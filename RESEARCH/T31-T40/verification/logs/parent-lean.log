@@ -1,0 +1,13 @@
+Lean31 (Lean 4.21.0, separate temporary source copy)
+'T31.first' depends on axioms: [propext, Classical.choice, Quot.sound]
+'T31.switching' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+
+Lean32 (Lean 4.21.0, separate temporary source copy)
+'T32.exactDual' depends on axioms: [propext, Classical.choice, Quot.sound]
+
+
+
+Lean32b (Lean 4.21.0, separate temporary source copy)
+'BreakT32.dual' depends on axioms: [propext, Classical.choice, Quot.sound]

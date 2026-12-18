@@ -1,0 +1,6 @@
+baseline {'total': 531441, 'dominance': 104976, 'exact': 6561, 'service': 58400, 'both_win_utility': 6279, 'both_win_cost': 25920}
+lex first service d,s,r,(D cost,units),(E cost,units) ((0, 0, 0, 0), (0, 0, 1, 1), (0, 0, 1, 1), (None, 0), (2, 1))
+lex first both_win_utility d,s,r,(D cost,units),(E cost,units) ((0, 0, 1, 1), (0, 0, 2, 2), (0, 0, 2, 2), (2, 1), (2, 2))
+lex first both_win_cost d,s,r,(D cost,units),(E cost,units) ((0, 0, 1, 1), (1, 1, 0, 0), (1, 1, 0, 0), (2, 1), (1, 1))
+U1: 100 bit-indexed pure plans per route pass endpoint bounds
+U1 attaining family exact rational sample rows 4680

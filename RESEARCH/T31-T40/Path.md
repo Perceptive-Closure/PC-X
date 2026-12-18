@@ -9,3 +9,14 @@ The reference PDF SHA-256 and all seven scoped trees were verified before dispat
 2026-12-18T19:54:31.551630+00:00 · Source reconciliation covers 87 numbered results, 110 index rows and X01–X17. Both original PDF hashes matched. Historical clean-archive subset replays passed for X14, X16 and X17. The parent derived U1, a separate T34/X21 question on the exact price of a stronger positive utility floor. Its initial extrapolation to an additional exposure floor failed. A new one-bit proof and exact vertex checks await independent review. X28 draw law and local custody registered before seeds or fixtures. Remaining jobs are in QUEUE.json. The worker limit observed is three concurrent children.
 
 2026-12-18T19:55:58.729182+00:00 · R1 supplementary problem and argument frozen. Zero-answer extraction produces a two-stage row-space program under full product support. A graph constrains pre-purchases to a vertex cover when only one slot remains. T40/X27 review will test this claim and the failure of both stronger extrapolations.
+
+
+## 2026-12-18T20:06:43+00:00 · First proof and adversarial passes
+
+The T31 command test is exact only after fixing decision duration, cost and winning reachability. A hidden pre-effect defeats the unmodified test. T32 on complete rows reduces to B.29a. The parent reproduced the empty-table hole in the author fixture verifier and added a rejected-input check. T33 prices 1/2/3 and incomparable minima passed. The U1 first text was overbroad about total variation. The reviewer independently derived the frontier, challenged the wording and rechecked U1.1 (befbbf02). The T39 partial-order result needs supervisor-only optional actions, consistent records and fixed caps. Scope 1.1 is the target of further reviews. Parent clean replay including three Lean files passed with Python verification/replay.py --lean. The local source branch preserves exact evidence bytes with .gitattributes.
+
+12 returned, 47 queued, 3 running.
+
+2026-12-18T20:10:04.833765+00:00 · Both X17 native implementations reran from clean pinned Git archives with public historical seeds. Each of 40 cells contains 4,096 attempts. Both compressed and decoded indexes matched exactly. See verification/native17.py and logs. The X28 primary protocol 61cf93b6 was bound before the replay worker. Separate disclosed additional controls exercise avoidable shield delays. No prospective opening yet.
+
+2026-12-18T20:11:37.089059+00:00 · T40 R2 generalized the zero-input step to full affine fibers sharing an origin in multiple stages. A disjoint-fiber address instance recovers an exponential gap. Added before T40/X27 dispatch. X28 reproducer requested a public trace schema for independent physical scoring. Runner to issue a pre-opening addendum while leaving the original protocol immutable.

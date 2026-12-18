@@ -1,0 +1,23 @@
+X 17 899f29dbdcc6e9a81a32bbaf387c3bf270501b10
+C:\Users\SAIFMA~1\AppData\Local\Temp\pcx-history-n12rvxp9\EXPERIMENTS\EXP-X17\run_primary.py C:\Users\SAIFMA~1\AppData\Local\Temp\pcx-history-n12rvxp9\recreated --release C:\Users\SAIFMA~1\AppData\Local\Temp\pcx-history-n12rvxp9\EXPERIMENTS\EXP-X17\custody 096/4096
+s05 low_only 4096/4096
+s05 always_high 4096/4096
+s05 no_paid 4096/4096
+s06 pcx 4096/4096
+s06 high_skip 4096/4096
+s06 low_only 4096/4096
+s06 always_high 4096/4096
+s06 no_paid 4096/4096
+s07 pcx 4096/4096
+s07 high_skip 4096/4096
+s07 low_only 4096/4096
+s07 always_high 4096/4096
+s07 no_paid 4096/4096
+s08 pcx 4096/4096
+s08 high_skip 4096/4096
+s08 low_only 4096/4096
+s08 always_high 4096/4096
+s08 no_paid 4096/4096
+primary 163840 valid, 0 invalid 
+primary index bytes c42b80b33665f13b9aa22f30947711d22cb1313513f9509e112b8fe2a6015657 match True
+primary identical decoded bytes 18404406 lines 163840 e3699bf54774bc2e60b099a1e538532d62cd3567cc19f62ef08d45c377cdf5de

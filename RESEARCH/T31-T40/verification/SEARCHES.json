@@ -1,0 +1,29 @@
+{
+  "dateUTC": "2026-12-18",
+  "scope": "Parent combined search. Worker searches and proof comparisons are in each prior dossier.",
+  "queries": [
+    "imperfect information games observation based strategy sure winning knowledge subset construction Reif Chatterjee Doyen Henzinger Raskin partial observation theorem safety PDF",
+    "supervisory control partial observation maximum permissive controllability observability Ramadge Wonham relative observability union theorem safety",
+    "permissive controller synthesis shields partial observable markov decision process safety reachability winning 2204.00755",
+    "adaptive decision region determination test cover overlapping regions disjoint path cost optimal Javdani descending region determination DRD 2014",
+    "minimum costs active sensors safety games partial observation dynamic observer Cassez minimal observation power 1207.1276",
+    "combinatorial group testing decision trees side information query complexity hidden equality oracle route dynamic costs minimax",
+    "AI control games safety usefulness trusted monitoring untrusted agents 2409.07985 game theorem Pareto policy",
+    "runtime assurance black box simplex theorem proof switching guarantee 2102.12981",
+    "multi environment POMDP complexity robust planning policy representations 2510.23744",
+    "linear function recovery adaptive linear measurements vs nonadaptive information based complexity linear problems optimal algorithm Bakhvalov linear functionals convex symmetric zero input theorem",
+    "index coding with coded side information linear demands decoding criterion row space multiple receivers theorem generalized minrank GF(2) Byrne Calderini index coding with coded side information",
+    "linear function reconstruction vector linear index coding side information matrix row space decoder min rank condition theorem",
+    "two-stage robust optimization recoverable robust selection scenario set cover nonadaptive second stage parity queries equality deterministic decision tree one-query vertex cover",
+    "two stage robust covering set cover limited recourse vertex cover minimum first stage cost maximum second stage cardinality robust k demand uncertainty adaptivity",
+    "query complexity computing XOR parity adaptive querying side information linear sketch exact transition hidden full vector minrank functional index coding",
+    "locally decodable index codes locality graph cover side information linear function coded side information update locality query complexity decoder constraint broadcast index coding locality sequential recovery",
+    "linear coding for function computation side information reusable knowledge generalized functional index coding with coded side information minrank theorem demand cache decoder side information linear",
+    "linear information adaptive measurements worst case zero vector Bakhvalov",
+    "adaptive parity decision trees parity queries linear map output all no adaptivity linear functions parity rank lower bound deterministic query model non-adaptive",
+    "optimal randomized test design experiment selection ROC convex hull sensor cost Neyman Pearson choose experiment linear cost binary testing utility constraint classification reject selective risk",
+    "cost constrained hypothesis testing randomized experiment choice active hypothesis testing tradeoff on sensor usage single sample cost convex hull ROC analysis",
+    "randomization over detectors optimization receiver operating characteristic probability false alarm constraint cost two detectors randomized Neyman Pearson Bayram Gezici original journal theorem",
+    "arxiv games AI control safety usefulness trusted only no model fallback minimax refuse sandbagging tradeoff human bounded oversight safe delegation worst-case guarantees 2026"
+  ]
+}

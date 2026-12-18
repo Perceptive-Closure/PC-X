@@ -1,0 +1,18 @@
+Assignments {'returned': 11, 'queued': 48, 'running': 3}
+Source pins, question and returned evidence verified.
+PASS T31 author
+PASS T31 blind
+PASS T31 formal
+PASS T32 author
+PASS T32 formal
+PASS T32 blind
+PASS T32 attack
+PASS T32 blind formal
+PASS T32 domain validation
+PASS T33 hostile
+PASS T34 blind
+PASS U1
+PASS R1
+PASS T39 attack
+PASS T39 audit
+PASS T33 T34 T39 prices

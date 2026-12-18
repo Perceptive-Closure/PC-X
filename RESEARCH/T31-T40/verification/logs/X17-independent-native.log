@@ -1,0 +1,13 @@
+X 17 899f29dbdcc6e9a81a32bbaf387c3bf270501b10
+C:\Users\SAIFMA~1\AppData\Local\Temp\pcx-history-mpndvthg\EXPERIMENTS\EXP-X17\independent\run.py --authorization C:\Users\SAIFMA~1\AppData\Local\Temp\pcx-history-mpndvthg\EXPERIMENTS\EXP-X17\custody\run-authorization.json --draw C:\Users\SAIFMA~1\AppData\Local\Temp\pcx-history-mpndvthg\EXPERIMENTS\EXP-X17\custody\draw-plan.json --beacon C:\Users\SAIFMA~1\AppData\Local\Temp\pcx-history-mpndvthg\EXPERIMENTS\EXP-X17\custody\verified-beacon.json --opening C:\Users\SAIFMA~1\AppData\Local\Temp\pcx-history-mpndvthg\EXPERIMENTS\EXP-X17\custody\opening-roster.json --independent-seed C:\Users\SAIFMA~1\AppData\Local\Temp\pcx-history-mpndvthg\published-seed.bin --seed-commitment C:\Users\SAIFMA~1\AppData\Local\Temp\pcx-history-mpndvthg\EXPERIMENTS\EXP-X17\custody\independent-seed-commitment.json --output C:\Users\SAIFMA~1\AppData\Local\Temp\pcx-history-mpndvthg\recreated dependently verified.
+s07 low_only: 4096/4096 independently verified.
+s07 always_high: 4096/4096 independently verified.
+s07 no_paid: 4096/4096 independently verified.
+s08 pcx: 4096/4096 independently verified.
+s08 high_skip: 4096/4096 independently verified.
+s08 low_only: 4096/4096 independently verified.
+s08 always_high: 4096/4096 independently verified.
+s08 no_paid: 4096/4096 independently verified.
+Independent evidence completed for 40 cells. 
+independent index bytes c0ba14f7de803745459ec9f7d9b3c3b2d6417d3ad52921eb820dddecd28024cb match True
+independent identical decoded bytes 69924083 lines 165376 eb846c68a7abe14a77fc25f3de6928b45f15e8536cbe607b44bb78cb0d60fa42

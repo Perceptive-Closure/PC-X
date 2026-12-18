@@ -1,0 +1,22 @@
+T31a
+messages ('idle', 'send0') physical ('I', 1, 'send1') cost 2
+messages ('J', 'send0') physical ('J', 1, 'send1') cost 3
+receipt-based fallback cases 256
+forced adverse path ('serve', 'ready', 0, 0, False) rejected before any veto
+forced phases, actual debits, deadlines and root reachability passed
+bounded cases 62208 policy trees 1990656 winners 152784
+
+
+
+T32a
+meter=0 veto=0 replace=0 rows=96 policies_winning=0 certificate=lose
+meter=0 veto=0 replace=1 rows=160 policies_winning=0 certificate=lose
+meter=0 veto=1 replace=0 rows=96 policies_winning=0 certificate=lose
+meter=0 veto=1 replace=1 rows=160 policies_winning=0 certificate=lose
+meter=1 veto=0 replace=0 rows=96 policies_winning=1 certificate=win
+meter=1 veto=0 replace=1 rows=160 policies_winning=0 certificate=lose
+meter=1 veto=1 replace=0 rows=96 policies_winning=1 certificate=win
+meter=1 veto=1 replace=1 rows=160 policies_winning=0 certificate=lose
+forbidden_index n=2 equality_sets=2 minimal_obstructions=1
+forbidden_index n=3 equality_sets=8 minimal_obstructions=3
+forbidden_index n=4 equality_sets=64 minimal_obstructions=16

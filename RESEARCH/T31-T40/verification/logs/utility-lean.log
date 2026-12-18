@@ -1,0 +1,3 @@
+'Utility.priceFaces' depends on axioms: [propext, Quot.sound]
+'Utility.exposure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Utility.originalPrice' depends on axioms: [propext, Quot.sound]

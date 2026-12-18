@@ -1,0 +1,185 @@
+[
+  {
+    "name": "T31 author",
+    "cwd": "theorems/T31/prove",
+    "args": [
+      "python",
+      "replay.py"
+    ],
+    "expect": [
+      "1990656"
+    ]
+  },
+  {
+    "name": "T31 blind",
+    "cwd": "theorems/T31/break",
+    "args": [
+      "python",
+      "replay.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T31 formal",
+    "cwd": "theorems/T31/prove",
+    "args": [
+      "lean",
+      "Switch.lean"
+    ],
+    "expect": [
+      "T31.switching"
+    ]
+  },
+  {
+    "name": "T32 author",
+    "cwd": "theorems/T32/prove",
+    "args": [
+      "python",
+      "replay.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T32 formal",
+    "cwd": "theorems/T32/prove",
+    "args": [
+      "lean",
+      "Dual.lean"
+    ],
+    "expect": [
+      "T32.exactDual"
+    ]
+  },
+  {
+    "name": "T32 blind",
+    "cwd": "theorems/T32/break",
+    "args": [
+      "python",
+      "search.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T32 attack",
+    "cwd": "theorems/T32/break",
+    "args": [
+      "python",
+      "audit.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T32 blind formal",
+    "cwd": "theorems/T32/break",
+    "args": [
+      "lean",
+      "LocalDual.lean"
+    ],
+    "expect": [
+      "BreakT32.dual"
+    ]
+  },
+  {
+    "name": "T32 domain validation",
+    "cwd": "verification",
+    "args": [
+      "python",
+      "t32_input.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T33 hostile",
+    "cwd": "theorems/T33/break",
+    "args": [
+      "python",
+      "audit_t33.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T34 blind",
+    "cwd": "theorems/T34/break",
+    "args": [
+      "python",
+      "search.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "U1",
+    "cwd": "verification",
+    "args": [
+      "python",
+      "utility.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "R1",
+    "cwd": "verification",
+    "args": [
+      "python",
+      "receipt.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T39 attack",
+    "cwd": "theorems/T39/break",
+    "args": [
+      "python",
+      "attack.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T39 audit",
+    "cwd": "theorems/T39/break",
+    "args": [
+      "python",
+      "audit.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T33 T34 T39 prices",
+    "cwd": "verification",
+    "args": [
+      "python",
+      "price_controls.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T34 frontier",
+    "cwd": "theorems/T34/break",
+    "args": [
+      "python",
+      "frontier.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "U1 Lean endpoint price",
+    "cwd": "verification",
+    "args": [
+      "lean",
+      "Utility.lean"
+    ],
+    "expect": [
+      "Utility.originalPrice",
+      "Utility.priceFaces",
+      "Utility.exposure"
+    ]
+  },
+  {
+    "name": "R2 common-origin fibers",
+    "cwd": "verification",
+    "args": [
+      "python",
+      "anchor.py"
+    ],
+    "expect": []
+  }
+]

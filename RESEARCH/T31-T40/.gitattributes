@@ -1,0 +1,2 @@
+# Preserve exact bytes used by the protocol and evidence locks on every host.
+* -text

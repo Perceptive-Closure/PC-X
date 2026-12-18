@@ -1,0 +1,12 @@
+K 4 r 1 adaptive False floors 70 states 5867
+K 4 r 1 adaptive True floors 70 states 5867
+K 5 r 1 adaptive False floors 80 states 14249
+K 5 r 1 adaptive True floors 80 states 14249
+K 5 r 2 adaptive False floors 80 states 12453
+K 5 r 2 adaptive True floors 80 states 12453
+K 6 r 1 adaptive False floors 90 states 30027
+K 6 r 1 adaptive True floors 90 states 30027
+K 6 r 2 adaptive False floors 90 states 26715
+K 6 r 2 adaptive True floors 90 states 26715
+K 6 r 3 adaptive False floors 90 states 23392
+K 6 r 3 adaptive True floors 90 states 23392

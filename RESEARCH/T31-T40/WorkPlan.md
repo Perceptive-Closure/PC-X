@@ -4,3 +4,10 @@ Execute the 62 assignments in QUEUE.json. Start T31/T32 construction, independen
 
 
 2026-12-18T19:54:31.551630+00:00 · Source reconciliation covers 87 numbered results, 110 index rows and X01–X17. Both original PDF hashes matched. Historical clean-archive subset replays passed for X14, X16 and X17. The parent derived U1, a separate T34/X21 question on the exact price of a stronger positive utility floor. Its initial extrapolation to an additional exposure floor failed. A new one-bit proof and exact vertex checks await independent review. X28 draw law and local custody registered before seeds or fixtures. Remaining jobs are in QUEUE.json. The worker limit observed is three concurrent children.
+
+
+## 2026-12-18T20:06:43+00:00 · First proof and adversarial passes
+
+Finish T35–38 proofs and attacks, independent reconstructions and remaining prior work. Start X28 in two stages under CUSTODY.md. Keep the prospective seed ungenerated until both executable forecasts and all implementation hashes are locked. Continue in waves of three. Recheck controls in a clean copy after each batch.
+
+12 returned, 47 queued, 3 running.
