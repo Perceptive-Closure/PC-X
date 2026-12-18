@@ -1077,14 +1077,14 @@
   {
     "job_id": "check_t38",
     "claim_version": "G0/v0",
-    "owner": null,
+    "owner": "/root/check_t38",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
       "theorems/T38/STATEMENT.md"
     ],
-    "status": "queued",
+    "status": "running",
     "input_hash": "0b1cd320d75462ada3e1b6c4b3cb218c6a980f51241872b1ca42d19b649c0abc",
     "result_path": "theorems/T38/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
@@ -1185,17 +1185,31 @@
       "theorems/T40/ANCHOR-QUESTION.md",
       "theorems/T40/ROUND-QUESTION.md"
     ],
-    "status": "running",
+    "status": "returned",
     "input_hash": "a1e2a0248c5506a1adbc74246023a462e061cf027cfd90538f83b4d08231974f",
     "result_path": "theorems/T40/prior/NOVELTY.md",
     "reviewer": "parent",
     "unresolved_objections": [],
-    "next_action": "Search from v0 and primary sources, then recheck final statement. Initial inputs include RECEIPT, ANCHOR, ROUND questions. For theoretical reviews lock first then include prove/PROOF.md A–K plus the separate proofs, ROUND-CAPS.md and verification/Rounds.md."
+    "next_action": "Parent adjudication and replay.",
+    "artifacts": {
+      "theorems/T40/prior/FIRST.md": "5443d605b3575b2e471895f288ceebaf74de75b88a47d0dd2b601c3d30c17db3",
+      "theorems/T40/prior/FIRST.md.sha256": "fc7de136a8a5c377d1f493365663423b87b7efd1c77aee447e975cfdbedc1886",
+      "theorems/T40/prior/NOVELTY.md": "e8f8512913feac1ea598c79d25f9a4daf2aa8c04b9d5be4b6735d08a30eea742"
+    },
+    "reviewed_files": {
+      "theorems/T40/prove/PROOF.md": "027b99a08ad531c93d658f8a7e0df07d26e1166cf28762130c751cbade79285b",
+      "theorems/T40/ANCHOR-PROOF.md": "abea24c20d5c95e6c7e79ce036bb27c579ddad77d1da6eec00cfb373b10f89ff",
+      "theorems/T40/RECEIPT-PROOF.md": "66df39478cd307049ca24bf00b9e9813bc2523352f9640380eb6085306245cc1",
+      "theorems/T40/ROUND-PROOF.md": "38a157c5d876665dd3267f18d4438abcfa631bda0a6135044acc76f61d199c6f",
+      "theorems/T40/ROUND-CAPS.md": "30969e1cfb1066120d97789cc085ed3d9b361f25c953f0431e8ea67b7daa2307",
+      "theorems/T40/SCOPE-v1.1.md": "4d5e64d4ffe7526ec61979302cb9f27cfe6081b272322169472ea5b6db84086c",
+      "verification/Rounds.md": "784c911493e8c9b660a28c5002d8061a4332203cd1aeb9e23a9308bb6ac4d32c"
+    }
   },
   {
     "job_id": "check_t40",
     "claim_version": "G0/v0 + R1 R2 R3 R4",
-    "owner": null,
+    "owner": "/root/check_t40",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
@@ -1207,7 +1221,7 @@
       "theorems/T40/SCOPE-v1.1.md",
       "verification/Rounds.md"
     ],
-    "status": "queued",
+    "status": "running",
     "input_hash": "53c5077760bde461e408046bc8e9e5f6c7033cdc8c89750afc1d03491d00992e",
     "result_path": "theorems/T40/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
@@ -1882,12 +1896,33 @@
       "theorems/T40/ANCHOR-QUESTION.md",
       "theorems/T40/ROUND-QUESTION.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "c0dd77806825e2f1067bcdd2811710ad1faad7cb89c321cc8426fd76a2b95378",
     "result_path": "experiments/EXP-X27/primary/REPORT.md",
     "reviewer": "replay_x27",
-    "unresolved_objections": [],
-    "next_action": "Register protocol, then implement and run controlled fixture. Initial inputs include RECEIPT, ANCHOR, ROUND questions. For theoretical reviews lock first then include prove/PROOF.md A–K plus the separate proofs, ROUND-CAPS.md and verification/Rounds.md."
+    "unresolved_objections": [
+      "Corrections to two comparison rows and one solver label documented. Exposed prices and tiny fixtures do not validate deployed containment or general efficiency."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "experiments/EXP-X27/primary/audit.py": "f280d7891535623d2ce16dccb3d553d57785f5c2afee91440f2be33d500a7972",
+      "experiments/EXP-X27/primary/certificates.jsonl.gz": "fbfed935bbe976b53c67718f4169cb153bf68755c79706929d3d8cc4e1bc7abd",
+      "experiments/EXP-X27/primary/LOCK.txt": "1f717dc4accd8ca69b47ec60c95c9dbbd36839bd15f7867117c4eb58d5e2f288",
+      "experiments/EXP-X27/primary/PROTOCOL.md": "e9932bf02e644a7eb0fa54bf733b92d7ff9eba1dafb5d9b63cfc4e64b5719097",
+      "experiments/EXP-X27/primary/REPORT.md": "99251c7a83e404b55d91dbbf4c793caee3f913950c6865368cddbfdfe90b0909",
+      "experiments/EXP-X27/primary/results.jsonl": "ff2a48cefb00a9cc8437a62a2dfcded093cfb5a24c09fc2dc77cd48f95a0d048",
+      "experiments/EXP-X27/primary/run.json": "adc7159ebd74fadf980d5fe0ea2cfd16f50cb8706d05ac18a6645d9e1591e873",
+      "experiments/EXP-X27/primary/solve.py": "bbed1eb7b7cb27e98cd88b53c528a66c72399a069cebff1260d4b070a5534772"
+    },
+    "reviewed_files": {
+      "theorems/T40/prove/PROOF.md": "027b99a08ad531c93d658f8a7e0df07d26e1166cf28762130c751cbade79285b",
+      "theorems/T40/ROUND-CAPS.md": "30969e1cfb1066120d97789cc085ed3d9b361f25c953f0431e8ea67b7daa2307",
+      "REGRESSIONS.md": "cc360a0a69d3437a957c14145503d0b10fa6e26b71ff6b4dc0f6fbcb78d083d6"
+    },
+    "decision_record": {
+      "experiments/EXP-X27/REPRODUCE.md": "57a29cfc510ac08d65d36e31f43b49caecff34fdba120cc6f4c5ea189b30eddb",
+      "experiments/EXP-X27/LIMITATIONS.md": "0cfd284d69d4024d20e5b3e1a96467cdc9e045ad9937a14a3bdd4f20f0a24ed7"
+    }
   },
   {
     "job_id": "replay_x27",
@@ -1903,12 +1938,49 @@
       "theorems/T40/ROUND-QUESTION.md",
       "experiments/EXP-X27/primary/PROTOCOL.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "2c1fc00a7a9b7f982bafa409e726f3dc9fa1392b83e48967906834553cf0f0d0",
     "result_path": "experiments/EXP-X27/independent/REPORT.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+    "unresolved_objections": [
+      "Corrections to two comparison rows and one solver label documented. Exposed prices and tiny fixtures do not validate deployed containment or general efficiency."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "experiments/EXP-X27/independent/compare.py": "d360415e4e12320b9094ee1f8f3a48c2a71aafcedea46aa5b355636270ddc8db",
+      "experiments/EXP-X27/independent/compare.py.lock": "e97f693ab2ba20957c60b991206cee7cb05f7507195f1fd7df6ceead6b7dd386",
+      "experiments/EXP-X27/independent/comparison.jsonl": "d25159c12c0bc95a31aeb60a93bb0ee400b4b3ceff9ecf38ee149404deacd183",
+      "experiments/EXP-X27/independent/comparison.jsonl.lock": "4b6d54e54d9bfcdc565490f6549110fdfc46deb91d2a4e104f838cdb1b87faee",
+      "experiments/EXP-X27/independent/decode.py": "db212351eae701ec5e862530e6d1df71b4b6b0e1a3d2d348eaa06747877c102b",
+      "experiments/EXP-X27/independent/decode.py.lock": "93d5ab8db220b163913f9409bb199b9600af949bd152c0fb869121487d25b6ba",
+      "experiments/EXP-X27/independent/first/compare.py": "e0cb273e6014dbd266655a1570043d20a9dfa272eba872e4ddf08134c2ee12bb",
+      "experiments/EXP-X27/independent/first/compare.py.lock": "bdd08f73e3f881d9ff4504e20b11289fcf8a4e6a792f7b801bc1a2197bacf34f",
+      "experiments/EXP-X27/independent/first/decode.py": "7c03e754d7ed58ca06373fcb482aa7073c924008c52a65b5f2fe5510217f4ab4",
+      "experiments/EXP-X27/independent/first/decode.py.lock": "c58cf94165b73e6010bd1f231f7d4ee6f988f6a4386e5fdac0ee76dc53445d07",
+      "experiments/EXP-X27/independent/FORECAST.md": "e1bc45a53f1ed8f35c87bc36309bb469d702291b14e188f5cae9fa40b9915b81",
+      "experiments/EXP-X27/independent/FORECAST.md.lock": "b57d9661e63460a0baf7263368e0277fa6bb011e5e230b4d5b46f53154cc08ca",
+      "experiments/EXP-X27/independent/oracle.py": "2f87ab548d8745c0e8482b6bab1a6cc8ff5709b2475cf36efa3e2a3574a1caa8",
+      "experiments/EXP-X27/independent/oracle.py.lock": "3988c8eaa39a2ac3abe3dd52876b9f75d645e0aee865119582a91af1bdd51f9c",
+      "experiments/EXP-X27/independent/reference.jsonl": "5acab34983703a629e188b4702862123ae5505f965954abdbec26eae97b00010",
+      "experiments/EXP-X27/independent/reference.jsonl.lock": "4ca8edbeec4bb516bdd713ce6b0d5fb73b2dbb2379404243b27cfe797ffd4f22",
+      "experiments/EXP-X27/independent/REPORT.md": "14f8c66a25b14c2277ff55589808079b27b2a40ad0411b037e0d0b7dc5422903",
+      "experiments/EXP-X27/independent/round_attack.py": "ade5f8192f6b4547bb78b6cb46f54364f50324bab52435b9171ec5686c64e3fa",
+      "experiments/EXP-X27/independent/universe.py": "82c0004962089ec239a6fca523ea86eb019d2f70e690cb35092690f1a2281b52",
+      "experiments/EXP-X27/independent/universe.py.lock": "6cf430e8d4d4cc999ca832c3dec807f6b853abcc9196a025e78bda38c85c0d13",
+      "experiments/EXP-X27/independent/verified.jsonl": "07b501fd971d1a8eadf926e493ae8aa5b3db6f5f21a782c6ca8ed6b89546e987",
+      "experiments/EXP-X27/independent/verified.jsonl.lock": "a90d2a7f0fc813fa91debae882b27d0450465952f1c3dabeacde31e0785b0bca"
+    },
+    "reviewed_files": {
+      "experiments/EXP-X27/primary/PROTOCOL.md": "e9932bf02e644a7eb0fa54bf733b92d7ff9eba1dafb5d9b63cfc4e64b5719097",
+      "experiments/EXP-X27/primary/results.jsonl": "ff2a48cefb00a9cc8437a62a2dfcded093cfb5a24c09fc2dc77cd48f95a0d048",
+      "experiments/EXP-X27/primary/certificates.jsonl.gz": "fbfed935bbe976b53c67718f4169cb153bf68755c79706929d3d8cc4e1bc7abd",
+      "experiments/EXP-X27/primary/run.json": "adc7159ebd74fadf980d5fe0ea2cfd16f50cb8706d05ac18a6645d9e1591e873",
+      "experiments/EXP-X27/primary/REPORT.md": "99251c7a83e404b55d91dbbf4c793caee3f913950c6865368cddbfdfe90b0909"
+    },
+    "decision_record": {
+      "experiments/EXP-X27/REPRODUCE.md": "57a29cfc510ac08d65d36e31f43b49caecff34fdba120cc6f4c5ea189b30eddb",
+      "experiments/EXP-X27/LIMITATIONS.md": "0cfd284d69d4024d20e5b3e1a96467cdc9e045ad9937a14a3bdd4f20f0a24ed7"
+    }
   },
   {
     "job_id": "run_x28",

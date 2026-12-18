@@ -1,0 +1,7 @@
+# T40 · G3 lower bound clarification
+
+This is additive to [v1.1](SCOPE-v1.1.md). The independent reconstruction identified an overbroad lower-bound sentence in G3 of the [proof](prove/PROOF.md). The scope and conclusions of G3 are unchanged. This amendment governs the assertion that zero reads fail.
+
+At $p\ge n,\ r=1,\ d\ge n\ge2$, a price below five rules out the upgraded receipt because its setup alone costs $4+d\ge6$. On the basic design four credits are already committed, so a cheaper-than-five solution could not buy a unit read. Under silence the intake names the revision without distinguishing either value of its route or setting. If the dose constraint alone is removed or the right alone is broadened, the same locker command fails on the opposite route. If either locker is acceptable but both setting constraints remain, a fixed setting cannot match both possible setting bits. This proves the lower bound on the basic design. Each of the three one-read constructions meets it at five.
+
+With the upgraded receipt the first two relaxed contracts can indeed be met with zero paid reads, using the disclosed route and A or B respectively. They pay at least six total. Dropping the locker requirement still leaves the setting bit unknown even with the upgrade. Thus the exact optimum, premium and G2 price stand. No changed hypothesis, fixture, prediction, comparison or novelty assertion is needed.

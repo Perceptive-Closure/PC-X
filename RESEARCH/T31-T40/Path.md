@@ -90,3 +90,10 @@ Closed T37. X25 reproduced 139 records, including the one coupled allocation rej
 Reconstructed all 28,684 design verdicts, 39,070 winning commands and 66 baseline decisions. The registered greedy tie coexists with a one-credit loss under later repricing. Protocol e9932bf0 fixes the 76 X27 cases. The independent worker locked a first forecast. Parent checked Ko Lemma 3.3 and Raghavan–Shachnai–Yaniv Theorem 1 after the T40 search found close precedents. The local span obstruction and single-batch ordering receive no novelty credit.
 
 52 adjudicated, 5 returned, 2 queued, 3 running.
+
+
+## 2026-12-18T21:26:24+00:00 · All 62 assignments dispatched and all 11 experiment pairs adjudicated
+
+X27 produced 67 feasible cases among 76 with zero price disagreements. Parent reruns included complete solver output, the rederived 76-row forecast, 201 primary policy trees, 75 covers and 148 supplemental mutation checks. CORRECTIONS.md preserves the two comparison exceptions and corrects the attribution of per-world spending. The T40 priority audit supplied close reductions and remains inconclusive for the multi-batch expectation. Check_t40 found the upgrade wording problem and confirmed the G3 clarification b182119d. All cost statements survive. The remaining two workers have locked their independent reconstructions.
+
+54 adjudicated, 6 returned, 2 running.

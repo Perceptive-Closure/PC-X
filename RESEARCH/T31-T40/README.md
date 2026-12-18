@@ -38,3 +38,6 @@ Each decision links to the original statement, proof, first attack, subsequent a
 Supplementary versions are [U1](theorems/T34/UTILITY-PROOF.md), [T35 E2/N1](theorems/T35/SCOPE-v1.1.md), [T36 P3/P5](theorems/T36/SCOPE-v1.1.md), [T36 reset threshold](theorems/T36/RESET-PROOF.md), [T39 scope](theorems/T39/SCOPE-v1.1.md), [R1](theorems/T40/RECEIPT-PROOF.md), [R2](theorems/T40/ANCHOR-PROOF.md), [consistent references and R3](theorems/T40/prove/PROOF.md), [R4](theorems/T40/ROUND-PROOF.md), [R4 capacities](theorems/T40/ROUND-CAPS.md) and [R4 kernel scope](verification/Rounds.md). Read these with the [T40 amendments](theorems/T40/SCOPE-v1.1.md).
 
 There are no production tests or remotely published deliverables in this extension. All physical claims are conditional on a specified implementation and complete support.
+
+
+Two closeout clarifications govern the linked reports. See [T40 G3](theorems/T40/SCOPE-v1.2.md) for zero read cost after a paid setup and [X27](experiments/EXP-X27/CORRECTIONS.md) for policy identities and the two repaired comparison rows.

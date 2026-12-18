@@ -81,3 +81,10 @@ Finish independent checks for T38 and T40 and the priority search for T40. Recon
 Run the independent T38 and T40 reconstruction assignments as the remaining slots become available. Verify the complete X27 witness and rejection sets and preserve the X28 custody logs. Complete the decision table and manifest.
 
 52 adjudicated, 5 returned, 2 queued, 3 running.
+
+
+## 2026-12-18T21:26:24+00:00 · All 62 assignments dispatched and all 11 experiment pairs adjudicated
+
+Inspect the final T38 and T40 reviews and issue decisions. Combined replay running with checks EA143DF7 and runner A574E545. Audit the closing queue and check the report and artifact inventory before final delivery.
+
+54 adjudicated, 6 returned, 2 running.

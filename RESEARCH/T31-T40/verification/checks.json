@@ -699,5 +699,78 @@
       "controls OK",
       "Supplementary repricing B"
     ]
+  },
+  {
+    "name": "X27 primary",
+    "cwd": "experiments/EXP-X27/primary",
+    "args": [
+      "python",
+      "-I",
+      "solve.py"
+    ],
+    "expect": [
+      "76/76 exact",
+      "certificates verified"
+    ]
+  },
+  {
+    "name": "X27 parent",
+    "cwd": "verification",
+    "args": [
+      "python",
+      "receipts27.py"
+    ],
+    "expect": [
+      "5884 world rows",
+      "75 lower certificates"
+    ]
+  },
+  {
+    "name": "X27 mutation audit",
+    "cwd": "experiments/EXP-X27/primary",
+    "args": [
+      "python",
+      "-I",
+      "audit.py"
+    ],
+    "expect": [
+      "mutations rejected 142"
+    ]
+  },
+  {
+    "name": "X27 independent",
+    "cwd": "experiments/EXP-X27/independent",
+    "args": [
+      "python",
+      "../../../verification/oracle27.py"
+    ],
+    "expect": [
+      "Reproduced 76 independent"
+    ]
+  },
+  {
+    "name": "X27 lower and physical",
+    "cwd": "experiments/EXP-X27/independent",
+    "args": [
+      "python",
+      "compare.py"
+    ],
+    "expect": [
+      "rows 76 anomalies 0",
+      "positive_trees 201",
+      "verified_paths 13692",
+      "lower 75 states 6265 actions 35023"
+    ]
+  },
+  {
+    "name": "X27 calendar attack",
+    "cwd": "experiments/EXP-X27/independent",
+    "args": [
+      "python",
+      "round_attack.py"
+    ],
+    "expect": [
+      "[7, 3, 3, 1, 1, 1, 1, 0]"
+    ]
   }
 ]
