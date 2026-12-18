@@ -1,0 +1,5 @@
+# T36 R · sharp finite test for repeated work under G0 and H8
+
+A nonempty n-state time-homogeneous finite game has total rows (transition, observation, and a physical delivery bit), public history control, fixed initial belief and universal pathwise safety. The bit can be hidden. One step per slot, one unit of useful work on a delivery edge, no charge beyond elapsed time. Record B of possible states, initially O=B of histories still owing a pulse. Propagate O along non-delivery edges compatible with each next public letter. If empty, count one reset and set O to the new belief. All other updates keep the actual states compatible with the new history. Work against all legal paths, with no fairness or probability assumptions.
+
+What is the least number of guaranteed such resets, as a function only of n, that implies one rule delivering infinitely often on every supported play? Seek a matching lower bound with few actions, no safety failures and fixed observation. Compare to counting physical completions and to the memory size of the solver. Keep the original T36 statements unchanged.

@@ -53,3 +53,10 @@ Complete X20 and X21 independent reviews. For X22–X27 use the frozen experimen
 Finish the pending T36–38 reviews and X22–27 pairs. T40's attack, search and reconstruction must cover all price supplements, with independent lock before the proof, and must separate the known hard search bound from the conditional expected proof. Integration stays provisional until dependency review.
 
 34 adjudicated, 8 returned, 3 running, 17 queued.
+
+
+## 2026-12-18T20:57:43+00:00 · Sharpened obligation cutoff
+
+Require an additional locked attack and separate check of the T36 supplement before adjudication. Keep its provenance separate from X23. Continue remaining waves for T37, T38, T40 and X24–27, then rerun the complete clean suite and archive verification.
+
+36 adjudicated, 8 returned, 3 running, 15 queued.

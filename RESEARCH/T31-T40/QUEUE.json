@@ -771,7 +771,7 @@
       "SOURCE-PINS.json",
       "theorems/T36/STATEMENT.md"
     ],
-    "status": "returned",
+    "status": "running",
     "input_hash": "bd871883b45a54cb3e9a0ff6c8f7edcbd10d1e46f698ca3a6dd70cf134ef7108",
     "result_path": "theorems/T36/break/ATTACK.md",
     "reviewer": "check_t36",
@@ -800,25 +800,41 @@
       "SOURCE-PINS.json",
       "theorems/T36/STATEMENT.md"
     ],
-    "status": "running",
+    "status": "returned",
     "input_hash": "bd871883b45a54cb3e9a0ff6c8f7edcbd10d1e46f698ca3a6dd70cf134ef7108",
     "result_path": "theorems/T36/prior/NOVELTY.md",
     "reviewer": "parent",
     "unresolved_objections": [],
-    "next_action": "Search from v0 and primary sources, then recheck final statement. After initial lock audit the SCOPE-v1.1.md ruling alongside the original proof."
+    "next_action": "Parent adjudication and replay.",
+    "artifacts": {
+      "theorems/T36/prior/FIRST.md": "ac35d3774eacd8acc565b6c5ee8ae47d421e120d55d151df48bb6baecc44fe05",
+      "theorems/T36/prior/FIRST.md.sha256": "7f24eba077ef6ed3360934881b5c68611fe5a91858632a49b4b1e061a1b68c5f",
+      "theorems/T36/prior/INPUTS.sha256": "15e5371591efcb3d919cb8e4a9cd27896c3c2a6f08e37730af169c6da882f4bf",
+      "theorems/T36/prior/NOVELTY.md": "7a55169d6ed1f133d878a10eca6faf3d7979d87f6341fda325c166dd5a4ec233",
+      "theorems/T36/prior/OUTPUTS.sha256": "4e15d0e62af7504a00368fe94e274e9595c608fa7f8ef805ee73b854f9834e49",
+      "theorems/T36/prior/SOURCES.md": "7bd22a1b31cf94b411ccf258fdcce1880c16955517d3258a40f73ae38ced4204"
+    },
+    "reviewed_files": {
+      "theorems/T36/prove/PROOF.md": "a3db3cff1ffcdef4be8e06c43b250889cdda2883b2dcd9374329194db9629264",
+      "theorems/T36/SCOPE-v1.1.md": "1868002ef937b1c36b264d745865177c8b2dc73b02a9d1ea5ff7013128b412f0",
+      "theorems/T36/RESET-PROOF.md": "afade0a5fd05a2550d1db23e735101a42e4e3315a982447a9faac603c747ae42",
+      "theorems/T36/RESET-QUESTION.md": "7442973b92321620c04c18b20a2c90c9aa7cd2ade27d77a148b8117546a2373c",
+      "theorems/T36/break/ATTACK.md": "3a11f6d6cdddb6000f0e2b2fd7f12e63813619e888f6416d2a946cbb15e30d1f"
+    }
   },
   {
     "job_id": "check_t36",
     "claim_version": "G0/v0 + scope 1.1",
-    "owner": null,
+    "owner": "/root/check_t36",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
-      "theorems/T36/STATEMENT.md"
+      "theorems/T36/STATEMENT.md",
+      "theorems/T36/RESET-QUESTION.md"
     ],
-    "status": "queued",
-    "input_hash": "bd871883b45a54cb3e9a0ff6c8f7edcbd10d1e46f698ca3a6dd70cf134ef7108",
+    "status": "running",
+    "input_hash": "27b6621780c0623f8618498a3d78871f239777ab5d37010d476a5eb0448de16c",
     "result_path": "theorems/T36/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
     "unresolved_objections": [],
@@ -1394,12 +1410,14 @@
       "experiments/EXP-X22/QUESTION.md",
       "theorems/T35/SCOPE-v1.1.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "c84f327291575757c86e1d09c56e3977f3f5f0f247e010501f3d20703477c119",
     "result_path": "experiments/EXP-X22/primary/REPORT.md",
     "reviewer": "replay_x22",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "Bounded switches and no side effects of optional advice by construction."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "experiments/EXP-X22/primary/CODE.sha256": "d73f747fa3d09c7da1c2536154babe3e7f531859df9e3a15b18178509a55e23f",
       "experiments/EXP-X22/primary/PROTOCOL.md": "a827d059fd84f0a497ef08278f45a95c7383c546dca7a038360ebbd71f8461f0",
@@ -1412,6 +1430,10 @@
     },
     "reviewed_files": {
       "theorems/T35/prove/PROOF.md": "de276474c4a5644e0aff5708e36a30f838db57ba919ed9efadd1bdb494788df2"
+    },
+    "decision_record": {
+      "experiments/EXP-X22/REPRODUCE.md": "f27a4dee488e9938d3bb0241b6e284117bf60bdede16db21424c7173899780cb",
+      "experiments/EXP-X22/LIMITATIONS.md": "a19ec51c380c9811b95d5558d4af45830e437ff495d3edf5634189fb8079b920"
     }
   },
   {
@@ -1425,12 +1447,32 @@
       "experiments/EXP-X22/QUESTION.md",
       "experiments/EXP-X22/primary/PROTOCOL.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "ceecdf6a13d0a99c59815977737c7f7522656da6ced16964ef94ce7c0741bdc3",
     "result_path": "experiments/EXP-X22/independent/REPORT.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+    "unresolved_objections": [
+      "Bounded switches and no side effects of optional advice by construction."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "experiments/EXP-X22/independent/compare.py": "f72509b2d76fd968bac9709bd73f2f17d477488be0d49befeaa67f048431cc17",
+      "experiments/EXP-X22/independent/DESIGN.md": "1e4bf6b032e8bc2e04e179371832e4ab4bf882fbd3a761f2db081762d895ff98",
+      "experiments/EXP-X22/independent/forecast.csv": "00b6c983d3d0d3f2acb806864aebaf2fb4800d4d3027842b3945a36f54b01f99",
+      "experiments/EXP-X22/independent/LOCK.txt": "064ea78906207789c2478a82da3fa71c8ec6d28437f9e5447555f971f29645e4",
+      "experiments/EXP-X22/independent/predict.py": "90af29da36ff50281399be03cf54feacb8d591b95630ca9b445dfc3e318decdf",
+      "experiments/EXP-X22/independent/REPORT.md": "7b418024e0da07f243d23d39f40795d4099a2a014f723dc6efd29847d1352c91"
+    },
+    "reviewed_files": {
+      "experiments/EXP-X22/primary/PROTOCOL.md": "a827d059fd84f0a497ef08278f45a95c7383c546dca7a038360ebbd71f8461f0",
+      "experiments/EXP-X22/primary/raw.csv": "00b6c983d3d0d3f2acb806864aebaf2fb4800d4d3027842b3945a36f54b01f99",
+      "experiments/EXP-X22/primary/witnesses.json": "aa45b9f1f058a126f2bfda0d011f2941fa2003da9cb688de4170748538ce3a37",
+      "experiments/EXP-X22/primary/run.py": "0bc3161908d7c4319acb2b0341ea8186ccf1566cb61b14ee5416771dcc1cdec6"
+    },
+    "decision_record": {
+      "experiments/EXP-X22/REPRODUCE.md": "f27a4dee488e9938d3bb0241b6e284117bf60bdede16db21424c7173899780cb",
+      "experiments/EXP-X22/LIMITATIONS.md": "a19ec51c380c9811b95d5558d4af45830e437ff495d3edf5634189fb8079b920"
+    }
   },
   {
     "job_id": "run_x23",
@@ -1443,41 +1485,78 @@
       "experiments/EXP-X23/QUESTION.md",
       "theorems/T36/SCOPE-v1.1.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "ad3bdb9c97072456bc7ad98fba6256c3b37db70dbea0d35539d6fc5884a34d7c",
     "result_path": "experiments/EXP-X23/primary/REPORT.md",
     "reviewer": "replay_x23",
-    "unresolved_objections": [],
-    "next_action": "Register protocol, then implement and run controlled fixture."
+    "unresolved_objections": [
+      "Exact frozen schedules and analytic tails. No extension to all finite or time-changing workloads by experiment."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "experiments/EXP-X23/primary/certificates.json": "2741903bed06e2ac7ff8c855591d45aef6e1740ef29fb9caceb57c97975bfd26",
+      "experiments/EXP-X23/primary/LOCK.md": "19fd8090aa67737c3b12e4ac603a23cb87351ea6d1142069079c8d74f695f626",
+      "experiments/EXP-X23/primary/PROTOCOL.md": "363e4cadcb5859828c833b158252ac1bcf6398c6b0b3583b239243c7165a3760",
+      "experiments/EXP-X23/primary/raw.json": "21c310d04649fca9d8e1aa46ff03d510a5d407a5a1e46622c396d3bfa001f8ec",
+      "experiments/EXP-X23/primary/REPORT.md": "500aac312fe82b23bce8a84a09085adeb93efe3797546abb900360eaf8bbf628",
+      "experiments/EXP-X23/primary/run.py": "a4084a23b462b52661390834770245ee90b16e4c1c852d73369b00f3e3f34b91"
+    },
+    "decision_record": {
+      "experiments/EXP-X23/REPRODUCE.md": "8372efbc355e8d3f1d64b19d596f7dccb5a37b88a809c02d1dea007d2ca50d16",
+      "experiments/EXP-X23/LIMITATIONS.md": "3206bd6d53ec6462a7f06c45dbf9e3a36b113599e8f4260070c20d6e5ffc98b5"
+    }
   },
   {
     "job_id": "replay_x23",
     "claim_version": "G0/v0",
-    "owner": null,
+    "owner": "/root/replay_x23",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
-      "experiments/EXP-X23/QUESTION.md"
+      "experiments/EXP-X23/QUESTION.md",
+      "experiments/EXP-X23/primary/PROTOCOL.md"
     ],
-    "status": "queued",
-    "input_hash": "f5bdbd99da880d8ed9ff654d3a5ea7fd6542fc4336d70ebde551dc7cfec1d5d9",
+    "status": "adjudicated",
+    "input_hash": "59bbfd40a3fb39155c2c3d05681099425d198b04e55f4c01131f97722d12dc2a",
     "result_path": "experiments/EXP-X23/independent/REPORT.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+    "unresolved_objections": [
+      "Exact frozen schedules and analytic tails. No extension to all finite or time-changing workloads by experiment."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "experiments/EXP-X23/independent/audit.py": "90791d5c54be70fcba210345a83f5bca3d63034965c048a424eb8b5e6d29badf",
+      "experiments/EXP-X23/independent/AUDIT.sha256": "ecb382ec879a6c5d215485f5abb93a0ab735c5d18c7aa725af9b6dbfd3a1ca04",
+      "experiments/EXP-X23/independent/FIRST.md": "13501abb5e7b201e311d183e630e920513501ae9ad7b60374e505c7886111386",
+      "experiments/EXP-X23/independent/LOCK.sha256": "22f4952c47fd1f53054fec8f15ec2f8ee6358618f95017fff11cb21815629167",
+      "experiments/EXP-X23/independent/PRE.sha256": "033ce101fa4bd5f3eb83625f081a01c31d43f8eb5d9057975b2482bb055c285d",
+      "experiments/EXP-X23/independent/predicted.json": "21c310d04649fca9d8e1aa46ff03d510a5d407a5a1e46622c396d3bfa001f8ec",
+      "experiments/EXP-X23/independent/replay.py": "92b8ed864e1070574b119feb96d7537d1bb92ed5004b7a6daacd1ae38a83b19e",
+      "experiments/EXP-X23/independent/REPORT.md": "e129e3a714dfc5ee1b86655302cab81fdffa13db4a198a17fb6244d272bdfd05",
+      "experiments/EXP-X23/independent/witnesses.json": "5a1836deaeea1c2e90648934aa5bdf7a60ad16e6eed2b996ccb47de4f4c9812c"
+    },
+    "reviewed_files": {
+      "experiments/EXP-X23/primary/PROTOCOL.md": "363e4cadcb5859828c833b158252ac1bcf6398c6b0b3583b239243c7165a3760",
+      "experiments/EXP-X23/primary/raw.json": "21c310d04649fca9d8e1aa46ff03d510a5d407a5a1e46622c396d3bfa001f8ec",
+      "experiments/EXP-X23/primary/certificates.json": "2741903bed06e2ac7ff8c855591d45aef6e1740ef29fb9caceb57c97975bfd26"
+    },
+    "decision_record": {
+      "experiments/EXP-X23/REPRODUCE.md": "8372efbc355e8d3f1d64b19d596f7dccb5a37b88a809c02d1dea007d2ca50d16",
+      "experiments/EXP-X23/LIMITATIONS.md": "3206bd6d53ec6462a7f06c45dbf9e3a36b113599e8f4260070c20d6e5ffc98b5"
+    }
   },
   {
     "job_id": "run_x24",
     "claim_version": "G0/v0",
-    "owner": null,
+    "owner": "/root/run_x24",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
       "experiments/EXP-X24/QUESTION.md"
     ],
-    "status": "queued",
+    "status": "running",
     "input_hash": "8c804dddb61903f34cf04079f2a0008d2aa5f847f8509ab65d0fe02d1b1d2049",
     "result_path": "experiments/EXP-X24/primary/REPORT.md",
     "reviewer": "replay_x24",

@@ -516,5 +516,58 @@
       "raw.csv",
       "witnesses.json"
     ]
+  },
+  {
+    "name": "X22 independent",
+    "cwd": "experiments/EXP-X22/independent",
+    "args": [
+      "python",
+      "compare.py"
+    ],
+    "expect": [
+      "Both primary outputs reproduced"
+    ]
+  },
+  {
+    "name": "T36 reset threshold",
+    "cwd": "verification",
+    "args": [
+      "python",
+      "reset.py"
+    ],
+    "expect": [
+      "9 511 4599 510"
+    ]
+  },
+  {
+    "name": "X23 primary",
+    "cwd": "experiments/EXP-X23/primary",
+    "args": [
+      "python",
+      "run.py"
+    ],
+    "expect": [
+      "X23 OK"
+    ]
+  },
+  {
+    "name": "X23 independent",
+    "cwd": "experiments/EXP-X23/independent",
+    "args": [
+      "python",
+      "replay.py"
+    ],
+    "expect": [
+      "\"differences\": []"
+    ]
+  },
+  {
+    "name": "X23 certificate audit",
+    "cwd": "experiments/EXP-X23/independent",
+    "args": [
+      "python",
+      "audit.py"
+    ],
+    "expect": []
   }
 ]

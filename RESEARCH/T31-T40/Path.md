@@ -62,3 +62,10 @@ T34 v1 and U1.1 passed independent reconstruction. C1's opaque certificate exten
 X20 and X21 and T35 and T39 adjudicated. The X21 carried-proposal replay changed interpretation after opening. CARRIED.md explains the cut and counts it only as post-lock. All other reported X21 comparisons matched. The X22 primary grid reports 434 direct versus 519 feasible handoffs and awaits its independent replay. Full intermediate suite with historical references passed, recorded in verification/logs/round-two.log.
 
 34 adjudicated, 8 returned, 3 running, 17 queued.
+
+
+## 2026-12-18T20:57:43+00:00 · Sharpened obligation cutoff
+
+The prior-work worker noticed that the outer T36 iteration needs only diagonal states. Parent derived the matching n-command counter and supplied RESET-PROOF.md after a separate frozen question. The extremal word problem reduces to vertex ranking on paths. Parent replay tested n=1 through 9, with all subset-pair iterations through n=5. Original T36 files remain unchanged. The independent X23 forecast for its separate registered fixtures matched all 202 fields. The new general bound is outside X23's registration.
+
+36 adjudicated, 8 returned, 3 running, 15 queued.

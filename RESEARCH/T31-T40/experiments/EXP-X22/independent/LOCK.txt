@@ -1,0 +1,5 @@
+2026-12-18 20:52:11 UTC (clock) forecast saved before primary result access
+00b6c983d3d0d3f2acb806864aebaf2fb4800d4d3027842b3945a36f54b01f99  forecast.csv
+1e4bf6b032e8bc2e04e179371832e4ab4bf882fbd3a761f2db081762d895ff98  DESIGN.md
+90af29da36ff50281399be03cf54feacb8d591b95630ca9b445dfc3e318decdf  predict.py
+a827d059fd84f0a497ef08278f45a95c7383c546dca7a038360ebbd71f8461f0  ../primary/PROTOCOL.md
