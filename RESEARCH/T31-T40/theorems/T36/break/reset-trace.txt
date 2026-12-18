@@ -1,0 +1,14 @@
+n 1 acts 1 max finite resets per table (-1 means all recur) [(-1, 1), (0, 1)]
+n 1 acts 2 max finite resets per table (-1 means all recur) [(-1, 3), (0, 1)]
+n 2 acts 1 max finite resets per table (-1 means all recur) [(-1, 21), (0, 31), (1, 12)]
+n 2 acts 2 max finite resets per table (-1 means all recur) [(-1, 2679), (0, 927), (1, 474), (2, 16)]
+n 3 linear extensions by necessary relation cover {3: 24, 2: 18, 4: 6}
+counter n 1 max finite resets, recurring starts (0, 0)
+counter n 2 max finite resets, recurring starts (2, 0)
+counter n 3 max finite resets, recurring starts (6, 0)
+counter n 4 max finite resets, recurring starts (14, 0)
+counter n 5 max finite resets, recurring starts (30, 0)
+counter n 6 max finite resets, recurring starts (62, 0)
+counter n 7 max finite resets, recurring starts (126, 0)
+counter n 8 max finite resets, recurring starts (254, 0)
+n 3 binary candidate relation pairs 49 checked labelings 49992 sharp witness None

@@ -1,0 +1,26 @@
+{
+  "primary_sha256": {
+    "run.py": "3ac89b4cfdb750e450472ff903a6495960bf475fd5956009688a6c29bc2ebdfa",
+    "RAW.json": "b1847573b59dab60b504eb8e0861a39e824753c936c497deff692adca9fa51bd"
+  },
+  "counts": {
+    "prices": 48,
+    "winning": 26,
+    "null": 22,
+    "primary_world_traces": 1456,
+    "replay_world_traces": 1456,
+    "different_read_paths": 720,
+    "different_lockers": 964,
+    "primary_failure_cells": 11
+  },
+  "rejected_mutations": [
+    "private decision",
+    "wrong reading",
+    "bad label",
+    "incomplete block"
+  ],
+  "veto": 31,
+  "rosters": 3,
+  "regret_modes": 4,
+  "discrepancies": []
+}

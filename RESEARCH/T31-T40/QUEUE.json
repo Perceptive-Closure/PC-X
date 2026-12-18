@@ -751,14 +751,19 @@
       "SOURCE-PINS.json",
       "theorems/T36/STATEMENT.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "bd871883b45a54cb3e9a0ff6c8f7edcbd10d1e46f698ca3a6dd70cf134ef7108",
     "result_path": "theorems/T36/prove/PROOF.md",
     "reviewer": "check_t36",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "No general minimum alphabet result. P5 quantitative preservation restricted to real kernels. Precise application priority unresolved."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "theorems/T36/prove/PROOF.md": "a3db3cff1ffcdef4be8e06c43b250889cdda2883b2dcd9374329194db9629264"
+    },
+    "decision_record": {
+      "theorems/T36/DISPOSITION.md": "7082670a35ab490e989dcf4fe82141f580d6119a42194fa89667538248fa8854"
     }
   },
   {
@@ -771,23 +776,35 @@
       "SOURCE-PINS.json",
       "theorems/T36/STATEMENT.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "bd871883b45a54cb3e9a0ff6c8f7edcbd10d1e46f698ca3a6dd70cf134ef7108",
     "result_path": "theorems/T36/break/ATTACK.md",
     "reviewer": "check_t36",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "No general minimum alphabet result. P5 quantitative preservation restricted to real kernels. Precise application priority unresolved."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "theorems/T36/break/ATTACK.md": "3a11f6d6cdddb6000f0e2b2fd7f12e63813619e888f6416d2a946cbb15e30d1f",
       "theorems/T36/break/attack.py": "4225266f5b3201fe35d00e72c172b8a69c314e3b98dee2dfc4c55420880eb327",
       "theorems/T36/break/FIRST.md": "105de1212a45715567cad63b875aec3eee3906559072664391d82cbfe93056cf",
       "theorems/T36/break/FIRST.sha256": "cc0b9f04b987ce32da2a2ae49cb043bf83a6da44deb3e2bd64a379dad2159f90",
+      "theorems/T36/break/RESET-ATTACK.md": "efaa6450aaec5fb9420d3f35e93badd68cf068b794626702e8c8453850358c1d",
+      "theorems/T36/break/RESET-FIRST.md": "5fe3c89083ed1d193b7566042104bdccee21b1729611007ed1326cad1fd897f9",
+      "theorems/T36/break/RESET-FIRST.sha256": "b4be4ee8b865f88b0d72f621e87b4d98c1de7ce14f8567890b4625c991762afe",
+      "theorems/T36/break/reset-trace.txt": "2a08cd7a019143e1804bf3dbae5b19bec799ad78496ffcff12e7968dcb0fa21f",
+      "theorems/T36/break/reset.py": "6bd00570c0686174f41bbdb4a72b97cab4840015977362b4308d56e0f4bfa4e5",
       "theorems/T36/break/tail.py": "39d0f8dada9c9c9e0a4936ebd0bac558550bc7f5fe253e3ae634e2c37503cad8",
       "theorems/T36/break/tail.txt": "262d70130a2e80086f95e4b01ab764d962a764a2c62cdac06f4f92fa6e3ca295",
       "theorems/T36/break/trace.txt": "f3f01bc1890ae4bd75876efbe8cafaf2764c7af3350f469633618ad06bb8464f"
     },
     "reviewed_files": {
-      "theorems/T36/prove/PROOF.md": "a3db3cff1ffcdef4be8e06c43b250889cdda2883b2dcd9374329194db9629264"
+      "theorems/T36/prove/PROOF.md": "a3db3cff1ffcdef4be8e06c43b250889cdda2883b2dcd9374329194db9629264",
+      "theorems/T36/RESET-PROOF.md": "afade0a5fd05a2550d1db23e735101a42e4e3315a982447a9faac603c747ae42",
+      "theorems/T36/RESET-QUESTION.md": "7442973b92321620c04c18b20a2c90c9aa7cd2ade27d77a148b8117546a2373c"
+    },
+    "decision_record": {
+      "theorems/T36/DISPOSITION.md": "7082670a35ab490e989dcf4fe82141f580d6119a42194fa89667538248fa8854"
     }
   },
   {
@@ -800,12 +817,14 @@
       "SOURCE-PINS.json",
       "theorems/T36/STATEMENT.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "bd871883b45a54cb3e9a0ff6c8f7edcbd10d1e46f698ca3a6dd70cf134ef7108",
     "result_path": "theorems/T36/prior/NOVELTY.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "No general minimum alphabet result. P5 quantitative preservation restricted to real kernels. Precise application priority unresolved."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "theorems/T36/prior/FIRST.md": "ac35d3774eacd8acc565b6c5ee8ae47d421e120d55d151df48bb6baecc44fe05",
       "theorems/T36/prior/FIRST.md.sha256": "7f24eba077ef6ed3360934881b5c68611fe5a91858632a49b4b1e061a1b68c5f",
@@ -820,6 +839,9 @@
       "theorems/T36/RESET-PROOF.md": "afade0a5fd05a2550d1db23e735101a42e4e3315a982447a9faac603c747ae42",
       "theorems/T36/RESET-QUESTION.md": "7442973b92321620c04c18b20a2c90c9aa7cd2ade27d77a148b8117546a2373c",
       "theorems/T36/break/ATTACK.md": "3a11f6d6cdddb6000f0e2b2fd7f12e63813619e888f6416d2a946cbb15e30d1f"
+    },
+    "decision_record": {
+      "theorems/T36/DISPOSITION.md": "7082670a35ab490e989dcf4fe82141f580d6119a42194fa89667538248fa8854"
     }
   },
   {
@@ -833,12 +855,29 @@
       "theorems/T36/STATEMENT.md",
       "theorems/T36/RESET-QUESTION.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "27b6621780c0623f8618498a3d78871f239777ab5d37010d476a5eb0448de16c",
     "result_path": "theorems/T36/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Reconstruct independently before inspecting author proof. After initial lock audit the SCOPE-v1.1.md ruling alongside the original proof."
+    "unresolved_objections": [
+      "No general minimum alphabet result. P5 quantitative preservation restricted to real kernels. Precise application priority unresolved."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "theorems/T36/check/FIRST.md": "c80d3026bcaae799a965767da69096b52a0b093b56ad08c2fb07f09c57d661c2",
+      "theorems/T36/check/FIRST.sha256": "bf7a6b3f753a0d80be62fd7902722985a88d245e7fe3e0e5e090f6a5f64bf8e7",
+      "theorems/T36/check/INDEPENDENT-CHECK.md": "8296787ff680a4cffb195eb9f8095e4c0a5f8ed8c660dff8a4dbe91d188a915a",
+      "theorems/T36/check/reset_check.py": "8f6c1060adaf66655ac3637f5aa7afdd0c8c833cada2c8f1bc45f0f8002ec47f"
+    },
+    "reviewed_files": {
+      "theorems/T36/prove/PROOF.md": "a3db3cff1ffcdef4be8e06c43b250889cdda2883b2dcd9374329194db9629264",
+      "theorems/T36/break/ATTACK.md": "3a11f6d6cdddb6000f0e2b2fd7f12e63813619e888f6416d2a946cbb15e30d1f",
+      "theorems/T36/SCOPE-v1.1.md": "1868002ef937b1c36b264d745865177c8b2dc73b02a9d1ea5ff7013128b412f0",
+      "theorems/T36/RESET-PROOF.md": "afade0a5fd05a2550d1db23e735101a42e4e3315a982447a9faac603c747ae42"
+    },
+    "decision_record": {
+      "theorems/T36/DISPOSITION.md": "7082670a35ab490e989dcf4fe82141f580d6119a42194fa89667538248fa8854"
+    }
   },
   {
     "job_id": "prove_t37",
@@ -892,31 +931,39 @@
   {
     "job_id": "prior_t37",
     "claim_version": "G0/v0",
-    "owner": null,
+    "owner": "/root/prior_t37",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
       "theorems/T37/STATEMENT.md"
     ],
-    "status": "queued",
+    "status": "returned",
     "input_hash": "7630e8597c799a0a4054dda803d13c6ddc5cf5a3a3b0850d3222f5117fc2beee",
     "result_path": "theorems/T37/prior/NOVELTY.md",
     "reviewer": "parent",
     "unresolved_objections": [],
-    "next_action": "Search from v0 and primary sources, then recheck final statement."
+    "next_action": "Parent adjudication and replay.",
+    "artifacts": {
+      "theorems/T37/prior/FIRST.md": "30ee045d1b80d1a565bbc646c4a188b39d648e7cde5a1d414e95db7bd8b2c796",
+      "theorems/T37/prior/FIRST.md.sha256": "3dd2f58557f9a791d7e1450a70d08aa4e5fb04f96441ec93ab0d4cf126633b7f",
+      "theorems/T37/prior/NOVELTY.md": "8c6f1e2af7911ed6e8284e8e8cd56a1541303640089d6b3e7d3e60704010b2f2"
+    },
+    "reviewed_files": {
+      "theorems/T37/prove/PROOF.md": "a33fc688590c84bd4b00b112e9fe5d7ff60597c4580fea561f09bea0ef7dab1e"
+    }
   },
   {
     "job_id": "check_t37",
     "claim_version": "G0/v0",
-    "owner": null,
+    "owner": "/root/check_t37",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
       "theorems/T37/STATEMENT.md"
     ],
-    "status": "queued",
+    "status": "running",
     "input_hash": "7630e8597c799a0a4054dda803d13c6ddc5cf5a3a3b0850d3222f5117fc2beee",
     "result_path": "theorems/T37/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
@@ -1556,41 +1603,76 @@
       "SOURCE-PINS.json",
       "experiments/EXP-X24/QUESTION.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "8c804dddb61903f34cf04079f2a0008d2aa5f847f8509ab65d0fe02d1b1d2049",
     "result_path": "experiments/EXP-X24/primary/REPORT.md",
     "reviewer": "replay_x24",
-    "unresolved_objections": [],
-    "next_action": "Register protocol, then implement and run controlled fixture."
+    "unresolved_objections": [
+      "Trusted roster and records only. Utility normalization is a normative choice."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "experiments/EXP-X24/primary/LOCK.json": "61e79b8c0e59fcd875a021a89f2dd99367a6d133f6efa49c1273b2c6e3ad8104",
+      "experiments/EXP-X24/primary/PROTOCOL.md": "b0d927c27d20e868026b41ac06e218a6f55c19bfae165008f3b21cd388900876",
+      "experiments/EXP-X24/primary/RAW.json": "b1847573b59dab60b504eb8e0861a39e824753c936c497deff692adca9fa51bd",
+      "experiments/EXP-X24/primary/REPORT.md": "94eec9668ed6f8a8b8960b7086d0e330f370e3a64c9f8f393980abf488c34dec",
+      "experiments/EXP-X24/primary/run.py": "3ac89b4cfdb750e450472ff903a6495960bf475fd5956009688a6c29bc2ebdfa"
+    },
+    "reviewed_files": {
+      "theorems/T37/prove/PROOF.md": "a33fc688590c84bd4b00b112e9fe5d7ff60597c4580fea561f09bea0ef7dab1e"
+    },
+    "decision_record": {
+      "experiments/EXP-X24/REPRODUCE.md": "db7e6986c891282cca2b98305e060a23569f5a3b3a2d3f5e07443c9cadc59268",
+      "experiments/EXP-X24/LIMITATIONS.md": "c09fb6431d8ecebe80af0de09302eaec2f57602f102f885e4142764f73b89a94"
+    }
   },
   {
     "job_id": "replay_x24",
     "claim_version": "G0/v0",
-    "owner": null,
+    "owner": "/root/replay_x24",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
-      "experiments/EXP-X24/QUESTION.md"
+      "experiments/EXP-X24/QUESTION.md",
+      "experiments/EXP-X24/primary/PROTOCOL.md"
     ],
-    "status": "queued",
-    "input_hash": "8c804dddb61903f34cf04079f2a0008d2aa5f847f8509ab65d0fe02d1b1d2049",
+    "status": "adjudicated",
+    "input_hash": "b7af7abccd85ed58ab7f701a6bcc438be90d2f94a0db64cc19cdc2d49ca2bf2c",
     "result_path": "experiments/EXP-X24/independent/REPORT.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+    "unresolved_objections": [
+      "Trusted roster and records only. Utility normalization is a normative choice."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "experiments/EXP-X24/independent/compare.py": "a2ec7bd46809462a2f05da941cbb9f7643cec583a28d2cb3e78d19e914d16611",
+      "experiments/EXP-X24/independent/COMPARISON.json": "8b4c05c347bd1d2aed69b08f8d78d671337c8defabbf4043ffdd196a63656660",
+      "experiments/EXP-X24/independent/LOCK.json": "4c1ed16dd917f1c643c8e2553f77e965b6b2702066b6b79db7eed1e2a9fcf29f",
+      "experiments/EXP-X24/independent/oracle.py": "4b0fabcd5e844d400a44518a692673c1fcbf33eb17e8051878fde68d327dea1d",
+      "experiments/EXP-X24/independent/PREDICTIONS.json": "39bf409a0fa916b945848fcb25f6a77c9b09821d36f1ec3d44cef4742a73909c",
+      "experiments/EXP-X24/independent/REPORT.md": "6bc094c4b6ff1a9ee5b9c88c76f194fe609677fa5b7b7c689f3eafd6369dca3b"
+    },
+    "reviewed_files": {
+      "experiments/EXP-X24/primary/PROTOCOL.md": "b0d927c27d20e868026b41ac06e218a6f55c19bfae165008f3b21cd388900876",
+      "experiments/EXP-X24/primary/RAW.json": "b1847573b59dab60b504eb8e0861a39e824753c936c497deff692adca9fa51bd"
+    },
+    "decision_record": {
+      "experiments/EXP-X24/REPRODUCE.md": "db7e6986c891282cca2b98305e060a23569f5a3b3a2d3f5e07443c9cadc59268",
+      "experiments/EXP-X24/LIMITATIONS.md": "c09fb6431d8ecebe80af0de09302eaec2f57602f102f885e4142764f73b89a94"
+    }
   },
   {
     "job_id": "run_x25",
     "claim_version": "G0/v0",
-    "owner": null,
+    "owner": "/root/run_x25",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
       "experiments/EXP-X25/QUESTION.md"
     ],
-    "status": "queued",
+    "status": "running",
     "input_hash": "16666c125682523694e2349e35ab751e3aad343e74f0e643ff018b226933f9b7",
     "result_path": "experiments/EXP-X25/primary/REPORT.md",
     "reviewer": "replay_x25",
@@ -1600,15 +1682,16 @@
   {
     "job_id": "replay_x25",
     "claim_version": "G0/v0",
-    "owner": null,
+    "owner": "/root/replay_x25",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
-      "experiments/EXP-X25/QUESTION.md"
+      "experiments/EXP-X25/QUESTION.md",
+      "experiments/EXP-X25/primary/PROTOCOL.md"
     ],
-    "status": "queued",
-    "input_hash": "16666c125682523694e2349e35ab751e3aad343e74f0e643ff018b226933f9b7",
+    "status": "running",
+    "input_hash": "f027ec7369a18544912f7553bc4cf7768b3cdd33dd4e87ce237cc34ac1101bd6",
     "result_path": "experiments/EXP-X25/independent/REPORT.md",
     "reviewer": "parent",
     "unresolved_objections": [],

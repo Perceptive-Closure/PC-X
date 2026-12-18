@@ -69,3 +69,10 @@ X20 and X21 and T35 and T39 adjudicated. The X21 carried-proposal replay changed
 The prior-work worker noticed that the outer T36 iteration needs only diagonal states. Parent derived the matching n-command counter and supplied RESET-PROOF.md after a separate frozen question. The extremal word problem reduces to vertex ranking on paths. Parent replay tested n=1 through 9, with all subset-pair iterations through n=5. Original T36 files remain unchanged. The independent X23 forecast for its separate registered fixtures matched all 202 fields. The new general bound is outside X23's registration.
 
 36 adjudicated, 8 returned, 3 running, 15 queued.
+
+
+## 2026-12-18T21:05:44+00:00 · T36 reset threshold and X24 prices
+
+Original blind breaker returned a separate sealed T36 reset attack, followed by an audit of afade0a5. Independent check covered 151,875 two-state cases and the construction through n=10. Parent replay passed the separate scripts. T36 adopted in corrected scope. X24 all 48 prices agree. Solver path or delivery choices sometimes differ among equally optimal decisions. The T37 prior study gives a veto-recovery reduction to decision-tree direct sum.
+
+44 adjudicated, 6 returned, 3 running, 9 queued.

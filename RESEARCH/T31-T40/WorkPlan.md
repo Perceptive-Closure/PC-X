@@ -60,3 +60,10 @@ Finish the pending T36–38 reviews and X22–27 pairs. T40's attack, search and
 Require an additional locked attack and separate check of the T36 supplement before adjudication. Keep its provenance separate from X23. Continue remaining waves for T37, T38, T40 and X24–27, then rerun the complete clean suite and archive verification.
 
 36 adjudicated, 8 returned, 3 running, 15 queued.
+
+
+## 2026-12-18T21:05:44+00:00 · T36 reset threshold and X24 prices
+
+Current queue has nine waiting assignments. Complete T37 and T38 checks, X25 and X26, then the T40 integration audit and X27 matched solvers. Keep implementation, numerical outcomes and academic priority separate.
+
+44 adjudicated, 6 returned, 3 running, 9 queued.

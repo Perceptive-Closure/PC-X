@@ -1,0 +1,9 @@
+{
+  "utc": "2026-12-18 21:02:31 UTC",
+  "note": "Blind to primary implementation, outputs and other workers. Frozen protocol includes forecasts. No holdout. Independent solver and first outputs sealed before comparison.",
+  "sha256": {
+    "../primary/PROTOCOL.md": "b0d927c27d20e868026b41ac06e218a6f55c19bfae165008f3b21cd388900876",
+    "oracle.py": "4b0fabcd5e844d400a44518a692673c1fcbf33eb17e8051878fde68d327dea1d",
+    "PREDICTIONS.json": "39bf409a0fa916b945848fcb25f6a77c9b09821d36f1ec3d44cef4742a73909c"
+  }
+}

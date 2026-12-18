@@ -569,5 +569,59 @@
       "audit.py"
     ],
     "expect": []
+  },
+  {
+    "name": "T36 independent counter",
+    "cwd": "theorems/T36/check",
+    "args": [
+      "python",
+      "reset_check.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T36 blind diagonal attack",
+    "cwd": "theorems/T36/break",
+    "args": [
+      "python",
+      "reset.py"
+    ],
+    "expect": [
+      "49992"
+    ]
+  },
+  {
+    "name": "X24 primary",
+    "cwd": "experiments/EXP-X24/primary",
+    "args": [
+      "python",
+      "run.py"
+    ],
+    "expect": [
+      "\"rank4\": [3, 4, 6, 7]"
+    ],
+    "identical": [
+      "RAW.json"
+    ]
+  },
+  {
+    "name": "X24 independent oracle",
+    "cwd": "experiments/EXP-X24/independent",
+    "args": [
+      "python",
+      "oracle.py"
+    ],
+    "expect": [
+      "39bf409a0fa916b945848fcb25f6a77c9b09821d36f1ec3d44cef4742a73909c"
+    ]
+  },
+  {
+    "name": "X24 witness audit",
+    "cwd": "experiments/EXP-X24/independent",
+    "args": [
+      "python",
+      "compare.py"
+    ],
+    "expect": []
   }
 ]
