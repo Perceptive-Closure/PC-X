@@ -313,5 +313,67 @@
       "dev.py"
     ],
     "expect": []
+  },
+  {
+    "name": "T33 independent",
+    "cwd": "theorems/T33/check",
+    "args": [
+      "python",
+      "check_t33.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T40 Anchor Lean",
+    "cwd": "theorems/T40/prove",
+    "args": [
+      "lean",
+      "Anchor.lean"
+    ],
+    "expect": [
+      "T40.criterion"
+    ]
+  },
+  {
+    "name": "T40 integrated",
+    "cwd": "theorems/T40/prove",
+    "args": [
+      "python",
+      "replay.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "X18 primary",
+    "cwd": "experiments/EXP-X18/primary",
+    "args": [
+      "python",
+      "run.py"
+    ],
+    "expect": [
+      "byte mismatches []"
+    ]
+  },
+  {
+    "name": "X18 independent",
+    "cwd": "experiments/EXP-X18/independent",
+    "args": [
+      "python",
+      "oracle.py"
+    ],
+    "expect": [
+      "SHA256"
+    ]
+  },
+  {
+    "name": "X18 all comparison cells",
+    "cwd": "experiments/EXP-X18/independent",
+    "args": [
+      "python",
+      "compare.py"
+    ],
+    "expect": [
+      "\"mismatches\": {}"
+    ]
   }
 ]

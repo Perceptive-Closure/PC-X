@@ -39,6 +39,15 @@ def audit(finished):
             require(j['review_digest']==fingerprint(ROOT/j['review_target']),f'{key}: review target changed')
         for p,h in {**j.get('artifacts',{}),**j.get('reviewed_files',{})}.items():
             require(fingerprint(ROOT/p)==h,f'{key}: hash mismatch {p}')
+        if j.get('artifacts') and key.startswith(('break_t','prior_t','check_t')):
+            directory = (ROOT/j['result_path']).parent
+            original = directory/'FIRST.md'
+            locks = list(directory.glob('FIRST*.sha256'))
+            require(original.is_file() and any(fingerprint(original) in p.read_text('utf8').lower()
+                    for p in locks), key+' initial digest missing or changed')
+        if j.get('decision_record'):
+            for path,h in j['decision_record'].items():
+                require(fingerprint(ROOT/path)==h, key+' decision modified '+path)
         if finished:
             require(j['status'] in {'returned','adjudicated'},f'{key}: {j["status"]}')
             require(j['owner']=='/root/'+key and j['result_path'] in j['artifacts'],f'{key}: missing receipt')

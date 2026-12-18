@@ -41,3 +41,10 @@ Parent invoked execute.py open-once after local commit e5489af. The runner and r
 Physical replay in a fresh directory reproduced all 7,680 enrolled outcomes and 96 extra controls with independent journal reconstruction. Both postmortem agents returned. T40 new question R4 asks for the general r-round posted price. The parent derived a conditional uniform expectation bound and a direct reduction of hard limits to Gerbner and Keszegh Theorem 3. Eight complete small optimizations and 64 nonconstant-price schedules passed. Scripts after the first 20 all passed in disposable copies.
 
 24 returned, 3 running, 35 queued.
+
+
+## 2026-12-18T20:35:41+00:00 · First certificate decisions and X18 replay
+
+Parent decisions for T31–33 and X28 registered with hashes. X18 both programs and the independent comparison pass in temporary copies including 31,104 elementary branches and 8,846 regression rows. A claim that refusal always supplies safety failed in development. T40 A–K submitted, D2 generalizes the common anchor to consistent edge responses, G prices a three-demand service. Independent reviews and X27 still required. T33 prior search identifies the 2013 many-valued decision-table construction.
+
+14 adjudicated, 14 returned, 3 running, 31 queued.

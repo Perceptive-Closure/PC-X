@@ -1,0 +1,5 @@
+# X18 · assessment
+
+Physically rescoring the cheaper literal filter exposes 1,706 false passes on these tables and 41 extra purportedly solvable plants. Those counts describe this grid, including hidden effects before approval, delayed effects and tolls. Root feasibility differs from a local nonempty menu. An initial independent expectation concerning unguarded safety failed before its prediction lock. This is retained. In the separate one-shot regression, the sum of route probabilities is at most one, giving worst success ≤ 1/n. Uniform randomization attains it. An authenticated observation permits a sure matching command. That stochastic score alone never proves a hard winner.
+
+This is an exposed finite design. Independent procedures shared the registered specification, runtime and filesystem. Equality on the tested cells checks the implementation on those cells. No field risk estimate, independent peer review or validation of unmodeled channels follows. See [primary](primary/) and [independent](independent/) for separate evidence and limitations.

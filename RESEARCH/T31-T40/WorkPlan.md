@@ -32,3 +32,10 @@ Perform a separate physical run and compare fresh outputs. Bind worker audits to
 Finish proof audits, recheck novelty after repair and run all remaining experimental pairs. T40 workers must audit R4 and the window extension as well as R1–R3. Preserve all negative outcomes and label the possible average-case distinction unresolved.
 
 24 returned, 3 running, 35 queued.
+
+
+## 2026-12-18T20:35:41+00:00 · First certificate decisions and X18 replay
+
+Run X19 certificate attacks and continue check/prior waves, then adjudicate with separate scope and originality labels. Record all changes to the submitted proof as separate amendments. The archive must verify before closing.
+
+14 adjudicated, 14 returned, 3 running, 31 queued.

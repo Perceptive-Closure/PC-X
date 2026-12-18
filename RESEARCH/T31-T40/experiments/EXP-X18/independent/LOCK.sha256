@@ -1,0 +1,6 @@
+# 2026-12-18 20:31:25 UTC. Before reading primary code or results.
+# Python 3.13.7. Body sha256 cf49dee3d292245d03f1f3a169fc6c6932da96966d4ded3e85a2f7c651671d86
+# Hard plant/policy counts pure 29/1050, pre 13/328, late 13/328, toll 20/788.
+# Regression blind optimum 1/n, visible optimum 1, n=1..5.
+d519ef88f1c84238cb81b76dae9860807e365c446ea530b758ba1cb4d135a6d4  PRE-RUN-2.sha256
+979f5b48b30a4669944fa61ccf7ab6efc114d0a4668fe7da49d16555075a51e5  predictions.json.gz

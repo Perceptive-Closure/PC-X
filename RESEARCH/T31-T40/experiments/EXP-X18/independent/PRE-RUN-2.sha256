@@ -1,0 +1,8 @@
+# 2026-12-18 20:31:14 UTC. Still blind. First run failed at assertion on line 165
+# in plants() with D0=D1=1, b=1, mode=pre. No predictions file was written.
+# Preserve the PRE-RUN.sha256 oracle.py bytes as initial-oracle.py.txt.
+# Correction only to assertion. Neither pre nor late is safe under U or V, even
+# for refusal. G is safe for refusal exactly when its cost fits. No other changes.
+89bc7102f8f0fd288c78bc26047a7f7289a42ddca572a6065354dd560a6b23c8  PRE-RUN.sha256
+facb8604da394396555ea5c6d8fc9535701c3a2a3c166d95b4a49f523ebd0c23  initial-oracle.py.txt
+e47d2dd1552423d420da1117285d7ecf3b883d46f4cef6cba64bc88de4932fab  oracle.py

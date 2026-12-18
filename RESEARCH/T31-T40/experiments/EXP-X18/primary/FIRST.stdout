@@ -1,0 +1,7 @@
+7b84b80caaea2fee02624b54570c089a23acff33505ceb28524bea28f209105d plants.jsonl
+cbdd77e6acc49ebe778740f015adbccfabcd8dcd63c1e65bc703a25f288da19e tables.jsonl
+77d53db89d8c52dd0a94a3cf626fa58183ef473a4843d4743ab2b01591845685 branches.csv
+372e0c6a20e29ad4e6b4919f0099056bc861edf8d83223bfeb36fd15ba19482f regression.csv
+d74a4d736d1458a043b26de5592dc758791efb0f98402bfef66b637978fb057d summary.json
+{"all_cases": true, "canonical": true, "hard_and_safety": true, "literal_pure": true, "literal_rescore": true, "literal_strict": true, "projections": true, "regression": true, "safety_separation": true, "worlds": true}
+2.797 s, byte mismatches []
