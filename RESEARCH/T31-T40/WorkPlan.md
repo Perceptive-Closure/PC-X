@@ -88,3 +88,10 @@ Run the independent T38 and T40 reconstruction assignments as the remaining slot
 Inspect the final T38 and T40 reviews and issue decisions. Combined replay running with checks EA143DF7 and runner A574E545. Audit the closing queue and check the report and artifact inventory before final delivery.
 
 54 adjudicated, 6 returned, 2 running.
+
+
+## 2026-12-18T21:30:47+00:00 · Final adjudication and closing replay
+
+No active assignments remain. For future use run the commands in verification/README.md. Reopen affected dependencies if assumptions or source digests change. NEXT-STEPS.md distinguishes optional research, physical validation and priority questions from completed decisions.
+
+62 adjudicated.

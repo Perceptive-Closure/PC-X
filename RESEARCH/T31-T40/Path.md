@@ -97,3 +97,10 @@ Reconstructed all 28,684 design verdicts, 39,070 winning commands and 66 baselin
 X27 produced 67 feasible cases among 76 with zero price disagreements. Parent reruns included complete solver output, the rederived 76-row forecast, 201 primary policy trees, 75 covers and 148 supplemental mutation checks. CORRECTIONS.md preserves the two comparison exceptions and corrects the attribution of per-world spending. The T40 priority audit supplied close reductions and remains inconclusive for the multi-batch expectation. Check_t40 found the upgrade wording problem and confirmed the G3 clarification b182119d. All cost statements survive. The remaining two workers have locked their independent reconstructions.
 
 54 adjudicated, 6 returned, 2 running.
+
+
+## 2026-12-18T21:30:47+00:00 · Final adjudication and closing replay
+
+All 62 worker assignments adjudicated. T38 allows no inference from green operation to social protection without the stated allocation bridge. T40 accepted with versions 1.1 and 1.2. Parent checked the reconstruction worker’s 40 source digests. The complete command python -B -X utf8 verification/replay.py --finished --lean --historical passed all 74 registered checks and the historical group from the closed queue. All pass lines agree with the preceding full run. The separate X17 and X28 native replays are retained. The final report ends with 21 decisions, with 32 quantified claim records. Changes remain local.
+
+62 adjudicated.

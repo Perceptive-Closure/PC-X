@@ -27,3 +27,8 @@ The paper proofs cover induction, finite encodings, admissibility, physical corr
 A byte lock identifies a revision. It does not prove when a worker saw a file. Chronology is local, derived from the runtime, declared first reports, Git checkpoints and [ledger](../AGENTS-LEDGER.md). Fresh contexts share the filesystem. There is no cryptographic external timestamp, independent institution or peer review.
 
 For interrupted work first run the audit and inspect [queue](../QUEUE.json), [plan](../WorkPlan.md) and [decisions](../Path.md). Resolve mismatches against immutable versions. A changed definition, proof or protocol needs a fresh affected audit and dependent disposition, preserving the earlier receipts. Only record real worker returns with queue.py, targets with reviews.py and a parent decision with decision.py after verifying the output. Avoid overwriting an earlier forecast or repeating a prospective opening.
+
+
+## Closing checks
+
+[Combined run](logs/final-suite.log) records the complete registered replay while the two final proof audits were being written. [Closed-queue replay](logs/closed-suite.log) records the same commands after the final dispositions with --finished --lean --historical. Both passed the same 74 checks and historical group. The earlier native X17 and X28 replay logs document the separate longer commands. The closing [report checker](report.py) checks provenance and local link targets independently of the numerical tests.

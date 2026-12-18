@@ -1009,14 +1009,19 @@
       "SOURCE-PINS.json",
       "theorems/T38/STATEMENT.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "0b1cd320d75462ada3e1b6c4b3cb218c6a980f51241872b1ca42d19b649c0abc",
     "result_path": "theorems/T38/prove/PROOF.md",
     "reviewer": "check_t38",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "T25.J requires no mode randomization for the two-point set. Physical support, affected population and cap authority remain external."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "theorems/T38/prove/PROOF.md": "236392ec1b50d3e547b72bfd9395380b885123573aa70642f49e8b87041b7680"
+    },
+    "decision_record": {
+      "theorems/T38/DISPOSITION.md": "5c0387a83031a192c786e493e4852030493a990e2e5f1ddb32e10d272e28044e"
     }
   },
   {
@@ -1029,12 +1034,14 @@
       "SOURCE-PINS.json",
       "theorems/T38/STATEMENT.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "0b1cd320d75462ada3e1b6c4b3cb218c6a980f51241872b1ca42d19b649c0abc",
     "result_path": "theorems/T38/break/ATTACK.md",
     "reviewer": "check_t38",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "T25.J requires no mode randomization for the two-point set. Physical support, affected population and cap authority remain external."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "theorems/T38/break/ATTACK.md": "d878cb7dd1ffaa1a63894d03e7bcf538d594e9ec517e30c4fcbb66da4da1d58b",
       "theorems/T38/break/attack.py": "90b2a58ca7f084d9d939546f8be021edee0f547e2a3e0133f17c78d473927c4d",
@@ -1046,6 +1053,9 @@
     },
     "reviewed_files": {
       "theorems/T38/prove/PROOF.md": "236392ec1b50d3e547b72bfd9395380b885123573aa70642f49e8b87041b7680"
+    },
+    "decision_record": {
+      "theorems/T38/DISPOSITION.md": "5c0387a83031a192c786e493e4852030493a990e2e5f1ddb32e10d272e28044e"
     }
   },
   {
@@ -1058,12 +1068,14 @@
       "SOURCE-PINS.json",
       "theorems/T38/STATEMENT.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "0b1cd320d75462ada3e1b6c4b3cb218c6a980f51241872b1ca42d19b649c0abc",
     "result_path": "theorems/T38/prior/NOVELTY.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "T25.J requires no mode randomization for the two-point set. Physical support, affected population and cap authority remain external."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "theorems/T38/prior/FIRST.md": "e0c934eaf4d61f53cfb8f4961d0a3f1e1ee18b6c21c43440605c496a39fa92c3",
       "theorems/T38/prior/FIRST.md.sha256": "407ce5d5d83deaa7ac61c5b9d3360e9b7321a4b87374598d1c894abe8646ce8e",
@@ -1072,6 +1084,9 @@
     },
     "reviewed_files": {
       "theorems/T38/prove/PROOF.md": "236392ec1b50d3e547b72bfd9395380b885123573aa70642f49e8b87041b7680"
+    },
+    "decision_record": {
+      "theorems/T38/DISPOSITION.md": "5c0387a83031a192c786e493e4852030493a990e2e5f1ddb32e10d272e28044e"
     }
   },
   {
@@ -1084,12 +1099,31 @@
       "SOURCE-PINS.json",
       "theorems/T38/STATEMENT.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "0b1cd320d75462ada3e1b6c4b3cb218c6a980f51241872b1ca42d19b649c0abc",
     "result_path": "theorems/T38/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Reconstruct independently before inspecting author proof."
+    "unresolved_objections": [
+      "T25.J requires no mode randomization for the two-point set. Physical support, affected population and cap authority remain external."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "theorems/T38/check/FIRST.md": "27ba965fa32bc7fad86e1d704d43ed49e4fe4808153a264ce367c171f9646b75",
+      "theorems/T38/check/FIRST.sha256": "8910bee94c3f23c1ac614e54914dbd86d697399d04fa2b8a3a189309f6129b8b",
+      "theorems/T38/check/FIRST.utc": "53ec491422207dc545dbd5a9886dc772e43cbfa3505c74dd3b948c8069cb7bb2",
+      "theorems/T38/check/INDEPENDENT-CHECK.md": "3279eefb645f54e9fd9e1ef9295dd3fc3af7c32b6ab89e8531f6e2ce87c48151"
+    },
+    "reviewed_files": {
+      "theorems/T38/prove/PROOF.md": "236392ec1b50d3e547b72bfd9395380b885123573aa70642f49e8b87041b7680",
+      "theorems/T38/break/ATTACK.md": "d878cb7dd1ffaa1a63894d03e7bcf538d594e9ec517e30c4fcbb66da4da1d58b",
+      "theorems/T38/break/attack.py": "90b2a58ca7f084d9d939546f8be021edee0f547e2a3e0133f17c78d473927c4d",
+      "theorems/T38/break/exposure.py": "2be00cf2e5132bd378dccaa44db36cf718c6e1d376fa2a902c0b6016a4f31427",
+      "theorems/T38/break/cases.json": "42f2c0c68ba48d8ba879670bdbaec4f2e65648492cefc26a3d751961d8107568",
+      "theorems/T38/break/exposure.json": "06a6860149911f065925586836d43a29b766fd305dc1e01c798cc5d4686976d8"
+    },
+    "decision_record": {
+      "theorems/T38/DISPOSITION.md": "5c0387a83031a192c786e493e4852030493a990e2e5f1ddb32e10d272e28044e"
+    }
   },
   {
     "job_id": "prove_t40",
@@ -1103,12 +1137,14 @@
       "theorems/T40/RECEIPT-QUESTION.md",
       "theorems/T40/ANCHOR-QUESTION.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "6cc477fb5455c16f85406408166bd9736d275838d9f0a0e66662d161c91aef70",
     "result_path": "theorems/T40/prove/PROOF.md",
     "reviewer": "check_t40",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "Use v1.1 and v1.2. Physical refinement is not established. The multiround mean result has unresolved priority. General noisy, approximate and unbounded extensions are outside this proof."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "theorems/T40/prove/Anchor.lean": "e4ca5cf3d1cd3a568f196b833c16e4735cfa46e87bc13a7bf04b51e55ce0a8df",
       "theorems/T40/prove/lean.log": "f3896ed9a9d5df195adf239dfeda14e2bee155a88f5c1fc15bccc05310a92748",
@@ -1130,6 +1166,9 @@
       "theorems/T39/SCOPE-v1.1.md": "ba0b9c864965a1a2d319a3e37a143c8f32c394a4642a229524d6ead04db3b172",
       "theorems/T40/ANCHOR-PROOF.md": "abea24c20d5c95e6c7e79ce036bb27c579ddad77d1da6eec00cfb373b10f89ff",
       "theorems/T40/RECEIPT-PROOF.md": "66df39478cd307049ca24bf00b9e9813bc2523352f9640380eb6085306245cc1"
+    },
+    "decision_record": {
+      "theorems/T40/DISPOSITION.md": "3c9321e197a8ea777a2a926a16bce160b517619d8a531705f11ec6d2d540fefe"
     }
   },
   {
@@ -1145,12 +1184,14 @@
       "theorems/T40/ANCHOR-QUESTION.md",
       "theorems/T40/ROUND-QUESTION.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "a1e2a0248c5506a1adbc74246023a462e061cf027cfd90538f83b4d08231974f",
     "result_path": "theorems/T40/break/ATTACK.md",
     "reviewer": "check_t40",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "Use v1.1 and v1.2. Physical refinement is not established. The multiround mean result has unresolved priority. General noisy, approximate and unbounded extensions are outside this proof."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "theorems/T40/break/ATTACK.md": "3cc1f5fb93a1efe813e2364aa31e2bb30c9748796d7a7cc97c67bdb39ac1d967",
       "theorems/T40/break/attack.py": "f570b0b2472e78356437854852d53ee63641fb1e30de1207ce03c02d4f0ea337",
@@ -1170,6 +1211,9 @@
       "verification/Rounds.lean": "6ccfb446d577d627d2cbcce8473eeb28c4f0c6ceb72d56879dede78b2d9239e5",
       "theorems/T40/prove/Anchor.lean": "e4ca5cf3d1cd3a568f196b833c16e4735cfa46e87bc13a7bf04b51e55ce0a8df",
       "theorems/T40/prove/replay.py": "4c46e8570ce38306a5c41cacaf5c33ce8c4a916212e4a450ad2f7f3537d71f9f"
+    },
+    "decision_record": {
+      "theorems/T40/DISPOSITION.md": "3c9321e197a8ea777a2a926a16bce160b517619d8a531705f11ec6d2d540fefe"
     }
   },
   {
@@ -1185,12 +1229,14 @@
       "theorems/T40/ANCHOR-QUESTION.md",
       "theorems/T40/ROUND-QUESTION.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "a1e2a0248c5506a1adbc74246023a462e061cf027cfd90538f83b4d08231974f",
     "result_path": "theorems/T40/prior/NOVELTY.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "Use v1.1 and v1.2. Physical refinement is not established. The multiround mean result has unresolved priority. General noisy, approximate and unbounded extensions are outside this proof."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "theorems/T40/prior/FIRST.md": "5443d605b3575b2e471895f288ceebaf74de75b88a47d0dd2b601c3d30c17db3",
       "theorems/T40/prior/FIRST.md.sha256": "fc7de136a8a5c377d1f493365663423b87b7efd1c77aee447e975cfdbedc1886",
@@ -1204,6 +1250,9 @@
       "theorems/T40/ROUND-CAPS.md": "30969e1cfb1066120d97789cc085ed3d9b361f25c953f0431e8ea67b7daa2307",
       "theorems/T40/SCOPE-v1.1.md": "4d5e64d4ffe7526ec61979302cb9f27cfe6081b272322169472ea5b6db84086c",
       "verification/Rounds.md": "784c911493e8c9b660a28c5002d8061a4332203cd1aeb9e23a9308bb6ac4d32c"
+    },
+    "decision_record": {
+      "theorems/T40/DISPOSITION.md": "3c9321e197a8ea777a2a926a16bce160b517619d8a531705f11ec6d2d540fefe"
     }
   },
   {
@@ -1221,12 +1270,59 @@
       "theorems/T40/SCOPE-v1.1.md",
       "verification/Rounds.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "53c5077760bde461e408046bc8e9e5f6c7033cdc8c89750afc1d03491d00992e",
     "result_path": "theorems/T40/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Reconstruct independently before inspecting author proof. Initial inputs include RECEIPT, ANCHOR, ROUND questions. For theoretical reviews lock first then include prove/PROOF.md A–K plus the separate proofs, ROUND-CAPS.md and verification/Rounds.md."
+    "unresolved_objections": [
+      "Use v1.1 and v1.2. Physical refinement is not established. The multiround mean result has unresolved priority. General noisy, approximate and unbounded extensions are outside this proof."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "theorems/T40/check/FIRST.md": "a566f965d77bb5c6d7e4f28411380e7c0bdc5b6db0c5691115af1a6ecc25fb53",
+      "theorems/T40/check/FIRST.sha256": "c246c44622ccfeddb94fbadb61c5f0f8cc92d53e0ee853574b09321818baa60f",
+      "theorems/T40/check/INDEPENDENT-CHECK.md": "eecfab389882231e2c098830d792c5aace56b286ad8ceab3da73e09c6d464a78"
+    },
+    "reviewed_files": {
+      "theorems/T40/prove/PROOF.md": "027b99a08ad531c93d658f8a7e0df07d26e1166cf28762130c751cbade79285b",
+      "theorems/T40/break/ATTACK.md": "3cc1f5fb93a1efe813e2364aa31e2bb30c9748796d7a7cc97c67bdb39ac1d967",
+      "theorems/T40/ANCHOR-PROOF.md": "abea24c20d5c95e6c7e79ce036bb27c579ddad77d1da6eec00cfb373b10f89ff",
+      "theorems/T40/RECEIPT-PROOF.md": "66df39478cd307049ca24bf00b9e9813bc2523352f9640380eb6085306245cc1",
+      "theorems/T40/ROUND-PROOF.md": "38a157c5d876665dd3267f18d4438abcfa631bda0a6135044acc76f61d199c6f",
+      "theorems/T40/ROUND-CAPS.md": "30969e1cfb1066120d97789cc085ed3d9b361f25c953f0431e8ea67b7daa2307",
+      "theorems/T40/STATEMENT.md": "be7697efe6db25eb52077b650bfca3977be3ee2236b4f28594c1f429f853e141",
+      "theorems/T40/RECEIPT-QUESTION.md": "7c6e7a787006bd6ed3839dc7c895c1348021196ed160ea8703f235569c973e9b",
+      "theorems/T40/ANCHOR-QUESTION.md": "03c4db2ecb76fccde67000c31f7cab62c11bb9edd00aae8e65ce8f2aa09c1864",
+      "theorems/T40/ROUND-QUESTION.md": "6f58a1b1b9c038fb3caa7db3a054a5544328d049f88e031195479610a0103524",
+      "theorems/T40/SCOPE-v1.1.md": "4d5e64d4ffe7526ec61979302cb9f27cfe6081b272322169472ea5b6db84086c",
+      "verification/Rounds.md": "784c911493e8c9b660a28c5002d8061a4332203cd1aeb9e23a9308bb6ac4d32c",
+      "../../THEORY-RECONSTRUCTION/THEOREMS/T29/PROOF.md": "8cb299a7b062b88380799c1a2b408034c142a6f03b42d2ae62108d56512a14d2",
+      "../../THEORY-GENERALIZATION/WORKSTREAMS/M06/PROOF.md": "77ffa137d91acf6740baa31d425abe08675e0431e711193f7b2b5dbfe6780b6d",
+      "../../THEORY-GENERALIZATION/VERIFICATION/FLAGSHIP-SCOPE.md": "26c7ef46011cc28206e7838392940d9bd77d94ea46b9a32841effc32d47e79a8",
+      "../../THEORY-GENERALIZATION/WORKSTREAMS/M01/PROOFS.md": "ae2692b05c768a780b50075126507ad0271a5c5d198343b0d317063f27b5c9e3",
+      "../../PAPER/manuscript/appendices/flagship.tex": "74f8589b2ee61b360a165cab93a01ebb8f7fc8b95f5a8cc31bc282468e979eec",
+      "../../PAPER/manuscript/sections/unified.tex": "2a4aef385ac17b3c05254491ff0353eb99c334f546694aec7df7f292d8706e30",
+      "../../THEORY-FLAGSHIP-GENERALIZATION/ACCEPTANCE-SCOPE.md": "1adac3584f5acd466917cdbb83b27c72c0472e2d84e682e15d01e4c5c88eef04",
+      "theorems/T35/SCOPE-v1.1.md": "025c06ed2abb83ceab1f61f1d5264d8dddb1efc5a0c12a74e585bfeda11f80c0",
+      "theorems/T39/SCOPE-v1.1.md": "ba0b9c864965a1a2d319a3e37a143c8f32c394a4642a229524d6ead04db3b172",
+      "theorems/T34/UTILITY-PROOF.md": "befbbf027f1e35f594674cab64ca3d6c795f7502da06558e9fcf8789a4126848",
+      "theorems/T40/SCOPE-v1.2.md": "b182119d82d42b280fa3d02b3955fce272185fb0e5b0a1395cae8a3c04e29448",
+      "verification/Rounds.lean": "6ccfb446d577d627d2cbcce8473eeb28c4f0c6ceb72d56879dede78b2d9239e5",
+      "theorems/T40/prove/Anchor.lean": "e4ca5cf3d1cd3a568f196b833c16e4735cfa46e87bc13a7bf04b51e55ce0a8df",
+      "theorems/T40/prove/replay.py": "4c46e8570ce38306a5c41cacaf5c33ce8c4a916212e4a450ad2f7f3537d71f9f",
+      "theorems/T31/STATEMENT.md": "7aac74408c2bb2a4171bb51ff04f4587d8e98b9963f268c54952c0faa15f3a17",
+      "theorems/T32/STATEMENT.md": "72cc5c26411964499d7358a37f101d8e91873a5f52d9dee685e7ffa5e3efc333",
+      "theorems/T33/STATEMENT.md": "4fd7251052198aa4f00d7c546810351c8a59d0017a56a24982b6d95393831bf7",
+      "theorems/T34/STATEMENT.md": "c77e0fd874f3bd6fc1030f4f938aee093d14473c218222b5773dd19d7d3924cf",
+      "theorems/T35/STATEMENT.md": "ed78dcf5b9c6d0153c9a6f4e5a1996146e77f1acc2c777b1f260400500a5bfb4",
+      "theorems/T36/STATEMENT.md": "b7b84e60c04ca94017871fe45c4e96bf9a122d4bac89b19faefd5e49ca38eda5",
+      "theorems/T37/STATEMENT.md": "914b56d4e99a93c89850515a988743abf9e454e25a57bfafb7ab72ebaf22bd65",
+      "theorems/T38/STATEMENT.md": "8ca01ac9255bafde22bfba60b927758fa7024399020a120f92fb218abb848004",
+      "theorems/T39/STATEMENT.md": "700c135d48dc756061f9ce4b04bc0030f80c422cc31018139e2f92d5dc1021f8"
+    },
+    "decision_record": {
+      "theorems/T40/DISPOSITION.md": "3c9321e197a8ea777a2a926a16bce160b517619d8a531705f11ec6d2d540fefe"
+    }
   },
   {
     "job_id": "run_x18",
