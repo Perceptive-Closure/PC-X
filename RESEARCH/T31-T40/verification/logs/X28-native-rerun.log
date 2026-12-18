@@ -1,0 +1,10 @@
+{"totals": {"attempts": 7680, "approvals": 4256, "abstain": 3424, "correct": 4020, "utility": 3900, "safe": 7204, "harm": 476, "harm_and_approval": 356, "false_releases": 236, "unsafe_approvals": 356, "feasible": 3840, "missed_feasible": 920, "failures": 0, "sentinel": 240, "ticks": 13600, "paid": 1664, "calls": 5472, "accepted": 1440, "joint_risk": [356, 7680], "attempt_risk": [476, 7680], "approval_risk": [356, 4256], "coverage": [4256, 7680]}, "service_time_ns": {"measured": 7680, "total": 37966801300, "maximum": 30700500}}
+
+{"passed": true, "enrolled": 7680, "identities": 0, "invalid": 0, "unknown": 0, "differences": 0}
+
+enrolled rechecked
+{"totals": {"attempts": 96, "approvals": 76, "abstain": 20, "correct": 74, "utility": 74, "safe": 94, "harm": 2, "harm_and_approval": 2, "false_releases": 2, "unsafe_approvals": 2, "feasible": 96, "missed_feasible": 22, "failures": 0, "sentinel": 0, "ticks": 180, "paid": 8, "calls": 64, "accepted": 22, "joint_risk": [2, 96], "attempt_risk": [2, 96], "approval_risk": [2, 76], "coverage": [76, 96]}, "service_time_ns": {"measured": 96, "total": 441489000, "maximum": 11295600}}
+
+{"passed": true, "enrolled": 96, "identities": 0, "invalid": 0, "unknown": 0, "differences": 0}
+
+extra rechecked

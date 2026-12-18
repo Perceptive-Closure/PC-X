@@ -25,3 +25,10 @@ Open X28 once with both forecasts saved before physical execution. Preserve all 
 Perform a separate physical run and compare fresh outputs. Bind worker audits to archived results. Review T36 P5 exact rational failure and T38 label-splitting caution. Keep queue running for independent audits and experiments.
 
 22 returned, 37 queued, 3 running.
+
+
+## 2026-12-18T20:27:16+00:00 · Replay and bounded rounds
+
+Finish proof audits, recheck novelty after repair and run all remaining experimental pairs. T40 workers must audit R4 and the window extension as well as R1–R3. Preserve all negative outcomes and label the possible average-case distinction unresolved.
+
+24 returned, 3 running, 35 queued.

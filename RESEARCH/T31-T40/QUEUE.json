@@ -258,14 +258,14 @@
   {
     "job_id": "prior_t33",
     "claim_version": "G0/v0",
-    "owner": null,
+    "owner": "/root/prior_t33",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
       "theorems/T33/STATEMENT.md"
     ],
-    "status": "queued",
+    "status": "running",
     "input_hash": "672fdad51d0c8317f3a9d6a1ceefbc2430dd3f8f5946cde0d57102450b4ef290",
     "result_path": "theorems/T33/prior/NOVELTY.md",
     "reviewer": "parent",
@@ -275,14 +275,14 @@
   {
     "job_id": "check_t33",
     "claim_version": "G0/v0",
-    "owner": null,
+    "owner": "/root/check_t33",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
       "theorems/T33/STATEMENT.md"
     ],
-    "status": "queued",
+    "status": "running",
     "input_hash": "672fdad51d0c8317f3a9d6a1ceefbc2430dd3f8f5946cde0d57102450b4ef290",
     "result_path": "theorems/T33/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
@@ -823,10 +823,11 @@
       "SOURCE-PINS.json",
       "theorems/T40/STATEMENT.md",
       "theorems/T40/RECEIPT-QUESTION.md",
-      "theorems/T40/ANCHOR-QUESTION.md"
+      "theorems/T40/ANCHOR-QUESTION.md",
+      "theorems/T40/ROUND-QUESTION.md"
     ],
     "status": "queued",
-    "input_hash": "6cc477fb5455c16f85406408166bd9736d275838d9f0a0e66662d161c91aef70",
+    "input_hash": "a1e2a0248c5506a1adbc74246023a462e061cf027cfd90538f83b4d08231974f",
     "result_path": "theorems/T40/break/ATTACK.md",
     "reviewer": "check_t40",
     "unresolved_objections": [],
@@ -842,10 +843,11 @@
       "SOURCE-PINS.json",
       "theorems/T40/STATEMENT.md",
       "theorems/T40/RECEIPT-QUESTION.md",
-      "theorems/T40/ANCHOR-QUESTION.md"
+      "theorems/T40/ANCHOR-QUESTION.md",
+      "theorems/T40/ROUND-QUESTION.md"
     ],
     "status": "queued",
-    "input_hash": "6cc477fb5455c16f85406408166bd9736d275838d9f0a0e66662d161c91aef70",
+    "input_hash": "a1e2a0248c5506a1adbc74246023a462e061cf027cfd90538f83b4d08231974f",
     "result_path": "theorems/T40/prior/NOVELTY.md",
     "reviewer": "parent",
     "unresolved_objections": [],
@@ -861,10 +863,11 @@
       "SOURCE-PINS.json",
       "theorems/T40/STATEMENT.md",
       "theorems/T40/RECEIPT-QUESTION.md",
-      "theorems/T40/ANCHOR-QUESTION.md"
+      "theorems/T40/ANCHOR-QUESTION.md",
+      "theorems/T40/ROUND-QUESTION.md"
     ],
     "status": "queued",
-    "input_hash": "6cc477fb5455c16f85406408166bd9736d275838d9f0a0e66662d161c91aef70",
+    "input_hash": "a1e2a0248c5506a1adbc74246023a462e061cf027cfd90538f83b4d08231974f",
     "result_path": "theorems/T40/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
     "unresolved_objections": [],
@@ -1193,10 +1196,11 @@
       "SOURCE-PINS.json",
       "experiments/EXP-X27/QUESTION.md",
       "theorems/T40/RECEIPT-QUESTION.md",
-      "theorems/T40/ANCHOR-QUESTION.md"
+      "theorems/T40/ANCHOR-QUESTION.md",
+      "theorems/T40/ROUND-QUESTION.md"
     ],
     "status": "queued",
-    "input_hash": "42179ec3649a8163c578718c92fc0dcc5563bc1246772e2951c6cc78551b2f81",
+    "input_hash": "c0dd77806825e2f1067bcdd2811710ad1faad7cb89c321cc8426fd76a2b95378",
     "result_path": "experiments/EXP-X27/primary/REPORT.md",
     "reviewer": "replay_x27",
     "unresolved_objections": [],
@@ -1233,12 +1237,12 @@
       "experiments/EXP-X28/CUSTODY.md",
       "experiments/EXP-X28/draw.py"
     ],
-    "status": "running",
+    "status": "returned",
     "input_hash": "108b196e4588e72904d7c55ef0a89203cfd09ee4bff52f9c5c5a00ea44edab1a",
     "result_path": "experiments/EXP-X28/primary/REPORT.md",
     "reviewer": "replay_x28",
     "unresolved_objections": [],
-    "next_action": "Review after the other submission is available.",
+    "next_action": "Parent adjudication and replay.",
     "artifacts": {
       "experiments/EXP-X28/primary/controller.py": "508606a76f54e9bac94cc53f08c725cfb0796d05b2d6e8f1b5c92b5ab8359edf",
       "experiments/EXP-X28/primary/development/cases.json": "7b4ee415f638a7d679dd91aaa89c850d165932699ebacc5d2d7768f3e5f803cd",
@@ -1249,6 +1253,7 @@
       "experiments/EXP-X28/primary/development/regression.json": "b067b483d30c24541a183f746d347d248ceedef5b34fdb9a868e76947ed6c313",
       "experiments/EXP-X28/primary/forecast.py": "00eb1a6a148bf892ed3da22c9cb188f8ecd53d9956e31033332b38463ae7152e",
       "experiments/EXP-X28/primary/metrics.py": "b5d9beb046a842d3c23f2ce0d92e144f6956af31d755cd911a040b174d8f0b30",
+      "experiments/EXP-X28/primary/OUTCOME.md": "c73d6d6f0780d90f8a14bb0acb07a99b4cead271979febc049c29b59d91afa67",
       "experiments/EXP-X28/primary/PROGRAM-LOCK.json": "3a41c3d011113122ae76fb577bcf78e947e88993419b63a9f767fe0febec92fe",
       "experiments/EXP-X28/primary/PROTOCOL.md": "61cf93b60c452bdfcd9d621f4a33c314b73502040217ee1c77768478476ad5d7",
       "experiments/EXP-X28/primary/regression.py": "4ed77841586899679581509d02d911bfa7bd4191fa96128a1b4e17d1c96be8f2",
@@ -1258,6 +1263,11 @@
       "experiments/EXP-X28/primary/test_x28.py": "756375a1392f6ae0780472303034a8f2ab57aca4baa089509e2b78e78912d726",
       "experiments/EXP-X28/primary/TRACE-CONTRACT.md": "da57f8b7f3b12b375a29d5cc3db720c519a4811dba967167a5b0626a34938fb3",
       "experiments/EXP-X28/primary/x28.py": "67d2f38b648b5ec4eb519d8a234de1b054a5eb6ebd782e06f5a817663a02c49f"
+    },
+    "reviewed_files": {
+      "experiments/EXP-X28/results/enrolled/native.json": "261453478eba1cc314eb11ebb8d989bac2c750e6bc2dcb14168230d0a472480c",
+      "experiments/EXP-X28/results/enrolled/native.summary.json": "60c1271eee2bc891836d762f54ffbadd5c11b88701bdba0a69996f7924726659",
+      "experiments/EXP-X28/results/extra/native.json": "c937a6437a3d98211034c326f0cc96d13b8114d68baa4ba1cbbc4b8c2c2a4743"
     }
   },
   {
@@ -1273,12 +1283,12 @@
       "experiments/EXP-X28/draw.py",
       "experiments/EXP-X28/primary/PROTOCOL.md"
     ],
-    "status": "running",
+    "status": "returned",
     "input_hash": "95c00fbd65ce2713937b357ef8198094b1ec957a02ba29ceb774b59fc930da61",
     "result_path": "experiments/EXP-X28/independent/REPORT.md",
     "reviewer": "parent",
     "unresolved_objections": [],
-    "next_action": "Review after the other submission is available.",
+    "next_action": "Parent adjudication and replay.",
     "artifacts": {
       "experiments/EXP-X28/independent/ANCHORS.json": "1004ddfd7d123cfdc58c6c8387a87087e6390510284f0dc7766dde9357d110ea",
       "experiments/EXP-X28/independent/anchors.py": "77853fdc2fad3b62054eb2af1457ce6ed36e07b4712bd58115cf58ff81002069",
@@ -1290,7 +1300,15 @@
       "experiments/EXP-X28/independent/LOCK.json": "6b985361bc5b61eeea96a1312487c615a6a9ac54b4e6ef898535b83ab610416f",
       "experiments/EXP-X28/independent/REGRESSION.json": "704ae52817571be863b444f63c2397f5be81063abcbaa1ef9a5b849b042a25e3",
       "experiments/EXP-X28/independent/regression.py": "02bfb92d1294d4c19c65c6483ea88fe4f85f948129bc34272c6dc2a065bc7dd3",
-      "experiments/EXP-X28/independent/replay.py": "d26c70948289ef02c9667aa9b70c7d84abe7a02b50dca767b8d83ee0e18786f2"
+      "experiments/EXP-X28/independent/replay.py": "d26c70948289ef02c9667aa9b70c7d84abe7a02b50dca767b8d83ee0e18786f2",
+      "experiments/EXP-X28/independent/REPORT.md": "e3aa44bf33eb276970015d9454e3d40ae7a0fe3dfc3bc0aea78c750e9781eb37"
+    },
+    "reviewed_files": {
+      "experiments/EXP-X28/primary/TRACE-CONTRACT.md": "da57f8b7f3b12b375a29d5cc3db720c519a4811dba967167a5b0626a34938fb3",
+      "experiments/EXP-X28/results/history.jsonl": "29f9c0aa70f8bbc4426ecdd6d29fdd50d26349093427d0b918ad3c105bacee9f",
+      "experiments/EXP-X28/results/enrolled/checked.json": "261453478eba1cc314eb11ebb8d989bac2c750e6bc2dcb14168230d0a472480c",
+      "experiments/EXP-X28/results/enrolled/checked.audit.json": "86740af4dad6128cdcff2548a63f005bb2656ddbc1b4c8ec1cc08984498680d0",
+      "experiments/EXP-X28/results/extra/checked.json": "c937a6437a3d98211034c326f0cc96d13b8114d68baa4ba1cbbc4b8c2c2a4743"
     }
   }
 ]

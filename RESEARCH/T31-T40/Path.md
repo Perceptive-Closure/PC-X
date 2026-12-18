@@ -34,3 +34,10 @@ Parent disposable suite passed 20 registered commands including the corrected in
 Parent invoked execute.py open-once after local commit e5489af. The runner and reproducer did not see enrolled records during registration, draw, prediction or native execution. Both scores were hashed before the first enrolled service. Enrolled journals matched for 7,680 attempts and the separate disclosed control matched for 96. 240 unsafe writes under broken mediation include 120 without release. Primary protocol says no runner reads prospective files. Worker postmortems are authorized only after history.jsonl closed, as retrospective readings of now disclosed outputs. All pre-opening code remains immutable.
 
 22 returned, 37 queued, 3 running.
+
+
+## 2026-12-18T20:27:16+00:00 · Replay and bounded rounds
+
+Physical replay in a fresh directory reproduced all 7,680 enrolled outcomes and 96 extra controls with independent journal reconstruction. Both postmortem agents returned. T40 new question R4 asks for the general r-round posted price. The parent derived a conditional uniform expectation bound and a direct reduction of hard limits to Gerbner and Keszegh Theorem 3. Eight complete small optimizations and 64 nonconstant-price schedules passed. Scripts after the first 20 all passed in disposable copies.
+
+24 returned, 3 running, 35 queued.

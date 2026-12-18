@@ -257,5 +257,61 @@
       "exposure.py"
     ],
     "expect": []
+  },
+  {
+    "name": "X28 custody",
+    "cwd": "verification",
+    "args": [
+      "python",
+      "x28.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "R4 arbitrary batch optimizer",
+    "cwd": "verification",
+    "args": [
+      "python",
+      "rounds.py"
+    ],
+    "expect": [
+      "variable schedules 64"
+    ]
+  },
+  {
+    "name": "X28 native controls",
+    "cwd": "experiments/EXP-X28/primary",
+    "args": [
+      "python",
+      "test_x28.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "X28 D and G",
+    "cwd": "experiments/EXP-X28/primary",
+    "args": [
+      "python",
+      "regression.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "X28 independent D and G",
+    "cwd": "experiments/EXP-X28/independent",
+    "args": [
+      "python",
+      "regression.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "X28 mutations",
+    "cwd": "experiments/EXP-X28/independent",
+    "args": [
+      "python",
+      "dev.py"
+    ],
+    "expect": []
   }
 ]
