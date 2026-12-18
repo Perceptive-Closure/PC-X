@@ -1,0 +1,975 @@
+{
+  "counts": {
+    "impossible": 3942,
+    "pairwise_only": 6,
+    "price_0": 4563,
+    "price_1": 756
+  },
+  "fixtures": [
+    {
+      "policies": [
+        {
+          "paths": [
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 0,
+              "spent": [
+                0,
+                1
+              ]
+            },
+            {
+              "accepted": false,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 1,
+              "spent": [
+                0,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            0
+          ]
+        },
+        {
+          "paths": [
+            {
+              "accepted": false,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 0,
+              "spent": [
+                0,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 1,
+              "spent": [
+                0,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            1
+          ]
+        }
+      ],
+      "rows": [
+        1,
+        2
+      ],
+      "supports": null,
+      "width": 2,
+      "winning": []
+    },
+    {
+      "policies": [
+        {
+          "paths": [
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 0,
+              "spent": [
+                0,
+                1
+              ]
+            },
+            {
+              "accepted": false,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 1,
+              "spent": [
+                0,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            0
+          ]
+        },
+        {
+          "paths": [
+            {
+              "accepted": false,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 0,
+              "spent": [
+                0,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 1,
+              "spent": [
+                0,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            1
+          ]
+        },
+        {
+          "paths": [
+            {
+              "accepted": true,
+              "act": 2,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 0,
+              "spent": [
+                0,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 2,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 1,
+              "spent": [
+                0,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            2
+          ]
+        }
+      ],
+      "rows": [
+        5,
+        6
+      ],
+      "supports": null,
+      "width": 3,
+      "winning": [
+        [
+          2
+        ]
+      ]
+    },
+    {
+      "policies": [
+        {
+          "paths": [
+            {
+              "accepted": false,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 0,
+              "spent": [
+                0,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 1,
+              "spent": [
+                0,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 2,
+              "spent": [
+                0,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            0
+          ]
+        },
+        {
+          "paths": [
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 0,
+              "spent": [
+                0,
+                1
+              ]
+            },
+            {
+              "accepted": false,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 1,
+              "spent": [
+                0,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 2,
+              "spent": [
+                0,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            1
+          ]
+        },
+        {
+          "paths": [
+            {
+              "accepted": true,
+              "act": 2,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 0,
+              "spent": [
+                0,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 2,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 1,
+              "spent": [
+                0,
+                1
+              ]
+            },
+            {
+              "accepted": false,
+              "act": 2,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                "wait"
+              ],
+              "spec": 2,
+              "spent": [
+                0,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            2
+          ]
+        }
+      ],
+      "rows": [
+        6,
+        5,
+        3
+      ],
+      "supports": null,
+      "width": 3,
+      "winning": []
+    },
+    {
+      "policies": [
+        {
+          "paths": [
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 0,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": false,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 2,
+              "spent": [
+                1,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            0,
+            0
+          ]
+        },
+        {
+          "paths": [
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 0,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 2,
+              "spent": [
+                1,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            0,
+            1
+          ]
+        },
+        {
+          "paths": [
+            {
+              "accepted": false,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 0,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": false,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 2,
+              "spent": [
+                1,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            1,
+            0
+          ]
+        },
+        {
+          "paths": [
+            {
+              "accepted": false,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 0,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 2,
+              "spent": [
+                1,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            1,
+            1
+          ]
+        }
+      ],
+      "rows": [
+        1,
+        3,
+        2
+      ],
+      "supports": [
+        1,
+        3,
+        2
+      ],
+      "width": 2,
+      "winning": [
+        [
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "policies": [
+        {
+          "paths": [
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 0,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": false,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 2,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": false,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 2,
+              "spent": [
+                1,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            0,
+            0
+          ]
+        },
+        {
+          "paths": [
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 0,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": false,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 2,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 2,
+              "spent": [
+                1,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            0,
+            1
+          ]
+        },
+        {
+          "paths": [
+            {
+              "accepted": false,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 0,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 2,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": false,
+              "act": 0,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 2,
+              "spent": [
+                1,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            1,
+            0
+          ]
+        },
+        {
+          "paths": [
+            {
+              "accepted": false,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 0,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 1,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                0
+              ],
+              "spec": 2,
+              "spent": [
+                1,
+                1
+              ]
+            },
+            {
+              "accepted": true,
+              "act": 1,
+              "end": "absorbed",
+              "observed": [
+                "start",
+                1
+              ],
+              "spec": 2,
+              "spent": [
+                1,
+                1
+              ]
+            }
+          ],
+          "plan": [
+            1,
+            1
+          ]
+        }
+      ],
+      "rows": [
+        1,
+        3,
+        2
+      ],
+      "supports": [
+        1,
+        3,
+        3
+      ],
+      "width": 2,
+      "winning": []
+    }
+  ]
+}

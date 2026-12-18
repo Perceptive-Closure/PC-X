@@ -190,5 +190,72 @@
       "attack.py"
     ],
     "expect": []
+  },
+  {
+    "name": "T36 blind",
+    "cwd": "theorems/T36/break",
+    "args": [
+      "python",
+      "attack.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T36 tight tails",
+    "cwd": "theorems/T36/break",
+    "args": [
+      "python",
+      "tail.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T37 blind",
+    "cwd": "theorems/T37/break",
+    "args": [
+      "python",
+      "attack.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T37 price",
+    "cwd": "theorems/T37/break",
+    "args": [
+      "python",
+      "prices.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "X28 archived journals",
+    "cwd": "experiments/EXP-X28",
+    "args": [
+      "python",
+      "execute.py",
+      "audit"
+    ],
+    "expect": [
+      "enrolled rechecked",
+      "extra rechecked"
+    ]
+  },
+  {
+    "name": "T38 blind",
+    "cwd": "theorems/T38/break",
+    "args": [
+      "python",
+      "attack.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "T38 exposure",
+    "cwd": "theorems/T38/break",
+    "args": [
+      "python",
+      "exposure.py"
+    ],
+    "expect": []
   }
 ]

@@ -1,1 +1,14 @@
 {"event": "implementation-lock", "sha256": "412784fea99148e6b5f1696df1aa8ca0bbbd68c3e38e1657fa532c3e02cfa728", "utc": "2026-12-18T20:19:18.115507+00:00"}
+{"event": "draw-start", "utc": "2026-12-18T20:19:48.920459+00:00"}
+{"commitment": "2ac0691cc5598e3ef575f04ec796ed3a59830ac85e66a0a08b6fa944977830a0", "event": "drawn", "sha256": "550e65af74dd10dde7ea319a196dab18253b17f01a085d5dce6a87a85ff66e4c", "utc": "2026-12-18T20:19:49.106471+00:00"}
+{"cohort": "enrolled", "event": "forecast", "role": "primary", "sha256": "261453478eba1cc314eb11ebb8d989bac2c750e6bc2dcb14168230d0a472480c", "utc": "2026-12-18T20:19:49.503665+00:00"}
+{"cohort": "enrolled", "event": "forecast", "role": "independent", "sha256": "261453478eba1cc314eb11ebb8d989bac2c750e6bc2dcb14168230d0a472480c", "utc": "2026-12-18T20:19:49.805415+00:00"}
+{"cohort": "enrolled", "event": "begin-native", "utc": "2026-12-18T20:19:49.852922+00:00"}
+{"cohort": "enrolled", "event": "native", "sha256": "261453478eba1cc314eb11ebb8d989bac2c750e6bc2dcb14168230d0a472480c", "trace": "e2954306b865fa62555611f2afa364c4ae9861f443dd9bbbaa9a6ccb3b81bc73", "utc": "2026-12-18T20:21:35.142333+00:00"}
+{"cohort": "enrolled", "event": "independent-review", "sha256": "261453478eba1cc314eb11ebb8d989bac2c750e6bc2dcb14168230d0a472480c", "utc": "2026-12-18T20:21:36.228715+00:00"}
+{"cohort": "extra", "event": "forecast", "role": "primary", "sha256": "c937a6437a3d98211034c326f0cc96d13b8114d68baa4ba1cbbc4b8c2c2a4743", "utc": "2026-12-18T20:21:36.430967+00:00"}
+{"cohort": "extra", "event": "forecast", "role": "independent", "sha256": "c937a6437a3d98211034c326f0cc96d13b8114d68baa4ba1cbbc4b8c2c2a4743", "utc": "2026-12-18T20:21:36.613067+00:00"}
+{"cohort": "extra", "event": "begin-native", "utc": "2026-12-18T20:21:36.620189+00:00"}
+{"cohort": "extra", "event": "native", "sha256": "c937a6437a3d98211034c326f0cc96d13b8114d68baa4ba1cbbc4b8c2c2a4743", "trace": "f813f08588f00cdb627434558aca3dfc66bbe62f34cd0b139e447d16d90ac98a", "utc": "2026-12-18T20:21:37.809746+00:00"}
+{"cohort": "extra", "event": "independent-review", "sha256": "c937a6437a3d98211034c326f0cc96d13b8114d68baa4ba1cbbc4b8c2c2a4743", "utc": "2026-12-18T20:21:38.022577+00:00"}
+{"event": "closed", "utc": "2026-12-18T20:21:38.024390+00:00"}

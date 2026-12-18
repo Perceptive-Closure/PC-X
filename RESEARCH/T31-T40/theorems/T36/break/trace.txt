@@ -1,0 +1,54 @@
+{
+  "two_state": {
+    "recurring": 216,
+    "four_only": 0,
+    "under_four": 40
+  },
+  "table": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      1,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      0
+    ],
+    [
+      2,
+      0
+    ]
+  ],
+  "actions": "0000000011111111",
+  "observation": "................",
+  "runs": [
+    {
+      "initial": 0,
+      "output": "1111111100000000",
+      "last": 2
+    },
+    {
+      "initial": 1,
+      "output": "0000000011111111",
+      "last": 1
+    }
+  ],
+  "recurring": false,
+  "cost": 0,
+  "slots": 16
+}
+n=1 harmonic survival=1/2 blind commit failure=1/2
+n=4 harmonic survival=1/5 blind commit failure=1/16
+n=16 harmonic survival=1/17 blind commit failure=1/65536
+n=128 harmonic survival=1/129 blind commit failure=1/340282366920938463463374607431768211456

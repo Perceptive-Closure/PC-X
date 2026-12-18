@@ -27,3 +27,10 @@ The T31 command test is exact only after fixing decision duration, cost and winn
 Parent disposable suite passed 20 registered commands including the corrected input parser for T32 and endpoint arithmetic for U1. T35 v1.1 restricts the discrepancy bound to probabilities and includes startup. X28 primary 3a41c3d0 and independent 6b985361 locks verified, parent dry run used only disclosed extra fixtures. Lock list includes the trace contract, generator, forecasts, scorers and development predictions. No prospective draw yet.
 
 19 returned, 39 queued, 2 running, 2 first pass locked.
+
+
+## 2026-12-18T20:22:29+00:00 · X28 opening closed with both hashes preserved
+
+Parent invoked execute.py open-once after local commit e5489af. The runner and reproducer did not see enrolled records during registration, draw, prediction or native execution. Both scores were hashed before the first enrolled service. Enrolled journals matched for 7,680 attempts and the separate disclosed control matched for 96. 240 unsafe writes under broken mediation include 120 without release. Primary protocol says no runner reads prospective files. Worker postmortems are authorized only after history.jsonl closed, as retrospective readings of now disclosed outputs. All pre-opening code remains immutable.
+
+22 returned, 37 queued, 3 running.

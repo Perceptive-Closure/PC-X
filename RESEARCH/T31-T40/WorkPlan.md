@@ -18,3 +18,10 @@ Finish T35–38 proofs and attacks, independent reconstructions and remaining pr
 Open X28 once with both forecasts saved before physical execution. Preserve all trials including timeout or divergence. Continue blind attacks and schedule final recovery and novelty reviews.
 
 19 returned, 39 queued, 2 running, 2 first pass locked.
+
+
+## 2026-12-18T20:22:29+00:00 · X28 opening closed with both hashes preserved
+
+Perform a separate physical run and compare fresh outputs. Bind worker audits to archived results. Review T36 P5 exact rational failure and T38 label-splitting caution. Keep queue running for independent audits and experiments.
+
+22 returned, 37 queued, 3 running.

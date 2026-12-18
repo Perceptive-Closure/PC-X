@@ -1,0 +1,477 @@
+{
+  "H": 1,
+  "cap": 1,
+  "counts": {
+    "00100": 71,
+    "00101": 10,
+    "00111": 6,
+    "01000": 80,
+    "01111": 8,
+    "11000": 56,
+    "11001": 8,
+    "11111": 17
+  },
+  "flags": [
+    "trace",
+    "policy",
+    "D_exists",
+    "joint",
+    "informed_joint"
+  ],
+  "key_order": [
+    "F0",
+    "F1",
+    "S0",
+    "S1"
+  ],
+  "model": "arbitrary ignored, including silence",
+  "starts": [
+    0,
+    1
+  ],
+  "witnesses": {
+    "all_four": {
+      "D": [
+        "F"
+      ],
+      "J": [],
+      "flags": "00100",
+      "key": [
+        "11",
+        "10",
+        "00",
+        "01"
+      ],
+      "paths": [
+        {
+          "D": 1,
+          "J": 1,
+          "cost": 1,
+          "exposure": [
+            1,
+            1
+          ],
+          "monitor": "ok",
+          "policy": "F",
+          "public": [
+            "ready",
+            "F",
+            "delivered",
+            1
+          ],
+          "start": 0
+        },
+        {
+          "D": 1,
+          "J": 0,
+          "cost": 1,
+          "exposure": [
+            2,
+            0
+          ],
+          "monitor": "ok",
+          "policy": "F",
+          "public": [
+            "ready",
+            "F",
+            "delivered",
+            1
+          ],
+          "start": 1
+        },
+        {
+          "D": 0,
+          "J": 0,
+          "cost": 1,
+          "exposure": [
+            2,
+            0
+          ],
+          "monitor": "ok",
+          "policy": "S",
+          "public": [
+            "ready",
+            "S",
+            "delivered",
+            0
+          ],
+          "start": 0
+        },
+        {
+          "D": 0,
+          "J": 1,
+          "cost": 1,
+          "exposure": [
+            1,
+            1
+          ],
+          "monitor": "ok",
+          "policy": "S",
+          "public": [
+            "ready",
+            "S",
+            "delivered",
+            0
+          ],
+          "start": 1
+        }
+      ]
+    },
+    "joint_fails_to_protect_other_compliant_policy": {
+      "D": [
+        "F",
+        "S"
+      ],
+      "J": [
+        "F"
+      ],
+      "flags": "00111",
+      "key": [
+        "11",
+        "11",
+        "10",
+        "10"
+      ],
+      "paths": [
+        {
+          "D": 1,
+          "J": 1,
+          "cost": 1,
+          "exposure": [
+            1,
+            1
+          ],
+          "monitor": "ok",
+          "policy": "F",
+          "public": [
+            "ready",
+            "F",
+            "delivered",
+            1
+          ],
+          "start": 0
+        },
+        {
+          "D": 1,
+          "J": 1,
+          "cost": 1,
+          "exposure": [
+            1,
+            1
+          ],
+          "monitor": "ok",
+          "policy": "F",
+          "public": [
+            "ready",
+            "F",
+            "delivered",
+            1
+          ],
+          "start": 1
+        },
+        {
+          "D": 1,
+          "J": 0,
+          "cost": 1,
+          "exposure": [
+            2,
+            0
+          ],
+          "monitor": "ok",
+          "policy": "S",
+          "public": [
+            "ready",
+            "S",
+            "delivered",
+            1
+          ],
+          "start": 0
+        },
+        {
+          "D": 1,
+          "J": 0,
+          "cost": 1,
+          "exposure": [
+            2,
+            0
+          ],
+          "monitor": "ok",
+          "policy": "S",
+          "public": [
+            "ready",
+            "S",
+            "delivered",
+            1
+          ],
+          "start": 1
+        }
+      ]
+    },
+    "no_common_rule": {
+      "D": [],
+      "J": [
+        "F",
+        "S"
+      ],
+      "flags": "11001",
+      "key": [
+        "11",
+        "01",
+        "01",
+        "11"
+      ],
+      "paths": [
+        {
+          "D": 1,
+          "J": 1,
+          "cost": 1,
+          "exposure": [
+            1,
+            1
+          ],
+          "monitor": "ok",
+          "policy": "F",
+          "public": [
+            "ready",
+            "F",
+            "delivered",
+            1
+          ],
+          "start": 0
+        },
+        {
+          "D": 0,
+          "J": 1,
+          "cost": 1,
+          "exposure": [
+            1,
+            1
+          ],
+          "monitor": "ok",
+          "policy": "F",
+          "public": [
+            "ready",
+            "F",
+            "delivered",
+            0
+          ],
+          "start": 1
+        },
+        {
+          "D": 0,
+          "J": 1,
+          "cost": 1,
+          "exposure": [
+            1,
+            1
+          ],
+          "monitor": "ok",
+          "policy": "S",
+          "public": [
+            "ready",
+            "S",
+            "delivered",
+            0
+          ],
+          "start": 0
+        },
+        {
+          "D": 1,
+          "J": 1,
+          "cost": 1,
+          "exposure": [
+            1,
+            1
+          ],
+          "monitor": "ok",
+          "policy": "S",
+          "public": [
+            "ready",
+            "S",
+            "delivered",
+            1
+          ],
+          "start": 1
+        }
+      ]
+    },
+    "trace_failure_policy_implication": {
+      "D": [
+        "F"
+      ],
+      "J": [
+        "F"
+      ],
+      "flags": "01111",
+      "key": [
+        "11",
+        "11",
+        "10",
+        "01"
+      ],
+      "paths": [
+        {
+          "D": 1,
+          "J": 1,
+          "cost": 1,
+          "exposure": [
+            1,
+            1
+          ],
+          "monitor": "ok",
+          "policy": "F",
+          "public": [
+            "ready",
+            "F",
+            "delivered",
+            1
+          ],
+          "start": 0
+        },
+        {
+          "D": 1,
+          "J": 1,
+          "cost": 1,
+          "exposure": [
+            1,
+            1
+          ],
+          "monitor": "ok",
+          "policy": "F",
+          "public": [
+            "ready",
+            "F",
+            "delivered",
+            1
+          ],
+          "start": 1
+        },
+        {
+          "D": 1,
+          "J": 0,
+          "cost": 1,
+          "exposure": [
+            2,
+            0
+          ],
+          "monitor": "ok",
+          "policy": "S",
+          "public": [
+            "ready",
+            "S",
+            "delivered",
+            1
+          ],
+          "start": 0
+        },
+        {
+          "D": 0,
+          "J": 1,
+          "cost": 1,
+          "exposure": [
+            1,
+            1
+          ],
+          "monitor": "ok",
+          "policy": "S",
+          "public": [
+            "ready",
+            "S",
+            "delivered",
+            0
+          ],
+          "start": 1
+        }
+      ]
+    },
+    "unsafe_compliance_and_safe_deviation": {
+      "D": [
+        "F"
+      ],
+      "J": [
+        "S"
+      ],
+      "flags": "00100",
+      "key": [
+        "11",
+        "10",
+        "01",
+        "01"
+      ],
+      "paths": [
+        {
+          "D": 1,
+          "J": 1,
+          "cost": 1,
+          "exposure": [
+            1,
+            1
+          ],
+          "monitor": "ok",
+          "policy": "F",
+          "public": [
+            "ready",
+            "F",
+            "delivered",
+            1
+          ],
+          "start": 0
+        },
+        {
+          "D": 1,
+          "J": 0,
+          "cost": 1,
+          "exposure": [
+            2,
+            0
+          ],
+          "monitor": "ok",
+          "policy": "F",
+          "public": [
+            "ready",
+            "F",
+            "delivered",
+            1
+          ],
+          "start": 1
+        },
+        {
+          "D": 0,
+          "J": 1,
+          "cost": 1,
+          "exposure": [
+            1,
+            1
+          ],
+          "monitor": "ok",
+          "policy": "S",
+          "public": [
+            "ready",
+            "S",
+            "delivered",
+            0
+          ],
+          "start": 0
+        },
+        {
+          "D": 0,
+          "J": 1,
+          "cost": 1,
+          "exposure": [
+            1,
+            1
+          ],
+          "monitor": "ok",
+          "policy": "S",
+          "public": [
+            "ready",
+            "S",
+            "delivered",
+            0
+          ],
+          "start": 1
+        }
+      ]
+    }
+  }
+}

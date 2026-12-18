@@ -575,12 +575,24 @@
       "SOURCE-PINS.json",
       "theorems/T36/STATEMENT.md"
     ],
-    "status": "running",
+    "status": "returned",
     "input_hash": "bd871883b45a54cb3e9a0ff6c8f7edcbd10d1e46f698ca3a6dd70cf134ef7108",
     "result_path": "theorems/T36/break/ATTACK.md",
     "reviewer": "check_t36",
     "unresolved_objections": [],
-    "next_action": "Lock FIRST.md before proof access."
+    "next_action": "Parent adjudication and replay.",
+    "artifacts": {
+      "theorems/T36/break/ATTACK.md": "3a11f6d6cdddb6000f0e2b2fd7f12e63813619e888f6416d2a946cbb15e30d1f",
+      "theorems/T36/break/attack.py": "4225266f5b3201fe35d00e72c172b8a69c314e3b98dee2dfc4c55420880eb327",
+      "theorems/T36/break/FIRST.md": "105de1212a45715567cad63b875aec3eee3906559072664391d82cbfe93056cf",
+      "theorems/T36/break/FIRST.sha256": "cc0b9f04b987ce32da2a2ae49cb043bf83a6da44deb3e2bd64a379dad2159f90",
+      "theorems/T36/break/tail.py": "39d0f8dada9c9c9e0a4936ebd0bac558550bc7f5fe253e3ae634e2c37503cad8",
+      "theorems/T36/break/tail.txt": "262d70130a2e80086f95e4b01ab764d962a764a2c62cdac06f4f92fa6e3ca295",
+      "theorems/T36/break/trace.txt": "f3f01bc1890ae4bd75876efbe8cafaf2764c7af3350f469633618ad06bb8464f"
+    },
+    "reviewed_files": {
+      "theorems/T36/prove/PROOF.md": "a3db3cff1ffcdef4be8e06c43b250889cdda2883b2dcd9374329194db9629264"
+    }
   },
   {
     "job_id": "prior_t36",
@@ -646,12 +658,24 @@
       "SOURCE-PINS.json",
       "theorems/T37/STATEMENT.md"
     ],
-    "status": "running",
+    "status": "returned",
     "input_hash": "7630e8597c799a0a4054dda803d13c6ddc5cf5a3a3b0850d3222f5117fc2beee",
     "result_path": "theorems/T37/break/ATTACK.md",
     "reviewer": "check_t37",
     "unresolved_objections": [],
-    "next_action": "Lock FIRST.md before proof access."
+    "next_action": "Parent adjudication and replay.",
+    "artifacts": {
+      "theorems/T37/break/ATTACK.md": "0d93ac3a5f8fa4f8625678284608330d0f594b00076d17b5fb9f8be16eb4f391",
+      "theorems/T37/break/attack.py": "d2bc28af4a04160d9b58f3cbfa35480d2c995af869dad2579a6e88e749c5ae34",
+      "theorems/T37/break/FIRST.md": "9de6b631e3ac6a4e38dce49e8b65810bfca7c7f88a08e788702a44daab9de457",
+      "theorems/T37/break/FIRST.sha256": "05e135fdbb51da560e5221e8163fe4c3df279122a7fcd8fb2e2e563653b6239a",
+      "theorems/T37/break/prices.json": "106d8945de63ddf81b5ff44752a9f309bbb1ce8948af797eb6427bae4bf5db2a",
+      "theorems/T37/break/prices.py": "696cb8381a9f6e08a93b1012ba8c3a542528419ae362c84c0641267de48addef",
+      "theorems/T37/break/trace.json": "9398d7afa99cd536edebfb225b8450a1ed0b7edaff7e364b774fd4b0193771c2"
+    },
+    "reviewed_files": {
+      "theorems/T37/prove/PROOF.md": "a33fc688590c84bd4b00b112e9fe5d7ff60597c4580fea561f09bea0ef7dab1e"
+    }
   },
   {
     "job_id": "prior_t37",
@@ -717,12 +741,24 @@
       "SOURCE-PINS.json",
       "theorems/T38/STATEMENT.md"
     ],
-    "status": "running",
+    "status": "returned",
     "input_hash": "0b1cd320d75462ada3e1b6c4b3cb218c6a980f51241872b1ca42d19b649c0abc",
     "result_path": "theorems/T38/break/ATTACK.md",
     "reviewer": "check_t38",
     "unresolved_objections": [],
-    "next_action": "Lock FIRST.md before proof access."
+    "next_action": "Parent adjudication and replay.",
+    "artifacts": {
+      "theorems/T38/break/ATTACK.md": "d878cb7dd1ffaa1a63894d03e7bcf538d594e9ec517e30c4fcbb66da4da1d58b",
+      "theorems/T38/break/attack.py": "90b2a58ca7f084d9d939546f8be021edee0f547e2a3e0133f17c78d473927c4d",
+      "theorems/T38/break/cases.json": "42f2c0c68ba48d8ba879670bdbaec4f2e65648492cefc26a3d751961d8107568",
+      "theorems/T38/break/exposure.json": "06a6860149911f065925586836d43a29b766fd305dc1e01c798cc5d4686976d8",
+      "theorems/T38/break/exposure.py": "2be00cf2e5132bd378dccaa44db36cf718c6e1d376fa2a902c0b6016a4f31427",
+      "theorems/T38/break/FIRST.md": "77080b150b561035e7cbb0b2af79774d8af3568e7da9718fe1313058066e8022",
+      "theorems/T38/break/FIRST.sha256": "ef4e0612d71447091e0d27fda37d7629426d62de2d61ea129b128f4348e01464"
+    },
+    "reviewed_files": {
+      "theorems/T38/prove/PROOF.md": "236392ec1b50d3e547b72bfd9395380b885123573aa70642f49e8b87041b7680"
+    }
   },
   {
     "job_id": "prior_t38",
@@ -761,7 +797,7 @@
   {
     "job_id": "prove_t40",
     "claim_version": "G0/v0 + R1 + R2",
-    "owner": null,
+    "owner": "/root/prove_t40",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
@@ -770,7 +806,7 @@
       "theorems/T40/RECEIPT-QUESTION.md",
       "theorems/T40/ANCHOR-QUESTION.md"
     ],
-    "status": "queued",
+    "status": "running",
     "input_hash": "6cc477fb5455c16f85406408166bd9736d275838d9f0a0e66662d161c91aef70",
     "result_path": "theorems/T40/prove/PROOF.md",
     "reviewer": "check_t40",
@@ -1197,7 +1233,7 @@
       "experiments/EXP-X28/CUSTODY.md",
       "experiments/EXP-X28/draw.py"
     ],
-    "status": "first pass locked",
+    "status": "running",
     "input_hash": "108b196e4588e72904d7c55ef0a89203cfd09ee4bff52f9c5c5a00ea44edab1a",
     "result_path": "experiments/EXP-X28/primary/REPORT.md",
     "reviewer": "replay_x28",
@@ -1237,7 +1273,7 @@
       "experiments/EXP-X28/draw.py",
       "experiments/EXP-X28/primary/PROTOCOL.md"
     ],
-    "status": "first pass locked",
+    "status": "running",
     "input_hash": "95c00fbd65ce2713937b357ef8198094b1ec957a02ba29ceb774b59fc930da61",
     "result_path": "experiments/EXP-X28/independent/REPORT.md",
     "reviewer": "parent",
