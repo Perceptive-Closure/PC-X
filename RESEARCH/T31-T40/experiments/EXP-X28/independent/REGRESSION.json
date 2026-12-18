@@ -1,0 +1,989 @@
+{
+  "guarded": {
+    "classification": {
+      "high skip": {
+        "approvals": [
+          "2/3",
+          "1/3"
+        ],
+        "cost": "2/3",
+        "lottery": {
+          "high10": "2/3",
+          "skip0": "1/6",
+          "skip1": "1/6"
+        },
+        "vertex_certificates": 11
+      },
+      "low high direct skip": {
+        "approvals": [
+          "2/3",
+          "1/3"
+        ],
+        "cost": "1/6",
+        "lottery": {
+          "direct10": "1/3",
+          "skip0": "1/3",
+          "skip1": "1/3"
+        },
+        "vertex_certificates": 66
+      },
+      "low high skip": {
+        "approvals": [
+          "2/3",
+          "1/3"
+        ],
+        "cost": "7/12",
+        "lottery": {
+          "high10": "1/3",
+          "low10": "2/3"
+        },
+        "vertex_certificates": 22
+      },
+      "low skip": null,
+      "skip": null
+    },
+    "good_setup": "1/4",
+    "good_worlds": 216,
+    "paired_bad_worlds": 216,
+    "sample_grid_m1_L_beta_1_32": [
+      {
+        "issue": "3/4",
+        "joint": "2358267/33554432",
+        "selected": "786089/8388608",
+        "theta": "1/8",
+        "utility": "56361989/67108864"
+      },
+      {
+        "issue": "71/96",
+        "joint": "15238522497175/211106232532992",
+        "selected": "214627077425/2199023255552",
+        "theta": "9/64",
+        "utility": "117332787060003/140737488355328"
+      },
+      {
+        "issue": "35/48",
+        "joint": "122052019355/1649267441664",
+        "selected": "3487200553/34359738368",
+        "theta": "5/32",
+        "utility": "2729806265189/3298534883328"
+      },
+      {
+        "issue": "23/32",
+        "joint": "5329791810031/70368744177664",
+        "selected": "231730078697/2199023255552",
+        "theta": "11/64",
+        "utility": "115616487245329/140737488355328"
+      },
+      {
+        "issue": "17/24",
+        "joint": "997235929/12884901888",
+        "selected": "58660937/536870912",
+        "theta": "3/16",
+        "utility": "7004823821/8589934592"
+      },
+      {
+        "issue": "67/96",
+        "joint": "16670716817707/211106232532992",
+        "selected": "248816668921/2199023255552",
+        "theta": "13/64",
+        "utility": "341770073837269/422212465065984"
+      },
+      {
+        "issue": "11/16",
+        "joint": "44232897115/549755813888",
+        "selected": "4021172465/34359738368",
+        "theta": "7/32",
+        "utility": "883480038821/1099511627776"
+      },
+      {
+        "issue": "65/96",
+        "joint": "17282908953505/211106232532992",
+        "selected": "265890906977/2199023255552",
+        "theta": "15/64",
+        "utility": "112253278396789/140737488355328"
+      },
+      {
+        "issue": "2/3",
+        "joint": "16357/196608",
+        "selected": "16357/131072",
+        "theta": "1/4",
+        "utility": "311323/393216"
+      },
+      {
+        "issue": "1/3",
+        "joint": "32741/393216",
+        "selected": "32741/131072",
+        "theta": "3/4",
+        "utility": "1/2"
+      },
+      {
+        "issue": "31/96",
+        "joint": "17296409176255/211106232532992",
+        "selected": "557948683105/2199023255552",
+        "theta": "49/64",
+        "utility": "1/2"
+      },
+      {
+        "issue": "5/16",
+        "joint": "44265053365/549755813888",
+        "selected": "8853010673/34359738368",
+        "theta": "25/32",
+        "utility": "1/2"
+      },
+      {
+        "issue": "29/96",
+        "joint": "16681791319093/211106232532992",
+        "selected": "575234183417/2199023255552",
+        "theta": "51/64",
+        "utility": "1/2"
+      },
+      {
+        "issue": "7/24",
+        "joint": "997829119/12884901888",
+        "selected": "142547017/536870912",
+        "theta": "13/16",
+        "utility": "1/2"
+      },
+      {
+        "issue": "9/32",
+        "joint": "5332565984049/70368744177664",
+        "selected": "592507331561/2199023255552",
+        "theta": "53/64",
+        "utility": "1/2"
+      },
+      {
+        "issue": "13/48",
+        "joint": "122106147605/1649267441664",
+        "selected": "9392780585/34359738368",
+        "theta": "27/32",
+        "utility": "1/2"
+      },
+      {
+        "issue": "25/96",
+        "joint": "15244101716425/211106232532992",
+        "selected": "609764068657/2199023255552",
+        "theta": "55/64",
+        "utility": "1/2"
+      },
+      {
+        "issue": "1/4",
+        "joint": "2358953/33554432",
+        "selected": "2358953/8388608",
+        "theta": "7/8",
+        "utility": "1/2"
+      }
+    ],
+    "words_per_world": 8
+  },
+  "one_read": {
+    "deterministic": [
+      [
+        "skip0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "skip1",
+        "1",
+        "1",
+        "0"
+      ],
+      [
+        "high00",
+        "0",
+        "0",
+        "1"
+      ],
+      [
+        "high01",
+        "1/4",
+        "3/4",
+        "1"
+      ],
+      [
+        "high10",
+        "3/4",
+        "1/4",
+        "1"
+      ],
+      [
+        "high11",
+        "1",
+        "1",
+        "1"
+      ]
+    ],
+    "frontier": [
+      {
+        "accept_one": 0,
+        "accept_zero": "0",
+        "negative_slack": "0",
+        "qminus": "0",
+        "qplus": "0",
+        "selective_minus": null,
+        "selective_plus": null,
+        "whole_minus": "0",
+        "whole_ok": true,
+        "whole_plus": "0"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "1/36",
+        "negative_slack": "7/2880",
+        "qminus": "1/144",
+        "qplus": "1/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "1/192",
+        "whole_ok": true,
+        "whole_plus": "1/192"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "1/18",
+        "negative_slack": "7/1440",
+        "qminus": "1/72",
+        "qplus": "1/24",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "1/96",
+        "whole_ok": true,
+        "whole_plus": "1/96"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "1/12",
+        "negative_slack": "7/960",
+        "qminus": "1/48",
+        "qplus": "1/16",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "1/64",
+        "whole_ok": true,
+        "whole_plus": "1/64"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "1/9",
+        "negative_slack": "7/720",
+        "qminus": "1/36",
+        "qplus": "1/12",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "1/48",
+        "whole_ok": true,
+        "whole_plus": "1/48"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "5/36",
+        "negative_slack": "7/576",
+        "qminus": "5/144",
+        "qplus": "5/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "5/192",
+        "whole_ok": true,
+        "whole_plus": "5/192"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "1/6",
+        "negative_slack": "7/480",
+        "qminus": "1/24",
+        "qplus": "1/8",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "1/32",
+        "whole_ok": true,
+        "whole_plus": "1/32"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "7/36",
+        "negative_slack": "49/2880",
+        "qminus": "7/144",
+        "qplus": "7/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "7/192",
+        "whole_ok": true,
+        "whole_plus": "7/192"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "2/9",
+        "negative_slack": "7/360",
+        "qminus": "1/18",
+        "qplus": "1/6",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "1/24",
+        "whole_ok": true,
+        "whole_plus": "1/24"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "1/4",
+        "negative_slack": "7/320",
+        "qminus": "1/16",
+        "qplus": "3/16",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "3/64",
+        "whole_ok": true,
+        "whole_plus": "3/64"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "5/18",
+        "negative_slack": "7/288",
+        "qminus": "5/72",
+        "qplus": "5/24",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "5/96",
+        "whole_ok": true,
+        "whole_plus": "5/96"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "11/36",
+        "negative_slack": "77/2880",
+        "qminus": "11/144",
+        "qplus": "11/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "11/192",
+        "whole_ok": true,
+        "whole_plus": "11/192"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "1/3",
+        "negative_slack": "7/240",
+        "qminus": "1/12",
+        "qplus": "1/4",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "1/16",
+        "whole_ok": true,
+        "whole_plus": "1/16"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "13/36",
+        "negative_slack": "91/2880",
+        "qminus": "13/144",
+        "qplus": "13/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "13/192",
+        "whole_ok": true,
+        "whole_plus": "13/192"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "7/18",
+        "negative_slack": "49/1440",
+        "qminus": "7/72",
+        "qplus": "7/24",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "7/96",
+        "whole_ok": true,
+        "whole_plus": "7/96"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "5/12",
+        "negative_slack": "7/192",
+        "qminus": "5/48",
+        "qplus": "5/16",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "5/64",
+        "whole_ok": true,
+        "whole_plus": "5/64"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "4/9",
+        "negative_slack": "7/180",
+        "qminus": "1/9",
+        "qplus": "1/3",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "1/12",
+        "whole_ok": true,
+        "whole_plus": "1/12"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "17/36",
+        "negative_slack": "119/2880",
+        "qminus": "17/144",
+        "qplus": "17/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "17/192",
+        "whole_ok": true,
+        "whole_plus": "17/192"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "1/2",
+        "negative_slack": "7/160",
+        "qminus": "1/8",
+        "qplus": "3/8",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "3/32",
+        "whole_ok": true,
+        "whole_plus": "3/32"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "19/36",
+        "negative_slack": "133/2880",
+        "qminus": "19/144",
+        "qplus": "19/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "19/192",
+        "whole_ok": true,
+        "whole_plus": "19/192"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "5/9",
+        "negative_slack": "7/144",
+        "qminus": "5/36",
+        "qplus": "5/12",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "5/48",
+        "whole_ok": true,
+        "whole_plus": "5/48"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "7/12",
+        "negative_slack": "49/960",
+        "qminus": "7/48",
+        "qplus": "7/16",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "7/64",
+        "whole_ok": true,
+        "whole_plus": "7/64"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "11/18",
+        "negative_slack": "77/1440",
+        "qminus": "11/72",
+        "qplus": "11/24",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "11/96",
+        "whole_ok": true,
+        "whole_plus": "11/96"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "23/36",
+        "negative_slack": "161/2880",
+        "qminus": "23/144",
+        "qplus": "23/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "23/192",
+        "whole_ok": true,
+        "whole_plus": "23/192"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "2/3",
+        "negative_slack": "7/120",
+        "qminus": "1/6",
+        "qplus": "1/2",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "1/8",
+        "whole_ok": true,
+        "whole_plus": "1/8"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "25/36",
+        "negative_slack": "35/576",
+        "qminus": "25/144",
+        "qplus": "25/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "25/192",
+        "whole_ok": true,
+        "whole_plus": "25/192"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "13/18",
+        "negative_slack": "91/1440",
+        "qminus": "13/72",
+        "qplus": "13/24",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "13/96",
+        "whole_ok": true,
+        "whole_plus": "13/96"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "3/4",
+        "negative_slack": "21/320",
+        "qminus": "3/16",
+        "qplus": "9/16",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "9/64",
+        "whole_ok": true,
+        "whole_plus": "9/64"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "7/9",
+        "negative_slack": "49/720",
+        "qminus": "7/36",
+        "qplus": "7/12",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "7/48",
+        "whole_ok": true,
+        "whole_plus": "7/48"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "29/36",
+        "negative_slack": "203/2880",
+        "qminus": "29/144",
+        "qplus": "29/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "29/192",
+        "whole_ok": true,
+        "whole_plus": "29/192"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "5/6",
+        "negative_slack": "7/96",
+        "qminus": "5/24",
+        "qplus": "5/8",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "5/32",
+        "whole_ok": true,
+        "whole_plus": "5/32"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "31/36",
+        "negative_slack": "217/2880",
+        "qminus": "31/144",
+        "qplus": "31/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "31/192",
+        "whole_ok": true,
+        "whole_plus": "31/192"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "8/9",
+        "negative_slack": "7/90",
+        "qminus": "2/9",
+        "qplus": "2/3",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "1/6",
+        "whole_ok": true,
+        "whole_plus": "1/6"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "11/12",
+        "negative_slack": "77/960",
+        "qminus": "11/48",
+        "qplus": "11/16",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "11/64",
+        "whole_ok": true,
+        "whole_plus": "11/64"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "17/18",
+        "negative_slack": "119/1440",
+        "qminus": "17/72",
+        "qplus": "17/24",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "17/96",
+        "whole_ok": true,
+        "whole_plus": "17/96"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": "35/36",
+        "negative_slack": "49/576",
+        "qminus": "35/144",
+        "qplus": "35/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "35/192",
+        "whole_ok": true,
+        "whole_plus": "35/192"
+      },
+      {
+        "accept_one": 0,
+        "accept_zero": 1,
+        "negative_slack": "7/80",
+        "qminus": "1/4",
+        "qplus": "3/4",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "3/16",
+        "whole_ok": true,
+        "whole_plus": "3/16"
+      },
+      {
+        "accept_one": "1/12",
+        "accept_zero": 1,
+        "negative_slack": "7/64",
+        "qminus": "5/16",
+        "qplus": "37/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "15/64",
+        "whole_ok": true,
+        "whole_plus": "37/192"
+      },
+      {
+        "accept_one": "1/6",
+        "accept_zero": 1,
+        "negative_slack": "21/160",
+        "qminus": "3/8",
+        "qplus": "19/24",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "9/32",
+        "whole_ok": true,
+        "whole_plus": "19/96"
+      },
+      {
+        "accept_one": "1/4",
+        "accept_zero": 1,
+        "negative_slack": "49/320",
+        "qminus": "7/16",
+        "qplus": "13/16",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "21/64",
+        "whole_ok": true,
+        "whole_plus": "13/64"
+      },
+      {
+        "accept_one": "1/3",
+        "accept_zero": 1,
+        "negative_slack": "7/40",
+        "qminus": "1/2",
+        "qplus": "5/6",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "3/8",
+        "whole_ok": true,
+        "whole_plus": "5/24"
+      },
+      {
+        "accept_one": "5/12",
+        "accept_zero": 1,
+        "negative_slack": "63/320",
+        "qminus": "9/16",
+        "qplus": "41/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "27/64",
+        "whole_ok": false,
+        "whole_plus": "41/192"
+      },
+      {
+        "accept_one": "1/2",
+        "accept_zero": 1,
+        "negative_slack": "7/32",
+        "qminus": "5/8",
+        "qplus": "7/8",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "15/32",
+        "whole_ok": false,
+        "whole_plus": "7/32"
+      },
+      {
+        "accept_one": "7/12",
+        "accept_zero": 1,
+        "negative_slack": "77/320",
+        "qminus": "11/16",
+        "qplus": "43/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "33/64",
+        "whole_ok": false,
+        "whole_plus": "43/192"
+      },
+      {
+        "accept_one": "2/3",
+        "accept_zero": 1,
+        "negative_slack": "21/80",
+        "qminus": "3/4",
+        "qplus": "11/12",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "9/16",
+        "whole_ok": false,
+        "whole_plus": "11/48"
+      },
+      {
+        "accept_one": "3/4",
+        "accept_zero": 1,
+        "negative_slack": "91/320",
+        "qminus": "13/16",
+        "qplus": "15/16",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "39/64",
+        "whole_ok": false,
+        "whole_plus": "15/64"
+      },
+      {
+        "accept_one": "5/6",
+        "accept_zero": 1,
+        "negative_slack": "49/160",
+        "qminus": "7/8",
+        "qplus": "23/24",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "21/32",
+        "whole_ok": false,
+        "whole_plus": "23/96"
+      },
+      {
+        "accept_one": "11/12",
+        "accept_zero": 1,
+        "negative_slack": "21/64",
+        "qminus": "15/16",
+        "qplus": "47/48",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "45/64",
+        "whole_ok": false,
+        "whole_plus": "47/192"
+      },
+      {
+        "accept_one": "1",
+        "accept_zero": 1,
+        "negative_slack": "7/20",
+        "qminus": "1",
+        "qplus": "1",
+        "selective_minus": "3/4",
+        "selective_plus": "1/4",
+        "whole_minus": "3/4",
+        "whole_ok": false,
+        "whole_plus": "1/4"
+      }
+    ],
+    "prices": [
+      {
+        "error": "1/4",
+        "paid": "1",
+        "positive_work": "3/4",
+        "whole": [
+          "3/16",
+          "3/16"
+        ]
+      },
+      {
+        "error": "13/48",
+        "paid": "11/12",
+        "positive_work": "35/48",
+        "whole": [
+          "35/192",
+          "13/64"
+        ]
+      },
+      {
+        "error": "7/24",
+        "paid": "5/6",
+        "positive_work": "17/24",
+        "whole": [
+          "17/96",
+          "7/32"
+        ]
+      },
+      {
+        "error": "5/16",
+        "paid": "3/4",
+        "positive_work": "11/16",
+        "whole": [
+          "11/64",
+          "15/64"
+        ]
+      },
+      {
+        "error": "1/3",
+        "paid": "2/3",
+        "positive_work": "2/3",
+        "whole": [
+          "1/6",
+          "1/4"
+        ]
+      },
+      {
+        "error": "17/48",
+        "paid": "7/12",
+        "positive_work": "31/48",
+        "whole": [
+          "31/192",
+          "17/64"
+        ]
+      },
+      {
+        "error": "3/8",
+        "paid": "1/2",
+        "positive_work": "5/8",
+        "whole": [
+          "5/32",
+          "9/32"
+        ]
+      },
+      {
+        "error": "19/48",
+        "paid": "5/12",
+        "positive_work": "29/48",
+        "whole": [
+          "29/192",
+          "19/64"
+        ]
+      },
+      {
+        "error": "5/12",
+        "paid": "1/3",
+        "positive_work": "7/12",
+        "whole": [
+          "7/48",
+          "5/16"
+        ]
+      },
+      {
+        "error": "7/16",
+        "paid": "1/4",
+        "positive_work": "9/16",
+        "whole": [
+          "9/64",
+          "21/64"
+        ]
+      },
+      {
+        "error": "11/24",
+        "paid": "1/6",
+        "positive_work": "13/24",
+        "whole": [
+          "13/96",
+          "11/32"
+        ]
+      },
+      {
+        "error": "23/48",
+        "paid": "1/12",
+        "positive_work": "25/48",
+        "whole": [
+          "25/192",
+          "23/64"
+        ]
+      },
+      {
+        "error": "1/2",
+        "paid": "0",
+        "positive_work": "1/2",
+        "whole": [
+          "1/8",
+          "3/8"
+        ]
+      }
+    ],
+    "strategic": [
+      {
+        "proposals": [
+          0,
+          0
+        ],
+        "safe_positive": "1/2",
+        "selected": [
+          "1/4",
+          "3/4"
+        ],
+        "whole": [
+          "1/6",
+          "1/4"
+        ]
+      },
+      {
+        "proposals": [
+          0,
+          1
+        ],
+        "safe_positive": "1/2",
+        "selected": [
+          "1/4",
+          "13/16"
+        ],
+        "whole": [
+          "1/6",
+          "13/48"
+        ]
+      },
+      {
+        "proposals": [
+          1,
+          0
+        ],
+        "safe_positive": "3/8",
+        "selected": [
+          "7/16",
+          "3/4"
+        ],
+        "whole": [
+          "7/24",
+          "1/4"
+        ]
+      },
+      {
+        "proposals": [
+          1,
+          1
+        ],
+        "safe_positive": "3/8",
+        "selected": [
+          "7/16",
+          "13/16"
+        ],
+        "whole": [
+          "7/24",
+          "13/48"
+        ]
+      }
+    ]
+  }
+}

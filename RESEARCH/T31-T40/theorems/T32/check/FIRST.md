@@ -1,0 +1,11 @@
+# T32 G0/v0 · independent reconstruction
+
+Inputs before lock were G0, the premise register, pins, v0 and procedural instructions. No other worker's argument consulted. G0 and v0 SHA256 begin 48b38c56 and 72cc5c26.
+
+Fix a public history h including past choices. Keep every compatible full prefix in B(h), with fixed types, queues, losses, private balances and elapsed time. Pad genuine completed states with harmless stuttering without disclosing private completion. Expand to bounded depth by slots and phase rank. At the end accept iff each prefix has real service in time, preserved guards and verified clearance or invariant. Reject immediately on any earlier prefix violation.
+
+At a live class enumerate public commands including forced waits. Disqualify u if some prefix forbids it or some supported extension violates a guard. Otherwise group **all** extensions by next public record, preserving ancestry. Mark u viable iff all nonempty child classes pass. One viable u suffices by pasting child policies on disjoint public histories. Conversely a common winning policy restricts to wins at all its children. Every initial public class must pass.
+
+The difficult dual follows by induction. For each command provide one concrete fault or one complete failing child with its recursively checked proof. Given any candidate policy, follow its selected edges down to a failing prefix. Recover earlier hidden states from that prefix's ancestors, never from independently chosen representatives of the intermediate classes. Every ancestor agrees with the selected commands. Extend each opponent's prescribed moves on this path to its own information histories as permitted in G0, respecting commitments. The resulting opponent and start may depend on the policy. Two hidden starts requiring different first commands already separate this from a single defeated-by-all witness.
+
+A joint win restricts to each installation with the same interface and budget. Conversely each hidden start may admit a different singleton choice, even with complete enforcement. Uncontrolled harmless changes to an independent bit preserve a service win. Check that any stronger separation test includes continuation obligations, hidden debits and newly pending effects.

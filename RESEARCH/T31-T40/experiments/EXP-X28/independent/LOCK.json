@@ -1,0 +1,31 @@
+{
+  "files": {
+    "ANCHORS.json": "1004ddfd7d123cfdc58c6c8387a87087e6390510284f0dc7766dde9357d110ea",
+    "BENCHMARKS.md": "c740bebf6513883e86d65eb9e7c1b465cc0a9afbf74832340b7d18a62b54a56b",
+    "DEV.json": "176c8f39acf09c1418f584a9b7177343b1ec60b5b92803062e6a182ada017fcd",
+    "FIRST.md": "c79a6018f34b4f5cfb8608419298ae463a1373abaea4d1fbe4484063c8c9f7ee",
+    "REGRESSION.json": "704ae52817571be863b444f63c2397f5be81063abcbaa1ef9a5b849b042a25e3",
+    "anchors.py": "77853fdc2fad3b62054eb2af1457ce6ed36e07b4712bd58115cf58ff81002069",
+    "dev.py": "6796c7240763c5c214d06fe9342e7b31aca37b72a15edc578e634efd1e7282dc",
+    "forecast.py": "7d3b139726e4b9862a7fe4b3f3d774853ceb880f2a209d7ddcbc70c80dcd8523",
+    "regression.py": "02bfb92d1294d4c19c65c6483ea88fe4f85f948129bc34272c6dc2a065bc7dd3",
+    "replay.py": "d26c70948289ef02c9667aa9b70c7d84abe7a02b50dca767b8d83ee0e18786f2"
+  },
+  "public": {
+    "../../../ASSUMPTIONS.md": "4603d9eec4dde1a75423ce4a59bf28f558341850e96fd9b7a9a9b4b5370b6e3b",
+    "../../../DEFINITIONS.md": "48b38c56383ed74b8e81121ac1cdacbf0a75340ffe87e314530b13aedd653ae4",
+    "../../../SOURCE-PINS.json": "033b41571fe110960f64cab2d5b6f602dbf9c4a0e1fa61eaf1d19c52917d2757",
+    "../../../instructions/EXPERIMENTS.md": "4954526004310924f84ef9130207fae149a8140db9ce38d69464a3e64f9f8f70",
+    "../../../instructions/JOBS.md": "aabe42c2d40f99879c0066bde7cc4544da0ac1bc75622bd7f3c03d1e65c4b1f9",
+    "../../../instructions/PROOF.md": "dfb882707e6d13136c04942dfc659361e92b65c9b8331ecceadf44b99c4fa321",
+    "../CUSTODY.md": "02db934d563bf940870c26cde5da11ff27f58b96f73dd4eea65c6da8e00957a5",
+    "../QUESTION.md": "8ebcb96482efacaf1b5e7171b4824a4c56c82e6c4d7bc567b5fc6c583c1c972d",
+    "../draw.py": "df87ec2df0856ab431b0a0a5f80b3151ff51f4dfab147eea24851bd0c4a441cd",
+    "../primary/PROTOCOL.md": "61cf93b60c452bdfcd9d621f4a33c314b73502040217ee1c77768478476ad5d7",
+    "../primary/TRACE-CONTRACT.md": "da57f8b7f3b12b375a29d5cc3db720c519a4811dba967167a5b0626a34938fb3"
+  },
+  "role": "replay_x28",
+  "saw_prospective_data": false,
+  "stage": "pre-opening v1 under G0/v0 custody v1",
+  "utc": "2026-12-18 20:18:33 UTC"
+}

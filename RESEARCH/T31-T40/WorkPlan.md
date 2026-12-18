@@ -11,3 +11,10 @@ Execute the 62 assignments in QUEUE.json. Start T31/T32 construction, independen
 Finish T35–38 proofs and attacks, independent reconstructions and remaining prior work. Start X28 in two stages under CUSTODY.md. Keep the prospective seed ungenerated until both executable forecasts and all implementation hashes are locked. Continue in waves of three. Recheck controls in a clean copy after each batch.
 
 12 returned, 47 queued, 3 running.
+
+
+## 2026-12-18T20:19:19+00:00 · First prospective lock and replay
+
+Open X28 once with both forecasts saved before physical execution. Preserve all trials including timeout or divergence. Continue blind attacks and schedule final recovery and novelty reviews.
+
+19 returned, 39 queued, 2 running, 2 first pass locked.

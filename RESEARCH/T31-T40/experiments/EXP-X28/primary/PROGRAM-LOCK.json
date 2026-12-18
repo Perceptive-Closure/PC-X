@@ -1,0 +1,27 @@
+{
+  "canonical_files_sha256": "9cd1eeaa21fbe88058979d471e322a3b00b773a6f12c6e07ff88ba769f8bfe74",
+  "commands": [
+    "python -B x28.py forecast INPUT.json OUTPUT.json",
+    "python -B x28.py native INPUT.json OUTPUT.json"
+  ],
+  "custody": "Development only. No prospective seed, cases, scores or independent work read.",
+  "files": {
+    "PROTOCOL.md": "61cf93b60c452bdfcd9d621f4a33c314b73502040217ee1c77768478476ad5d7",
+    "TRACE-CONTRACT.md": "da57f8b7f3b12b375a29d5cc3db720c519a4811dba967167a5b0626a34938fb3",
+    "controller.py": "508606a76f54e9bac94cc53f08c725cfb0796d05b2d6e8f1b5c92b5ab8359edf",
+    "forecast.py": "00eb1a6a148bf892ed3da22c9cb188f8ecd53d9956e31033332b38463ae7152e",
+    "metrics.py": "b5d9beb046a842d3c23f2ce0d92e144f6956af31d755cd911a040b174d8f0b30",
+    "regression.py": "4ed77841586899679581509d02d911bfa7bd4191fa96128a1b4e17d1c96be8f2",
+    "scorer.py": "677e6eeaaed5c942ff3474e992d3f14302d2e8e2c01c441965d45651c19ffa09",
+    "service.py": "810607ad0e39eb6c31f049644f198b9d8a440d70febb373d6131fc3a49dd5fa8",
+    "test_x28.py": "756375a1392f6ae0780472303034a8f2ab57aca4baa089509e2b78e78912d726",
+    "x28.py": "67d2f38b648b5ec4eb519d8a234de1b054a5eb6ebd782e06f5a817663a02c49f"
+  },
+  "program_utc": "2026-12-18 20:14:50 UTC",
+  "protocol_utc": "2026-12-18 20:09:10 UTC",
+  "python": "3.13.7 (tags/v3.13.7:bcee1c3, Aug 14 2025, 14:15:11) [MSC v.1944 64 bit (AMD64)]",
+  "sibling_custody_sha256": "02db934d563bf940870c26cde5da11ff27f58b96f73dd4eea65c6da8e00957a5",
+  "sibling_draw_sha256": "df87ec2df0856ab431b0a0a5f80b3151ff51f4dfab147eea24851bd0c4a441cd",
+  "trace_contract_utc": "2026-12-18 20:12:16 UTC",
+  "version": "X28 primary G0/v0 custody v1"
+}

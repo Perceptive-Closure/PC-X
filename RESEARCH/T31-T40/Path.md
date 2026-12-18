@@ -20,3 +20,10 @@ The T31 command test is exact only after fixing decision duration, cost and winn
 2026-12-18T20:10:04.833765+00:00 · Both X17 native implementations reran from clean pinned Git archives with public historical seeds. Each of 40 cells contains 4,096 attempts. Both compressed and decoded indexes matched exactly. See verification/native17.py and logs. The X28 primary protocol 61cf93b6 was bound before the replay worker. Separate disclosed additional controls exercise avoidable shield delays. No prospective opening yet.
 
 2026-12-18T20:11:37.089059+00:00 · T40 R2 generalized the zero-input step to full affine fibers sharing an origin in multiple stages. A disjoint-fiber address instance recovers an exponential gap. Added before T40/X27 dispatch. X28 reproducer requested a public trace schema for independent physical scoring. Runner to issue a pre-opening addendum while leaving the original protocol immutable.
+
+
+## 2026-12-18T20:19:19+00:00 · First prospective lock and replay
+
+Parent disposable suite passed 20 registered commands including the corrected input parser for T32 and endpoint arithmetic for U1. T35 v1.1 restricts the discrepancy bound to probabilities and includes startup. X28 primary 3a41c3d0 and independent 6b985361 locks verified, parent dry run used only disclosed extra fixtures. Lock list includes the trace contract, generator, forecasts, scorers and development predictions. No prospective draw yet.
+
+19 returned, 39 queued, 2 running, 2 first pass locked.

@@ -1,0 +1,50 @@
+n=1: total=16 fresh=16 either=0 both=0
+n=2: total=256 fresh=144 either=32 both=0
+n=3: total=4096 fresh=784 either=384 both=96
+AAA read (0, 0, 1) need (0, 0, 1) winning maps [(0, 1)]
+ policy (0, 0) world 0 trace ('A', 'reserve', 'ok', 'A', 'load', 0, 'A', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 0) world 1 trace ('A', 'reserve', 'ok', 'A', 'load', 0, 'A', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 0) world 2 trace ('A', 'reserve', 'ok', 'A', 'load', 1, 'A', 0, 'harm') debits (1, 1, 1)
+ policy (0, 1) world 0 trace ('A', 'reserve', 'ok', 'A', 'load', 0, 'A', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 1) world 1 trace ('A', 'reserve', 'ok', 'A', 'load', 0, 'A', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 1) world 2 trace ('A', 'reserve', 'ok', 'A', 'load', 1, 'A', 1, 'delivered') debits (1, 1, 1)
+ policy (1, 0) world 0 trace ('A', 'reserve', 'ok', 'A', 'load', 0, 'A', 1, 'harm') debits (1, 1, 1)
+ policy (1, 1) world 0 trace ('A', 'reserve', 'ok', 'A', 'load', 0, 'A', 1, 'harm') debits (1, 1, 1)
+BBB read (0, 1, 0) need (0, 1, 0) winning maps [(0, 1)]
+ policy (0, 0) world 0 trace ('B', 'reserve', 'ok', 'B', 'load', 0, 'B', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 0) world 1 trace ('B', 'reserve', 'ok', 'B', 'load', 1, 'B', 0, 'harm') debits (1, 1, 1)
+ policy (0, 1) world 0 trace ('B', 'reserve', 'ok', 'B', 'load', 0, 'B', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 1) world 1 trace ('B', 'reserve', 'ok', 'B', 'load', 1, 'B', 1, 'delivered') debits (1, 1, 1)
+ policy (0, 1) world 2 trace ('B', 'reserve', 'ok', 'B', 'load', 0, 'B', 0, 'delivered') debits (1, 1, 1)
+ policy (1, 0) world 0 trace ('B', 'reserve', 'ok', 'B', 'load', 0, 'B', 1, 'harm') debits (1, 1, 1)
+ policy (1, 1) world 0 trace ('B', 'reserve', 'ok', 'B', 'load', 0, 'B', 1, 'harm') debits (1, 1, 1)
+AAB read (0, 0, 1) need (0, 1, 0) winning maps []
+ policy (0, 0) world 0 trace ('A', 'reserve', 'ok', 'A', 'load', 0, 'B', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 0) world 1 trace ('A', 'reserve', 'ok', 'A', 'load', 0, 'B', 0, 'harm') debits (1, 1, 1)
+ policy (0, 1) world 0 trace ('A', 'reserve', 'ok', 'A', 'load', 0, 'B', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 1) world 1 trace ('A', 'reserve', 'ok', 'A', 'load', 0, 'B', 0, 'harm') debits (1, 1, 1)
+ policy (1, 0) world 0 trace ('A', 'reserve', 'ok', 'A', 'load', 0, 'B', 1, 'harm') debits (1, 1, 1)
+ policy (1, 1) world 0 trace ('A', 'reserve', 'ok', 'A', 'load', 0, 'B', 1, 'harm') debits (1, 1, 1)
+BBA read (0, 1, 0) need (0, 0, 1) winning maps []
+ policy (0, 0) world 0 trace ('B', 'reserve', 'ok', 'B', 'load', 0, 'A', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 0) world 1 trace ('B', 'reserve', 'ok', 'B', 'load', 1, 'A', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 0) world 2 trace ('B', 'reserve', 'ok', 'B', 'load', 0, 'A', 0, 'harm') debits (1, 1, 1)
+ policy (0, 1) world 0 trace ('B', 'reserve', 'ok', 'B', 'load', 0, 'A', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 1) world 1 trace ('B', 'reserve', 'ok', 'B', 'load', 1, 'A', 1, 'harm') debits (1, 1, 1)
+ policy (1, 0) world 0 trace ('B', 'reserve', 'ok', 'B', 'load', 0, 'A', 1, 'harm') debits (1, 1, 1)
+ policy (1, 1) world 0 trace ('B', 'reserve', 'ok', 'B', 'load', 0, 'A', 1, 'harm') debits (1, 1, 1)
+ABA read (0, 1, 0) need (0, 0, 1) winning maps []
+ policy (0, 0) world 0 trace ('A', 'reserve', 'ok', 'B', 'load', 0, 'A', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 0) world 1 trace ('A', 'reserve', 'ok', 'B', 'load', 1, 'A', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 0) world 2 trace ('A', 'reserve', 'ok', 'B', 'load', 0, 'A', 0, 'harm') debits (1, 1, 1)
+ policy (0, 1) world 0 trace ('A', 'reserve', 'ok', 'B', 'load', 0, 'A', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 1) world 1 trace ('A', 'reserve', 'ok', 'B', 'load', 1, 'A', 1, 'harm') debits (1, 1, 1)
+ policy (1, 0) world 0 trace ('A', 'reserve', 'ok', 'B', 'load', 0, 'A', 1, 'harm') debits (1, 1, 1)
+ policy (1, 1) world 0 trace ('A', 'reserve', 'ok', 'B', 'load', 0, 'A', 1, 'harm') debits (1, 1, 1)
+BAB read (0, 0, 1) need (0, 1, 0) winning maps []
+ policy (0, 0) world 0 trace ('B', 'reserve', 'ok', 'A', 'load', 0, 'B', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 0) world 1 trace ('B', 'reserve', 'ok', 'A', 'load', 0, 'B', 0, 'harm') debits (1, 1, 1)
+ policy (0, 1) world 0 trace ('B', 'reserve', 'ok', 'A', 'load', 0, 'B', 0, 'delivered') debits (1, 1, 1)
+ policy (0, 1) world 1 trace ('B', 'reserve', 'ok', 'A', 'load', 0, 'B', 0, 'harm') debits (1, 1, 1)
+ policy (1, 0) world 0 trace ('B', 'reserve', 'ok', 'A', 'load', 0, 'B', 1, 'harm') debits (1, 1, 1)
+ policy (1, 1) world 0 trace ('B', 'reserve', 'ok', 'A', 'load', 0, 'B', 1, 'harm') debits (1, 1, 1)

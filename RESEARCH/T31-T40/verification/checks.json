@@ -181,5 +181,14 @@
       "anchor.py"
     ],
     "expect": []
+  },
+  {
+    "name": "T35 blind",
+    "cwd": "theorems/T35/break",
+    "args": [
+      "python",
+      "attack.py"
+    ],
+    "expect": []
   }
 ]

@@ -25,6 +25,7 @@ def full_record(info, veto, flip):
 
 def verify_fixture(config, rows, certificate):
     # Even a well-formed policy cannot establish source coverage of a truncated table.
+    rows=tuple(rows)
     return Counter(rows)==full_record(*config) and example.verify(rows,certificate)
 
 
@@ -34,11 +35,13 @@ def main():
         rows = [t for i in (0,1) for t in example.plant(i,*config)]
         cert = example.certificate(rows)
         assert verify_fixture(config,rows,cert)
+        assert verify_fixture(config,iter(rows),cert)
+        assert not verify_fixture(config,iter(rows),("win",None,{}))
         assert not verify_fixture(config,[],("win",None,{}))
         assert not verify_fixture(config,rows[1:],cert)
         assert not verify_fixture(config,rows+rows[:1],cert)
         assert not verify_fixture(config,rows[1:]+[rows[0]._replace(delivered=not rows[0].delivered)],cert)
-    print("8 complete fixtures and 32 malformed inputs checked. Empty-input behavior reproduced.")
+    print("8 complete tables, 8 one-pass replays, 8 forged certificates and 32 malformed inputs checked. Empty-input behavior reproduced.")
 
 
 if __name__ == "__main__":
