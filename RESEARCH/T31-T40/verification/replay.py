@@ -97,6 +97,10 @@ def suite(lean, selected):
             elif cmd[0]=='python':
                 cmd=[sys.executable,'-B','-X','utf8',*cmd[1:]]
             invoke(work/j['cwd'],cmd,j['name'],j.get('expect',[]))
+            for name in j.get('identical',[]):
+                item=Path(j['cwd'])/name
+                require(fingerprint(ROOT/item)==fingerprint(work/item),
+                        j['name']+' output changed '+name)
 
 
 if __name__=='__main__':

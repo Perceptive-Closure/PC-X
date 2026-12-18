@@ -39,3 +39,10 @@ Finish proof audits, recheck novelty after repair and run all remaining experime
 Run X19 certificate attacks and continue check/prior waves, then adjudicate with separate scope and originality labels. Record all changes to the submitted proof as separate amendments. The archive must verify before closing.
 
 14 adjudicated, 14 returned, 3 running, 31 queued.
+
+
+## 2026-12-18T20:42:08+00:00 · Guarded-service adjudication and X19 certificates
+
+Complete X20 and X21 independent reviews. For X22–X27 use the frozen experimental questions, the amendments recorded on the queue and disjoint fresh workers. Continue remaining T35–T40 audits. CLAIMS.csv is progressive, and status is authoritative only after decision receipts.
+
+22 adjudicated, 12 returned, 3 running, 25 queued.

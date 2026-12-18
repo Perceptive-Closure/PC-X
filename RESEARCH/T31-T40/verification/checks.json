@@ -375,5 +375,96 @@
     "expect": [
       "\"mismatches\": {}"
     ]
+  },
+  {
+    "name": "X19 primary",
+    "cwd": "experiments/EXP-X19/primary",
+    "args": [
+      "python",
+      "run.py"
+    ],
+    "expect": [
+      "Failed checks []"
+    ],
+    "identical": [
+      "raw.json"
+    ]
+  },
+  {
+    "name": "X19 locked oracle",
+    "cwd": "experiments/EXP-X19/independent",
+    "args": [
+      "python",
+      "../../../verification/json_output.py",
+      "forecast.json,../primary/raw.json",
+      "oracle.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "X19 exact profiles",
+    "cwd": "experiments/EXP-X19/independent",
+    "args": [
+      "python",
+      "../../../verification/json_output.py",
+      "profiles.json",
+      "replay.py"
+    ],
+    "expect": []
+  },
+  {
+    "name": "X19 independent certificates",
+    "cwd": "experiments/EXP-X19/independent",
+    "args": [
+      "python",
+      "compare.py"
+    ],
+    "expect": [
+      "No differences 30 cases"
+    ]
+  },
+  {
+    "name": "R4 layer bound Lean",
+    "cwd": "verification",
+    "args": [
+      "lean",
+      "Rounds.lean"
+    ],
+    "expect": [
+      "Rounds.price",
+      "Rounds.rowBound"
+    ]
+  },
+  {
+    "name": "X20 primary",
+    "cwd": "experiments/EXP-X20/primary",
+    "args": [
+      "python",
+      "run.py",
+      "--check"
+    ],
+    "expect": []
+  },
+  {
+    "name": "X20 independent predictions",
+    "cwd": "experiments/EXP-X20/independent",
+    "args": [
+      "python",
+      "oracle.py"
+    ],
+    "expect": [
+      "0 differences []"
+    ]
+  },
+  {
+    "name": "X20 independent traces",
+    "cwd": "experiments/EXP-X20/independent",
+    "args": [
+      "python",
+      "audit.py"
+    ],
+    "expect": [
+      "adaptive traces plus guards"
+    ]
   }
 ]

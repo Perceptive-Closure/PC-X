@@ -378,14 +378,19 @@
       "theorems/T34/STATEMENT.md",
       "theorems/T34/UTILITY-QUESTION.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "4c720f00cf8dd75476fda6a2b78da4f040f506142054ce2314700bacb6a62a9e",
     "result_path": "theorems/T34/prove/PROOF.md",
     "reviewer": "check_t34",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "Opaque erasure extension requires no extra fee on erasure. External priority of specific price curves unresolved."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "theorems/T34/prove/PROOF.md": "c7baf2c8c66ad7d016b2f63d78c018baee5ade3a9991bb428ad749cf67fdb870"
+    },
+    "decision_record": {
+      "theorems/T34/DISPOSITION.md": "0786999dbda13ad36207a5573a0bfe09ecce1fe06af4241a67c63ce9bde4fe54"
     }
   },
   {
@@ -399,12 +404,14 @@
       "theorems/T34/STATEMENT.md",
       "theorems/T34/UTILITY-QUESTION.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "4c720f00cf8dd75476fda6a2b78da4f040f506142054ce2314700bacb6a62a9e",
     "result_path": "theorems/T34/break/ATTACK.md",
     "reviewer": "check_t34",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "Opaque erasure extension requires no extra fee on erasure. External priority of specific price curves unresolved."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "theorems/T34/break/ATTACK.md": "27cbf941bf1f299a57a1aaaf157e8e538896783d9343074cee26045f6f8896df",
       "theorems/T34/break/FIRST.md": "1a1b4ec96a870273ec1b81bf8e535e3e7db0da804d83640be5bc3bc0c144db1a",
@@ -418,6 +425,9 @@
     "reviewed_files": {
       "theorems/T34/prove/PROOF.md": "c7baf2c8c66ad7d016b2f63d78c018baee5ade3a9991bb428ad749cf67fdb870",
       "theorems/T34/UTILITY-PROOF.md": "befbbf027f1e35f594674cab64ca3d6c795f7502da06558e9fcf8789a4126848"
+    },
+    "decision_record": {
+      "theorems/T34/DISPOSITION.md": "0786999dbda13ad36207a5573a0bfe09ecce1fe06af4241a67c63ce9bde4fe54"
     }
   },
   {
@@ -431,12 +441,14 @@
       "theorems/T34/STATEMENT.md",
       "theorems/T34/UTILITY-QUESTION.md"
     ],
-    "status": "returned",
+    "status": "adjudicated",
     "input_hash": "4c720f00cf8dd75476fda6a2b78da4f040f506142054ce2314700bacb6a62a9e",
     "result_path": "theorems/T34/prior/NOVELTY.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Parent adjudication and replay.",
+    "unresolved_objections": [
+      "Opaque erasure extension requires no extra fee on erasure. External priority of specific price curves unresolved."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
     "artifacts": {
       "theorems/T34/prior/FIRST.md": "3a8c582da1c8d67a45ec76c58ca76f2de2cbe62241810fb1c5b2b0dd2c27e9cb",
       "theorems/T34/prior/FIRST.md.sha256": "885d48cb0fedbde7d7a1f50b90cd02d31c82fb05b7c760f699ec2adbb2667bba",
@@ -445,6 +457,9 @@
     "reviewed_files": {
       "theorems/T34/prove/PROOF.md": "c7baf2c8c66ad7d016b2f63d78c018baee5ade3a9991bb428ad749cf67fdb870",
       "theorems/T34/UTILITY-PROOF.md": "befbbf027f1e35f594674cab64ca3d6c795f7502da06558e9fcf8789a4126848"
+    },
+    "decision_record": {
+      "theorems/T34/DISPOSITION.md": "0786999dbda13ad36207a5573a0bfe09ecce1fe06af4241a67c63ce9bde4fe54"
     }
   },
   {
@@ -458,12 +473,27 @@
       "theorems/T34/STATEMENT.md",
       "theorems/T34/UTILITY-QUESTION.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "4c720f00cf8dd75476fda6a2b78da4f040f506142054ce2314700bacb6a62a9e",
     "result_path": "theorems/T34/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Reconstruct independently before inspecting author proof."
+    "unresolved_objections": [
+      "Opaque erasure extension requires no extra fee on erasure. External priority of specific price curves unresolved."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "theorems/T34/check/FIRST.md": "674caba97158ffabf030daed1c4018d8264c1b65485ece3a8b6df9088bd70a9e",
+      "theorems/T34/check/FIRST.sha256": "b81961bdda35fd419f85a9f475038c0146a57ba79f8681e86bad99777acbbbd6",
+      "theorems/T34/check/INDEPENDENT-CHECK.md": "71b669ed44f3f671ac2bc503a58ba9aaaf3caabcd2f92877393774f736cfca12"
+    },
+    "reviewed_files": {
+      "theorems/T34/prove/PROOF.md": "c7baf2c8c66ad7d016b2f63d78c018baee5ade3a9991bb428ad749cf67fdb870",
+      "theorems/T34/break/ATTACK.md": "27cbf941bf1f299a57a1aaaf157e8e538896783d9343074cee26045f6f8896df",
+      "theorems/T34/UTILITY-PROOF.md": "befbbf027f1e35f594674cab64ca3d6c795f7502da06558e9fcf8789a4126848"
+    },
+    "decision_record": {
+      "theorems/T34/DISPOSITION.md": "0786999dbda13ad36207a5573a0bfe09ecce1fe06af4241a67c63ce9bde4fe54"
+    }
   },
   {
     "job_id": "prove_t39",
@@ -516,14 +546,14 @@
   {
     "job_id": "prior_t39",
     "claim_version": "G0/v0 + scope 1.1",
-    "owner": null,
+    "owner": "/root/prior_t39",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
       "theorems/T39/STATEMENT.md"
     ],
-    "status": "queued",
+    "status": "running",
     "input_hash": "7a7b57cf62d136d5c6f6663d571e9d49e190cb151627fe6851c394e8dc6c470b",
     "result_path": "theorems/T39/prior/NOVELTY.md",
     "reviewer": "parent",
@@ -547,7 +577,7 @@
     "result_path": "theorems/T39/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
     "unresolved_objections": [],
-    "next_action": "Reconstruct independently before inspecting author proof.",
+    "next_action": "Reconstruct independently before inspecting author proof. After initial lock audit the SCOPE-v1.1.md ruling alongside the original proof.",
     "review_target": "theorems/T39/SCOPE-v1.1.md",
     "review_digest": "ba0b9c864965a1a2d319a3e37a143c8f32c394a4642a229524d6ead04db3b172"
   },
@@ -613,7 +643,7 @@
     "result_path": "theorems/T35/prior/NOVELTY.md",
     "reviewer": "parent",
     "unresolved_objections": [],
-    "next_action": "Search from v0 and primary sources, then recheck final statement."
+    "next_action": "Search from v0 and primary sources, then recheck final statement. After initial lock audit the SCOPE-v1.1.md ruling alongside the original proof."
   },
   {
     "job_id": "check_t35",
@@ -630,7 +660,7 @@
     "result_path": "theorems/T35/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
     "unresolved_objections": [],
-    "next_action": "Reconstruct independently before inspecting author proof."
+    "next_action": "Reconstruct independently before inspecting author proof. After initial lock audit the SCOPE-v1.1.md ruling alongside the original proof."
   },
   {
     "job_id": "prove_t36",
@@ -696,7 +726,7 @@
     "result_path": "theorems/T36/prior/NOVELTY.md",
     "reviewer": "parent",
     "unresolved_objections": [],
-    "next_action": "Search from v0 and primary sources, then recheck final statement."
+    "next_action": "Search from v0 and primary sources, then recheck final statement. After initial lock audit the SCOPE-v1.1.md ruling alongside the original proof."
   },
   {
     "job_id": "check_t36",
@@ -713,7 +743,7 @@
     "result_path": "theorems/T36/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
     "unresolved_objections": [],
-    "next_action": "Reconstruct independently before inspecting author proof."
+    "next_action": "Reconstruct independently before inspecting author proof. After initial lock audit the SCOPE-v1.1.md ruling alongside the original proof."
   },
   {
     "job_id": "prove_t37",
@@ -924,7 +954,7 @@
   },
   {
     "job_id": "break_t40",
-    "claim_version": "G0/v0 + R1 + R2",
+    "claim_version": "G0/v0 + R1 R2 R3 R4",
     "owner": null,
     "dependencies": [
       "DEFINITIONS.md",
@@ -940,11 +970,11 @@
     "result_path": "theorems/T40/break/ATTACK.md",
     "reviewer": "check_t40",
     "unresolved_objections": [],
-    "next_action": "Lock FIRST.md before proof access."
+    "next_action": "Lock FIRST.md before proof access. Initial inputs include RECEIPT, ANCHOR, ROUND questions. For theoretical reviews lock first then include prove/PROOF.md A–K plus the separate proofs, ROUND-CAPS.md and verification/Rounds.md."
   },
   {
     "job_id": "prior_t40",
-    "claim_version": "G0/v0 + R1 + R2",
+    "claim_version": "G0/v0 + R1 R2 R3 R4",
     "owner": null,
     "dependencies": [
       "DEFINITIONS.md",
@@ -960,11 +990,11 @@
     "result_path": "theorems/T40/prior/NOVELTY.md",
     "reviewer": "parent",
     "unresolved_objections": [],
-    "next_action": "Search from v0 and primary sources, then recheck final statement."
+    "next_action": "Search from v0 and primary sources, then recheck final statement. Initial inputs include RECEIPT, ANCHOR, ROUND questions. For theoretical reviews lock first then include prove/PROOF.md A–K plus the separate proofs, ROUND-CAPS.md and verification/Rounds.md."
   },
   {
     "job_id": "check_t40",
-    "claim_version": "G0/v0 + R1 + R2",
+    "claim_version": "G0/v0 + R1 R2 R3 R4",
     "owner": null,
     "dependencies": [
       "DEFINITIONS.md",
@@ -980,7 +1010,7 @@
     "result_path": "theorems/T40/check/INDEPENDENT-CHECK.md",
     "reviewer": "parent",
     "unresolved_objections": [],
-    "next_action": "Reconstruct independently before inspecting author proof."
+    "next_action": "Reconstruct independently before inspecting author proof. Initial inputs include RECEIPT, ANCHOR, ROUND questions. For theoretical reviews lock first then include prove/PROOF.md A–K plus the separate proofs, ROUND-CAPS.md and verification/Rounds.md."
   },
   {
     "job_id": "run_x18",
@@ -1072,12 +1102,24 @@
       "SOURCE-PINS.json",
       "experiments/EXP-X19/QUESTION.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "c0e626e5b7dab9902edd9ed5ca8d5c03a93bf1b742040dc9563b84e958d33a1e",
     "result_path": "experiments/EXP-X19/primary/REPORT.md",
     "reviewer": "replay_x19",
-    "unresolved_objections": [],
-    "next_action": "Register protocol, then implement and run controlled fixture."
+    "unresolved_objections": [
+      "Fixed schedules, typed finite certificates and one delayed uncontrolled event only."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "experiments/EXP-X19/primary/PROTOCOL.md": "78fac471c481dc0662190430b55666f6841ae9ebe10570387b6c4f6f3ae96b21",
+      "experiments/EXP-X19/primary/raw.json": "c21d5abfef950a4179662bd38c6086bd7712062511ae4e8e2d4135f519c9d30c",
+      "experiments/EXP-X19/primary/REPORT.md": "6cdc4ffc1df0a44878b26f06d4ffb9a8a9f04473a0b5f0c9241a5481292f95fb",
+      "experiments/EXP-X19/primary/run.py": "4b0c7c068ca964690a6ca1696f6c1a6ef4a77cbbe45d48c11a7c16f6b1f8230f"
+    },
+    "decision_record": {
+      "experiments/EXP-X19/REPRODUCE.md": "a98ec7df1e2d4ae381b824ab5e93ce73d0e7572db761764b3ec221ab8242de7c",
+      "experiments/EXP-X19/LIMITATIONS.md": "6522cceef0d901f9e7e537e27a1601158b4655018c9f462394829522a16e40d4"
+    }
   },
   {
     "job_id": "replay_x19",
@@ -1090,42 +1132,70 @@
       "experiments/EXP-X19/QUESTION.md",
       "experiments/EXP-X19/primary/PROTOCOL.md"
     ],
-    "status": "running",
+    "status": "adjudicated",
     "input_hash": "5d545ee96b2819488a8a46595965a2f8e5ea6b52c52d3dbea5d7a945a931a8a5",
     "result_path": "experiments/EXP-X19/independent/REPORT.md",
     "reviewer": "parent",
-    "unresolved_objections": [],
-    "next_action": "Require frozen protocol, lock prediction and implementation before comparison."
+    "unresolved_objections": [
+      "Fixed schedules, typed finite certificates and one delayed uncontrolled event only."
+    ],
+    "next_action": "Reopen on a changed premise, target digest or new counterexample.",
+    "artifacts": {
+      "experiments/EXP-X19/independent/compare.py": "e6b067b58f9214994fc7a7270dad2f066d450ca36fcc4ac2308034e81053b98e",
+      "experiments/EXP-X19/independent/forecast.json": "12ec9453876febeaf9bfb230aafe9e308626900f5d9012b423d2e0cf6829c214",
+      "experiments/EXP-X19/independent/LOCK.txt": "10b6e0a4d3038d1e26fbc55827bc3612e6b96c2a05a207ddf41fd97bc88de6d2",
+      "experiments/EXP-X19/independent/oracle.py": "a0df2fda279488976f8e27b3a2d2d5b0f4500e0d0c0450dea89edabba6a052f9",
+      "experiments/EXP-X19/independent/profiles.json": "f3d507b4015daef925a2e53a2100e37fd72dc3cb4f593bcff0e76d59fbe82f47",
+      "experiments/EXP-X19/independent/replay.py": "31263791bb95ee3f2e920a47633f6a421addc781e1c519102df9343be60983c2",
+      "experiments/EXP-X19/independent/REPORT.md": "d7edb740fb289bdb3f6c6d8e9ffe08ed864aa68b389174e45316f378f4be2d0d"
+    },
+    "reviewed_files": {
+      "experiments/EXP-X19/primary/PROTOCOL.md": "78fac471c481dc0662190430b55666f6841ae9ebe10570387b6c4f6f3ae96b21",
+      "experiments/EXP-X19/primary/raw.json": "c21d5abfef950a4179662bd38c6086bd7712062511ae4e8e2d4135f519c9d30c",
+      "experiments/EXP-X19/primary/run.py": "4b0c7c068ca964690a6ca1696f6c1a6ef4a77cbbe45d48c11a7c16f6b1f8230f"
+    },
+    "decision_record": {
+      "experiments/EXP-X19/REPRODUCE.md": "a98ec7df1e2d4ae381b824ab5e93ce73d0e7572db761764b3ec221ab8242de7c",
+      "experiments/EXP-X19/LIMITATIONS.md": "6522cceef0d901f9e7e537e27a1601158b4655018c9f462394829522a16e40d4"
+    }
   },
   {
     "job_id": "run_x20",
     "claim_version": "G0/v0",
-    "owner": null,
+    "owner": "/root/run_x20",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
       "experiments/EXP-X20/QUESTION.md"
     ],
-    "status": "queued",
+    "status": "returned",
     "input_hash": "a479325457ff173047f3b94fd0d599ec7b35efe9df24a14cf7b6ccbfb13984a2",
     "result_path": "experiments/EXP-X20/primary/REPORT.md",
     "reviewer": "replay_x20",
     "unresolved_objections": [],
-    "next_action": "Register protocol, then implement and run controlled fixture."
+    "next_action": "Parent adjudication and replay.",
+    "artifacts": {
+      "experiments/EXP-X20/primary/diagnostics.json": "8831bc97c4ea3280a4a989c9721e4d82e79b698a8296d16974cf7cd19118cad3",
+      "experiments/EXP-X20/primary/PROTOCOL.md": "04dbaedcb875bfad09635cf1040902d93650779350c63cc7fd9e4f3054c98615",
+      "experiments/EXP-X20/primary/raw.json": "e9d8b116f74ea14dd10f7f0b1e743961956f6b04cd56e297d703cc182b888b76",
+      "experiments/EXP-X20/primary/REPORT.md": "69a0513a44334ca841ee55dfefd50b0b7d33ededc586f0ddea1f71adccf6162e",
+      "experiments/EXP-X20/primary/run.py": "328e70b26a2ac4346eb268f4df479471a1cd717d8fa7bb339a4ecc9d90f41d64"
+    }
   },
   {
     "job_id": "replay_x20",
     "claim_version": "G0/v0",
-    "owner": null,
+    "owner": "/root/replay_x20",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
       "SOURCE-PINS.json",
-      "experiments/EXP-X20/QUESTION.md"
+      "experiments/EXP-X20/QUESTION.md",
+      "experiments/EXP-X20/primary/PROTOCOL.md"
     ],
-    "status": "queued",
-    "input_hash": "a479325457ff173047f3b94fd0d599ec7b35efe9df24a14cf7b6ccbfb13984a2",
+    "status": "running",
+    "input_hash": "beca5438f4658f1861a73392ec3cb851ce6a6ead5156acd7b35bcfae2e478f96",
     "result_path": "experiments/EXP-X20/independent/REPORT.md",
     "reviewer": "parent",
     "unresolved_objections": [],
@@ -1134,7 +1204,7 @@
   {
     "job_id": "run_x21",
     "claim_version": "G0/v0 + U1",
-    "owner": null,
+    "owner": "/root/run_x21",
     "dependencies": [
       "DEFINITIONS.md",
       "ASSUMPTIONS.md",
@@ -1142,12 +1212,12 @@
       "experiments/EXP-X21/QUESTION.md",
       "theorems/T34/UTILITY-QUESTION.md"
     ],
-    "status": "queued",
+    "status": "running",
     "input_hash": "5cf5dcdb565badbf49530130b96c479206be96a29435084dc52a784af983bcd3",
     "result_path": "experiments/EXP-X21/primary/REPORT.md",
     "reviewer": "replay_x21",
     "unresolved_objections": [],
-    "next_action": "Register protocol, then implement and run controlled fixture."
+    "next_action": "Register protocol, then implement and run controlled fixture. Include U1 and regression 3, compare batch and sequential timings as distinct classes."
   },
   {
     "job_id": "replay_x21",
@@ -1346,7 +1416,7 @@
   },
   {
     "job_id": "run_x27",
-    "claim_version": "G0/v0 + R1 + R2",
+    "claim_version": "G0/v0 + R1 R2 R3 R4",
     "owner": null,
     "dependencies": [
       "DEFINITIONS.md",
@@ -1362,7 +1432,7 @@
     "result_path": "experiments/EXP-X27/primary/REPORT.md",
     "reviewer": "replay_x27",
     "unresolved_objections": [],
-    "next_action": "Register protocol, then implement and run controlled fixture."
+    "next_action": "Register protocol, then implement and run controlled fixture. Initial inputs include RECEIPT, ANCHOR, ROUND questions. For theoretical reviews lock first then include prove/PROOF.md A–K plus the separate proofs, ROUND-CAPS.md and verification/Rounds.md."
   },
   {
     "job_id": "replay_x27",

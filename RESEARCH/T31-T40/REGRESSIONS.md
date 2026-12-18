@@ -1,0 +1,25 @@
+# Four checkable boundary cases
+
+Each case states a different objective. Evidence is in the paired packages, the T40 argument and the historical replays.
+
+## 1 · A matching command
+
+Let $p_i$ be the probability of the unique command serving installation i under identical public information. The missing mass can be refusal. Since $\sum_i p_i\le1$, at least one installation gets at most $1/n$. The uniform private mix with no refusals attains it against a fixed worst installation. A reliable observed identifier raises it to one, even deterministically. When $n>1$, positivity on any wrong command excludes a universal supported-path guarantee without that observation. This separate numerical service score assumes an installation cannot be reselected after the coin. [X18](experiments/EXP-X18/REPRODUCE.md)
+
+## 2 · A joint obstruction
+
+When installation i prohibits exactly i among n commands, any proper subfamily admits a missing index as a common command. The full family permits none. For $n\ge3$ every pair can agree and no opposite-label pair is forced. For $n=2$ the only pair already is the full obstruction. There is a different quantifier failure when a single probe can return either one of two hidden bits. Given any two assignments of different parity one can choose a distinguishing bit, but after any one chosen read both parities remain possible. A certificate must address *each* available common choice. [X19](experiments/EXP-X19/REPRODUCE.md) and [T33 P4](theorems/T33/prove/PROOF.md)
+
+## 3 · Issuance and independently measured harm
+
+At a matched sign pair in D.12–14, the negative-to-positive likelihood ratio on the full decision record is 1 on a skipped read, 1/3 on zero and 3 on one. Thus $q_-\ge\max(q_+/3,3q_+-2)$ by applying the two inequalities to issuance and nonissuance. Buying the bit, first issuing on a fraction of zeros and then all zeros plus a fraction of ones, realizes the lower envelope. In the given finalizer, negative joint harm is $3q_-/4$ and conditional harm is $3/4$ whenever the denominator is positive. A selective cap of 2/5 prevents positive issuance on this pair. The whole-attempt cap alone allows issuing on zero, giving positive and negative risk 3/16. Selective risk bounds joint harm by exposure times the bound. It cannot cover off-issuance harm, which is physically absent here and present in X28.
+
+U.G3 changes the mechanism. A good verified guard makes even the worst issued cut cost at most 5/16 in conditional harm and at most 5/32 on positives. Positive classification with error ≤1/3 then yields utility at least 25/32. On the matched endpoints the two errors force $l/4+h/2\ge1/3$ where l and h are the probabilities of low and high purchase. Since $l+h\le1$, $3l/8+h=5(l+2h)/8-(l+h)/4\ge7/12$. Taking low with probability 2/3, high otherwise, and issuing on zero attains it. This has hard read cap one and exposure at least 1/4. The setup minimum 1/4 buys a distinct guard check. The cheaper route check leaves compatible bad positive cases. Risk and the original utility requirement add no paid cost after this setup. See [T40 J](theorems/T40/prove/PROOF.md) and [U1](theorems/T34/UTILITY-PROOF.md) for the extra one-bit utility constraint. [X21](experiments/EXP-X21/REPRODUCE.md) and [X28](experiments/EXP-X28/REPRODUCE.md) test the two regimes separately.
+
+## 4 · A verdict, a working service and exact identity
+
+Take all triples $(g,k,z)\in\{0,1\}\times[N]\times[M]$, $N,M\ge2$. Before service the only legal reads are the bit g and point queries to k or z, one credit each. Commands reveal no availability. Intake costs one work unit, dispatch one and archive use three against a work cap of two. The positive contract is delivery, the negative contract is a justified refusal. No covert trial or sensor choice can reveal a missing field.
+
+The intrinsic verdict is g, which needs and suffices with one read by flipping g. Serving the positives without a route receipt costs N in the worst case. Read g and, if positive, eliminate up to $N-1$ routes. For necessity answer g positively and point tests negatively while at least two routes remain, then consistently with the last route. The path must read g or its negative twin is still possible, and cannot dispatch until the route is determined. Any z works. The adversarial transcript is realized by one fixed assignment. Identifying the entire triple before service additionally requires $M-1$ z checks on the same path, by the same construction on that independent coordinate. This gives exactly $(1,N,N+M-1)$.
+
+A reliable mandatory intake receipt that reveals k permits positive dispatch after just reading g. The intrinsic verdict and *pre-service* identity problem have not changed. Hence the second triple is $(1,1,N+M-1)$. Moving identity after intake, disclosing g by free availability, permitting a trial or changing the work cap defines another problem. [X20](experiments/EXP-X20/REPRODUCE.md) and [X27](experiments/EXP-X27/REPRODUCE.md) are the bounded checks of this derived case.

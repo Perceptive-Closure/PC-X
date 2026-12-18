@@ -48,3 +48,10 @@ Physical replay in a fresh directory reproduced all 7,680 enrolled outcomes and 
 Parent decisions for T31–33 and X28 registered with hashes. X18 both programs and the independent comparison pass in temporary copies including 31,104 elementary branches and 8,846 regression rows. A claim that refusal always supplies safety failed in development. T40 A–K submitted, D2 generalizes the common anchor to consistent edge responses, G prices a three-demand service. Independent reviews and X27 still required. T33 prior search identifies the 2013 many-valued decision-table construction.
 
 14 adjudicated, 14 returned, 3 running, 31 queued.
+
+
+## 2026-12-18T20:42:08+00:00 · Guarded-service adjudication and X19 certificates
+
+T34 v1 and U1.1 passed independent reconstruction. C1's opaque certificate extension assumes a missing answer is recognizable without another debit. X19 verified all 38 genuine certificates and rejected 54 mutations, with identical independent policy profiles. Parent checked 87 individual witness leaves through that comparator. R4 now has an additional Lean kernel proof of the counting inequality from supplied level incidences. X20 initial replays matched including the archive regression.
+
+22 adjudicated, 12 returned, 3 running, 25 queued.
