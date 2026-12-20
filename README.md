@@ -1,30 +1,33 @@
-# PC-X · Control under partial observation
+# PC-X · Foundations of Solvability
 
-**Saif Malik** · T31–T40 and EXP-X18–X28 · 20 December 2026
+**Saif Malik** · 21 December 2026 · 168 pages
 
-[**Download the 309-page research volume**](RESEARCH/output/pdf/PC-X-T31-T40.pdf?raw=1) · [View the PDF](RESEARCH/output/pdf/PC-X-T31-T40.pdf) · [Open the research archive](RESEARCH/T31-T40/README.md)
+[**Download the research volume**](RESEARCH/output/pdf/PC-X-Foundations-of-Solvability.pdf?raw=1) · [View the PDF](RESEARCH/output/pdf/PC-X-Foundations-of-Solvability.pdf) · [Download the evidence ZIP](RESEARCH/SOLVABILITY-BASIS/PC-X-Solvability-Basis.zip?raw=1)
 
-What can a supervisor guarantee when an AI system can refuse, mislead or change? This branch records ten mathematical investigations and eleven experiments. The [32 claim records](RESEARCH/T31-T40/CLAIMS.csv) give the scope, proof status, prior work and limitations of each result. Some proposals failed. Others follow from existing results. The [final adjudication](RESEARCH/T31-T40/FINAL-REPORT.md) explains which conclusions survived review.
+When two suppliers need the same dial setting, each can quote its own minimum cost and still leave the joint price unknown. The [main theorem](RESEARCH/SOLVABILITY-BASIS/MAIN-THEOREM.md) identifies exactly which price information survives composition under specified assumptions. A second question asks whether a method can find a solution whenever every finite set of requirements passes inspection. The [computability results](RESEARCH/SOLVABILITY-BASIS/results/A.md) show how that inference can fail.
 
 ## Reading guide
 
-Page 3 is an interactive index. Select a theorem’s text or audit to compare the argument with its independent review. The PC-X mark on subsequent research pages returns to the index.
+Select a title on page 3 to open a chapter. Select PC-X in the running header to return. The examples on pages 4 and 5 show a minimum-cost certificate and the difference between quoting a stored price directly and estimating the true price from it.
 
-| Pages | Contents | Repository |
+| Pages | Contents | Records |
 | --- | --- | --- |
-| 1–5 | Research conclusions, worked example and X28 outcomes | [Synthesis](RESEARCH/T31-T40/SYNTHESIS.md) |
-| 6–23 | Findings, failure cases, definitions and assumptions | [Counterexamples](RESEARCH/T31-T40/COUNTEREXAMPLES.md) · [Foundations](RESEARCH/T31-T40/DEFINITIONS.md) |
-| 24–93 | T31–T40, including variants, scope amendments and proofs | [Theorem dossiers](RESEARCH/T31-T40/theorems/) |
-| 94–184 | EXP-X18–X28, protocols, results, limitations and reproductions | [Experiments](RESEARCH/T31-T40/experiments/) |
-| 185–277 | Challenges, independent reconstructions and novelty assessments | [Prior work](RESEARCH/T31-T40/PRIOR-WORK.md) · [Assignment records](RESEARCH/T31-T40/AGENTS-LEDGER.md) |
-| 278–309 | Verification, claim decisions, prior evidence and research history | [Closing log](RESEARCH/T31-T40/verification/logs/closed-suite.log) · [Replay instructions](RESEARCH/T31-T40/verification/README.md) |
+| 6–17 | Findings, decisions, counterexamples and limits | [Final report](RESEARCH/SOLVABILITY-BASIS/FINAL-REPORT.md) · [32 decisions](RESEARCH/SOLVABILITY-BASIS/results/decisions.psv) · [24 adverse cases](RESEARCH/SOLVABILITY-BASIS/results/failures.csv) |
+| 18–43 | Statements and proofs, including sealed calibration and the later C5 extension | [Proofs](RESEARCH/SOLVABILITY-BASIS/results/) · [Scope clarifications](RESEARCH/SOLVABILITY-BASIS/results/clarifications.md) |
+| 44–83 | Independent derivations, adversarial tests, proof audits and literature comparisons | [Review records](RESEARCH/SOLVABILITY-BASIS/agents/) · [Prior work](RESEARCH/SOLVABILITY-BASIS/PRIOR-WORK.md) |
+| 84–96 | Protocols, independent comparisons, Lean checks and execution logs | [Replay instructions](RESEARCH/SOLVABILITY-BASIS/verification/README.md) · [Final replay](RESEARCH/solvability-volume/release-replay.log) |
+| 97–168 | Reconstruction of 215 earlier records, X01–X28 evidence, original proposals and research history | [Reconstruction](RESEARCH/SOLVABILITY-BASIS/sources/README.md) · [Study register](RESEARCH/SOLVABILITY-BASIS/sources/studies.csv) · [Chronology](RESEARCH/SOLVABILITY-BASIS/Path.md) |
 
-The independent agents used separate contexts on the same platform. The experimental results concern the specified finite models and scripted fixtures. External peer review and validation in deployed systems remain open.
+The 32 decisions include variants and adaptations of earlier work. Acceptance is limited to each recorded domain and does not establish novelty. C5 arose after disclosure of the sealed problem. The source history leaves T0 and the earlier separate extension charter unresolved.
 
-## Complete evidence
+## Reproduction and integrity
 
-Open the PDF’s attachments pane in a desktop reader to save `PC-X-T31-T40-evidence.zip`. It contains all 521 files under [the frozen campaign directory](https://github.com/Perceptive-Closure/PC-X/tree/4e2d47f67f9826d1e6ead3bcbb7af88bf79cd572/RESEARCH/T31-T40), including the original [checksum manifest](RESEARCH/T31-T40/ARTIFACTS.sha256), code, raw observations, Lean sources, logs and assignment records. The same files are directly accessible on this branch.
+All eight finite comparison blocks passed. The two methods agreed on 14,004 calibration judgments. In the later C5 comparison they agreed on all 3,992 cases. Direct substitution lost more than the spread of compatible prices in 1,286 cases. The 13 Lean declarations check selected arguments. The full replay also ran the pinned 74-command historical suite and the additional X14, X16 and X17 checks.
 
-The print edition incorporates the recorded T38, T40 and X27 corrections. The archive preserves the originals. Earlier PC-X material is indexed in the volume and remains at the [recorded Git revisions](RESEARCH/T31-T40/SOURCE-PINS.json). Full historical replay requires those Git objects, including the separate EXP-X16 branch.
+Open the PDF’s attachments pane to extract the same [original ZIP](RESEARCH/SOLVABILITY-BASIS/PC-X-Solvability-Basis.zip) published on this branch. It contains the 124 files listed in the [manifest](RESEARCH/SOLVABILITY-BASIS/ARTIFACTS.sha256) and the manifest itself. A full research replay uses the pinned Git history, including the separate EXP-X16 branch.
 
-[Build and verify the PDF](RESEARCH/volume/README.md) · [PDF checksum and checks](RESEARCH/volume/verification.json) · [Earlier manuscript](PAPER/README.md)
+[Build and verify the PDF](RESEARCH/solvability-volume/README.md) · [PDF and ZIP checksums](RESEARCH/solvability-volume/verification.json) · [Complete campaign](RESEARCH/SOLVABILITY-BASIS/)
+
+## Earlier PC-X publications
+
+[Control under partial observation, T31–T40 and EXP-X18–X28](RESEARCH/output/pdf/PC-X-T31-T40.pdf) · [Earlier volume guide](https://github.com/Perceptive-Closure/PC-X/blob/0f6c6398cb3c00e9910515c3158b5bf12d33b470/README.md) · [Original manuscript](PAPER/README.md)

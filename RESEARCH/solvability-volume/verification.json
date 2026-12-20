@@ -1,0 +1,26 @@
+{
+  "file": "PC-X-Foundations-of-Solvability.pdf",
+  "sha256": "cb2d88a43cbeac4866801313053c7dc12ba037514af0d972416a9405cb1a4acc",
+  "revision": "6d140a39d195d004ee30af7e25cc7eaf48649dd0",
+  "pages_rendered": 168,
+  "bookmarks": 102,
+  "chapters": 20,
+  "sections": 72,
+  "internal_links_checked": 556,
+  "decisions_indexed": 32,
+  "adverse_cases_indexed": 24,
+  "index_destinations_matched_in_order": 152,
+  "inherited_records_indexed": 215,
+  "earlier_studies_indexed": 28,
+  "unique_external_links": 168,
+  "external_check": "URI scheme and existence of local source paths. No availability test of external websites.",
+  "embedded_archive": "PC-X-Solvability-Basis.zip",
+  "embedded_sha256": "ca1df28cd3ac6357dd9806f994024b6f89a1b106e4621d1778c1da19ff2b5292",
+  "embedded_files_compared": 125,
+  "comparison": "Every extracted file matched the original bytes by SHA-256, including ARTIFACTS.sha256.",
+  "parsers": [
+    "PyMuPDF",
+    "pypdf"
+  ],
+  "author": "Saif Malik"
+}
