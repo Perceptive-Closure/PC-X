@@ -1,0 +1,2 @@
+volume/** text eol=lf
+output/pdf/*.pdf binary

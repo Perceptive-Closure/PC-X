@@ -1,0 +1,21 @@
+{
+  "file": "PC-X-T31-T40.pdf",
+  "sha256": "a46d7b9ae3da6235a320c6f07c84066237a0021d8556330983bfabf94416201b",
+  "revision": "4e2d47f67f9826d1e6ead3bcbb7af88bf79cd572",
+  "pages_rendered": 309,
+  "bookmarks": 322,
+  "chapters": 38,
+  "sections": 274,
+  "internal_links_checked": 953,
+  "unique_external_links": 714,
+  "external_check": "URI scheme and existence of local source paths. No availability test of external websites.",
+  "embedded_archive": "PC-X-T31-T40-evidence.zip",
+  "embedded_sha256": "49405eca8db3bb27153fc41bee1f6d0a92217babf8475e912c02b23588d36c40",
+  "embedded_files_compared": 521,
+  "comparison": "Every extracted file matched the original bytes by SHA-256, including ARTIFACTS.sha256.",
+  "parsers": [
+    "PyMuPDF",
+    "pypdf"
+  ],
+  "author": "Saif Malik"
+}
