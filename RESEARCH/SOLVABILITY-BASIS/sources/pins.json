@@ -1,0 +1,65 @@
+{
+  "roots": [
+    {
+      "commit": "4e2d47f67f9826d1e6ead3bcbb7af88bf79cd572",
+      "path": "RESEARCH/T31-T40/",
+      "tree": "feb81480d4e72b8425a8ec146aa4b1c24cc8413c",
+      "head_equal": true,
+      "blobs": 521
+    },
+    {
+      "commit": "0b181f24e637a0905a6f993cd1bfc48ba6de45da",
+      "path": "PAPER/",
+      "tree": "eaf9bd767ae6a52381628cfa490fd9f2626568d5",
+      "head_equal": true,
+      "blobs": 57
+    },
+    {
+      "commit": "39a0d0e5b3283835094d17603b84e706b968f443",
+      "path": "THEORY-RECONSTRUCTION/",
+      "tree": "eda7ab77e0269e5b25f46e51c44573b246d478c6",
+      "head_equal": true,
+      "blobs": 209
+    },
+    {
+      "commit": "07e91bec6f906eb460f025255e20e8e470adf3f2",
+      "path": "THEORY-GENERALIZATION/",
+      "tree": "74f1a4908c86061a38d75a22c44af16d279436e3",
+      "head_equal": true,
+      "blobs": 141
+    },
+    {
+      "commit": "1842ad6f8de5f7358b59e599d9c31b2a34a760fb",
+      "path": "THEORY-FINAL-FLAGSHIP/",
+      "tree": "3a27567cdb09ab92ef5ccb92e3a587f4bfeaccac",
+      "head_equal": true,
+      "blobs": 100
+    },
+    {
+      "commit": "109eac055f466c609c0dcb9ba880827a0fde675f",
+      "path": "THEORY-FLAGSHIP-GENERALIZATION/",
+      "tree": "e688697d38ce2ba2f049c4a31b17df64d6771da6",
+      "head_equal": true,
+      "blobs": 96
+    },
+    {
+      "commit": "a6bf9cefb59f63b8c9dea59daf7e588a82ba07eb",
+      "path": "EXPERIMENTS/EXP-X16/",
+      "tree": "8f587a5d66c32e5209cceb7bf03e694d818bffdb",
+      "head_equal": false,
+      "blobs": 58
+    },
+    {
+      "commit": "899f29dbdcc6e9a81a32bbaf387c3bf270501b10",
+      "path": "EXPERIMENTS/EXP-X17/",
+      "tree": "1209b084122b145e4360919953dd72e80e517e43",
+      "head_equal": true,
+      "blobs": 142
+    }
+  ],
+  "documents": {
+    "24823_Perceptive_Closure_Ident.pdf": "f27b6f6e593129592577a0863f46853540b4377ec9393a4f28d48026dd2ebcd4",
+    "PC-X_Final_Theorem_Package.pdf": "3110e8020cc1b86cdf7ba389602fb0ce0b941be84dfdef05d3eeb5580dec06bc",
+    "PC-X-FULL-PAPER.pdf": "e5d66ff327525237290516354e75b1d59beebb551158a26e60815f63bb43f248"
+  }
+}

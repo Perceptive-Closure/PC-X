@@ -1,2 +1,5 @@
 volume/** text eol=lf
 output/pdf/*.pdf binary
+SOLVABILITY-BASIS/** -text
+SOLVABILITY-BASIS/*.zip binary
+solvability-volume/** text eol=lf

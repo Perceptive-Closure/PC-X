@@ -1,0 +1,19 @@
+{
+  "utc": "2026-12-20T19:31:38.758846+00:00",
+  "hashes": {
+    "kit/PC-X-Common-Answer.md": "a7d4557bf03b2a8ba04c4914326ec44daab97363568df49d20d8b35080cbe209",
+    "kit/PC-X-Foundations-of-Solvability-Codex-Prompt.md": "c2eaa60e047cfa37a1b40608ffdf786afd49e4fa2f1fb3e7e413a3842bfe6f4d",
+    "kit/PC-X-Solvability-Basis.md": "147247596a1dc4502327a1faa0571648bba5d4cf79ef748e38eab78e713588ef",
+    "kit/pcx_cost_check.py": "49d9c13ac3c415939d3d4a1fcb6cfb9f6fa64888c0ca1fbdd3e5437780e3eec6",
+    "kit/README.md": "9689d3518132b7b488831f45ec08692df62d5f20c5f00abc3c9b8e6e6ff90d93",
+    "kit/REGISTER-SEED.csv": "03c6aee30060b5124dc1f2a5cf48da8a45fa5326fd3001e3edf086a20dfca003",
+    "kit/SHA256SUMS.txt": "743248a2d0a13648defd78eb6c25716121a2e2b04453a143f619ad50b84f8a19",
+    "basis/language-v1.md": "13259f232f61f5ad38bc64512c8d99efab60c72cb250828267f8080834c117ec",
+    "basis/native-v1.md": "1e8fb1f807198f461a7443fee7405e24b7239589569fd220d410c4f6c25e91b6",
+    "results/prediction-v1.md": "b67862c03a7dedc1c198a46858aa6da15b63805a75f69803a8dba151eab46578",
+    "results/statements-v1.md": "a77b4756e633f29a260b412a572b99ac878e01363700c2cc7654df20b7a6ee23",
+    "held/lock.txt": "ac7992c4c13c1cd22efa643c0a203eca9f467c58fe565135f511df441591af74",
+    "held/public.md": "9b9e534495e8e57b43ede83b90d577a0daea4cc27f92eae53d572c2fd9b763b0",
+    "held/scope.md": "9832b79c414e90601019472b18e8fdc1268edc9abbef97476d99bad6089ec827"
+  }
+}

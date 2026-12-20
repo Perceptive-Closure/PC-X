@@ -1,0 +1,16 @@
+[
+  {
+    "command": "\"C:\\Users\\Saif malik\\AppData\\Local\\Programs\\Python\\Python313\\python.exe\" -B -X utf8 \"C:\\Users\\Saif malik\\.codex\\worktrees\\pcx-t31-t40\\PC-X\\RESEARCH\\SOLVABILITY-BASIS\\verification\\direct\\run.py\" --H",
+    "stdout": "h.json",
+    "exit": 0,
+    "cpu_seconds": 0.046875,
+    "peak_working_set_bytes": 15290368
+  },
+  {
+    "command": "\"C:\\Users\\Saif malik\\AppData\\Local\\Programs\\Python\\Python313\\python.exe\" -B -X utf8 \"C:\\Users\\Saif malik\\.codex\\worktrees\\pcx-t31-t40\\PC-X\\RESEARCH\\SOLVABILITY-BASIS\\verification\\direct\\run.py\"",
+    "stdout": "raw.json",
+    "exit": 0,
+    "cpu_seconds": 0.375,
+    "peak_working_set_bytes": 18894848
+  }
+]

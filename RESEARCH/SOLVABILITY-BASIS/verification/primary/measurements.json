@@ -1,0 +1,13 @@
+{
+  "H": {
+    "cpu_seconds": 0.125,
+    "peak_working_set_bytes": 19771392
+  },
+  "all": {
+    "cpu_seconds": 0.734375,
+    "peak_working_set_bytes": 23044096
+  },
+  "command": "python -B -X utf8 measure.py",
+  "scope": "Windows process cumulative through each stage, H then full run including H.",
+  "failures": []
+}

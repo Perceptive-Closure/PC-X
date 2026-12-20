@@ -1,0 +1,21 @@
+{
+  "utc": "2026-12-20T19:49:39.367466+00:00",
+  "hashes": {
+    "verification/primary/H.json": "cde6c4b29f78ea14522aa31df1357eae6413fee53328dda44f601ae77b516b60",
+    "verification/primary/measure.py": "1cd218ebee56dc5cd678457ed5e1880f5586202dccbf558a24bb84a7e76fa689",
+    "verification/primary/measurements.json": "815d35e896896d0d4d9c65e122e61b27d6244dd2d89b2c9c73407860ba7300e0",
+    "verification/primary/raw.json": "999b582157135f8f94d1f1dc939c04241da3c02abf6e3c3be0bb545a4c641971",
+    "verification/primary/run.py": "7bc57d3f437cdd04d29f33b8d2c63b44e90becbc55622daab417ef09a95f5555",
+    "verification/direct/h.json": "cde6c4b29f78ea14522aa31df1357eae6413fee53328dda44f601ae77b516b60",
+    "verification/direct/measure.py": "6f2fda2b61e2ac2c47c801d7d0e7da67989b404a0e5c83831fb1b8810f5b79ab",
+    "verification/direct/native.md": "45402b1cbdd799f0b81cc598206d38d76228ade529b8f8f5d9ce630b6e99e511",
+    "verification/direct/raw.json": "8bb4cc6d8c990c9670a42cfeda65247d4e97c097197b4a3cfeb737a8a9ac7351",
+    "verification/direct/record.md": "b830f8ab9b1f796e400fb48339b2c46b02652d2113bb31accfb3335af9627cfc",
+    "verification/direct/resources.json": "29dea3b1a5151844524d75ab10bc44a2be4b3be4f738fbbe7d27988b68859204",
+    "verification/direct/run.py": "08cf2034da31ca44a6bf7b554d16c3af2e870aaa428667e42bdc490e77767fb5",
+    "agents/derive/first.md": "5f3bd7f635ad09c371f9e2b61883939c149b3894a98827775468892409e9dd84",
+    "agents/hostile/first.md": "e0726a5ff163e98972666156ce162b73c20b6000968aa4d1c70990298e01403a",
+    "basis/matrix.md": "51d7e70bf95b1fb0387dbd8155c3d6286d20bfff211030b2e85ed821fcac1585",
+    "MAIN-THEOREM.md": "5f583d4172694eb5c514bbf7c00b4f74bf9a10fe312cd72998e93379baab7a5a"
+  }
+}

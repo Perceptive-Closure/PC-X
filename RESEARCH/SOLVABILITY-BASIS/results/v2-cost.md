@@ -1,0 +1,2 @@
+# C5 implementation test
+Proposed auxiliary C5p. Continuous nonnegative T given on p consecutive rational affine pieces including rational breakpoints on the same integer-ended compact interval as C5. Determine whether both C5 widths are computable in O(p) exact rational arithmetic, comparison and floor operations, independent of the span. r is nonnegative rational. Require explicit processing cost, no general oracle, and identify bit-complexity qualifications. This extra bound was raised after the challenge and is assessed separately.

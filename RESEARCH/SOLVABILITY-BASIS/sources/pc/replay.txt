@@ -1,0 +1,6 @@
+backup False E, ER, R ['1', 'INF', '1', '1', 'INF', 'INF', '1', 'INF'] ['1', 'INF', 'INF', '1', 'INF', 'INF', 'INF', 'INF'] ['1', '1', 'INF', '1', 'INF', '1', 'INF', 'INF']
+backup True E, ER, R ['1', 'INF', '1', '1', 'INF', 'INF', '1', 'INF'] ['1', 'INF', '3', '1', 'INF', 'INF', '3', 'INF'] ['1', '1', '3', '1', 'INF', '1', '3', 'INF']
+P01 15 partitions, 1 faithful, 0 also separating
+P06 9330 history and exposure pairs for d=1..5
+Stage III archived seal, 3 SHA-256 bindings, derived E-only signature agree
+inventory 62 unique complete records

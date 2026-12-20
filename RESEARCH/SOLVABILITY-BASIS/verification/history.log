@@ -1,0 +1,86 @@
+Assignments {'adjudicated': 62}
+Source pins, question and returned evidence verified.
+PASS T31 author
+PASS T31 blind
+PASS T31 formal
+PASS T32 author
+PASS T32 formal
+PASS T32 blind
+PASS T32 attack
+PASS T32 blind formal
+PASS T32 domain validation
+PASS T33 hostile
+PASS T34 blind
+PASS U1
+PASS R1
+PASS T39 attack
+PASS T39 audit
+PASS T33 T34 T39 prices
+PASS T34 frontier
+PASS U1 Lean endpoint price
+PASS R2 common-origin fibers
+PASS T35 blind
+PASS T36 blind
+PASS T36 tight tails
+PASS T37 blind
+PASS T37 price
+PASS X28 archived journals
+PASS T38 blind
+PASS T38 exposure
+PASS X28 custody
+PASS R4 arbitrary batch optimizer
+PASS X28 native controls
+PASS X28 D and G
+PASS X28 independent D and G
+PASS X28 mutations
+PASS T33 independent
+PASS T40 Anchor Lean
+PASS T40 integrated
+PASS X18 primary
+PASS X18 independent
+PASS X18 all comparison cells
+PASS X19 primary
+PASS X19 locked oracle
+PASS X19 exact profiles
+PASS X19 independent certificates
+PASS R4 layer bound Lean
+PASS X20 primary
+PASS X20 independent predictions
+PASS X20 independent traces
+PASS X21 primary
+PASS X21 independent parcel and hull
+PASS X21 comparison
+PASS X22 primary
+PASS X22 independent
+PASS T36 reset threshold
+PASS X23 primary
+PASS X23 independent
+PASS X23 certificate audit
+PASS T36 independent counter
+PASS T36 blind diagonal attack
+PASS X24 primary
+PASS X24 independent oracle
+PASS X24 witness audit
+PASS X25 primary
+PASS X25 independent
+PASS T40 blind
+PASS T40 audit
+PASS X26 primary
+PASS X26 independent
+PASS X26 all masks
+PASS X27 primary
+PASS X27 parent
+PASS X27 mutation audit
+PASS X27 independent
+PASS X27 lower and physical
+PASS X27 calendar attack
+PASS X14 X16 X17
+n=3, k=2: 16,384 menus, 114,688 price comparisons, 585 distinct fixed cost tables
+n=3, k=3: 16,384 menus, 114,688 price comparisons, 719 distinct fixed cost tables
+General four-world checks: 37,248 tasks
+Explicit unit-bit expansions: 4 menus, 28 prices
+Line family: 8 sizes, 56 prices
+Three-label monotone tables by minimum menus: [585, 134]
+K5: 12 of 1,024 two-colorings avoid monochrome triangles, 372 prices checked in each of two encodings
+K6: 0 of 32,768 two-colorings avoid monochrome triangles, 0 prices checked in each of two encodings
+All comparisons passed.
