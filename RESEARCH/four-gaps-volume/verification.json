@@ -1,0 +1,32 @@
+{
+  "title": "Four Gaps in the Foundations of Solvability",
+  "author": "Saif Malik",
+  "sha256": "5926a4a59c828f1aab35fe23601b0a9335315e44770292ed01d93455d525a1b8",
+  "pages": 268,
+  "rendered_pages": 268,
+  "chapter_count": 28,
+  "bookmarks": 414,
+  "internal_links": 747,
+  "external_links": 273,
+  "distinct_uris": 221,
+  "checked_decision_destinations": 190,
+  "inherited_rows": 271,
+  "adjudication_entries": 38,
+  "printed_parent_statements": 80,
+  "evidence_sha256": "af4bc2ff47e95e08b60bd0d2aa9e153bf5e089d392f926c1c9d2d9997804d543",
+  "embedded_files": 423,
+  "record_revision": "1f95232a8ef703bd7e4e390b3d3a666cfdf4ffb8",
+  "portable_differences": [
+    "ARTIFACTS.sha256",
+    "FINAL-REPORT.md",
+    "G1.md",
+    "G3.md",
+    "JOBS.csv",
+    "README.md",
+    "VERIFICATION.md",
+    "attack/new/exposure.md",
+    "dispatch/EXPOSURE.md",
+    "dispatch/queue.json",
+    "replay.py"
+  ]
+}
