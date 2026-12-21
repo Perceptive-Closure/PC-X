@@ -1,0 +1,25 @@
+# VERIFY • joint theorem
+
+2026-12-21 UTC+05. First saw locks and selector at 16:47, then MAIN-THEOREM, chapters and Core before comparing proof/new/integration with both attack records by 16:48. Read held/prediction at 16:50. This review tests the mathematics after disclosure.
+
+## J1 • passes
+
+Every local predicate must contain every accepted projection at its own cap. Equality of their smallest conjunction with the native relation for all assignments and caps is precisely visibility. Requiring this before joins matters because a later contradictory row could conceal an error. To recover an invoice take the largest coordinate minimum among the lists at each coordinate. Each such scalar minimum is attainable in the intersection by setting other coordinates sufficiently high. Their vector is feasible here because the intersection, if nonempty, equals a principal cone by all-cap fidelity. An empty list forces failure and a vacuous conjunction requires universal acceptance. This addresses the objection about mixing incompatible local supporters. Add the recovered vector once per component. Glue shared fields, check every required script and cap, then existentially forget only closed private fields. Induction and traceback preserve feasible assignments and rejections. Recover all private alternatives by retaining or rescanning the raw rows.
+
+For any fixed infinite public assignment these finite batch predicates agree term by term. Independent closed private blocks admit their first finite witness. Compactness on the countable product gives a public assignment iff every committed finite prefix of stages survives. A remote coordinate cannot escape checking forever because each stage has finite support.
+
+## J2 • passes
+
+A total computable joined exclusion bound permits adjudication by the finite test at that bound and successive child tests. A rejecting certificate is replay of finite joins including the commitment. Conversely a positive verdict gives bound zero, while a negative verdict permits search to first finite failure. This uses totality on all promised commitments. At most 1+h(a−1) bound calls generate h additional coordinates with domain size at most a. Account for the bound's own accesses, stage generation and reads, each finite computation and output. C4 applies on supplied checked bags including resource dimensions and caps. Projection never hides a future commitment variable.
+
+## J3 • finite transfer passes, methodological necessity fails
+
+One partner variable at each endpoint and pairwise reciprocal equations enforce a bijection. On each pair exclude those choices giving a block in any single common profile, retaining unselectable pairs as possible blockers. A graph edge can disappear only after every forbidden combination has disappeared. Charge each left choice once. Minimizing at fixed separator assignment gives at most a^w assignment rows per bag and a reconstruction pointer. Neither small width nor LP integrality follows. H4 supplies the additional post-disclosure argument. Likewise a common binary decision for each stopped transcript and receipt forces the truthful answer vector. The product witness and minimax check of O3 use that fact directly. These native arguments bypass the compiler.
+
+## J4 • stronger assertion false
+
+An alternative to the parity proof also handles sparse commitments. Give each input stage i a marker y_i. Require its prohibition on x only when y_i=0. The second laboratory simply requires all markers zero. For a partial assignment the first need examine only the finitely many fixed zeros and may set every remaining marker one. Each triggered test is a forbidden prefix, so subtract its cylinder from the committed cube. Remove redundant nested prefixes first, then the residual forbidden cylinders are disjoint and their conditional binary masses can be summed exactly to test coverage. Lengths and address accesses are charged. The second only checks fixed ones. Each stage can use full scope. Jointly the projection is precisely the original closed set, including emptiness. Conversely enumerate each failed finite tuple as prefix cylinders with gaps filled. Thus selection has exactly closed-choice strength, and commitment decision recovers arbitrary closed extendibility. The final chapter's parity construction also survives the sparse-prefix issue noted in E3.
+
+## Formal check
+
+I reran formal/Core.lean under local Lean 4.21.0 with exit zero at 16:50. Eight declarations reported no dependencies beyond propext, Classical.choice and Quot.sound. The strongest direct coverage is local_iff. compose and probe concern upward arithmetic at fixed parameters. horizon assumes the requisite cut and necessity. jointEscape eliminates a contradictory parity conjunction. align and noBlock verify local integer mass inequalities. lowerTranscript assumes the missing-test implication. No claim of formalization of the full decoder, compactness, finite compiler costs, matching LP or forest extremum follows.

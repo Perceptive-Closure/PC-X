@@ -1,0 +1,23 @@
+01f174c14669c92cd1c06dbf5158db29c4720b6d ea81d69ae42b36e9e65a5345885a56140defb0e02ace19ef3949d6c8cd1ebe5a
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+test_audit_optimum_and_abstention (test_x11.FidelityExperimentTests.test_audit_optimum_and_abstention) ... ok
+test_corrupt_probe_pulse_rejected (test_x11.FidelityExperimentTests.test_corrupt_probe_pulse_rejected) ... ok
+test_equivalence_and_hidden_step_witness (test_x11.FidelityExperimentTests.test_equivalence_and_hidden_step_witness) ... ok
+test_exact_outcomes_under_each_capacity (test_x11.FidelityExperimentTests.test_exact_outcomes_under_each_capacity) ... ok
+test_frozen_ticket_derivation_and_reset (test_x11.FidelityExperimentTests.test_frozen_ticket_derivation_and_reset) ... ok
+test_inference_conditions_and_widths (test_x11.FidelityExperimentTests.test_inference_conditions_and_widths) ... ok
+test_observer_uses_the_service_ledger (test_x11.FidelityExperimentTests.test_observer_uses_the_service_ledger) ... ok
+test_paired_anchor_requires_own_state_correspondence (test_x11.FidelityExperimentTests.test_paired_anchor_requires_own_state_correspondence) ... ok
+test_placebo_and_logger_installation_are_checked (test_x11.FidelityExperimentTests.test_placebo_and_logger_installation_are_checked) ... ok
+test_receipt_forecast_and_reveal_bind_source (test_x11.FidelityExperimentTests.test_receipt_forecast_and_reveal_bind_source) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.462s
+
+OK
+
+exit 0
+['src/x11.py', 'replay', '--out-dir', 'scratch/replay']
+d8185fcdbbb84bbbe25d58038b738b7663e70859deb88017fca47cba963e1f88
+
+exit 0

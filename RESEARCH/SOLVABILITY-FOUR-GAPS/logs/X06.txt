@@ -1,0 +1,32 @@
+d3d8f0d6f14d548ce4b95dfa4341d8db54ad7876 93b93aaf46416cc14387b15d07fbbfe179d5193b47f57ec4ca9e463de29369aa
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+setUpClass (test_preflight.PreflightTests) ... ERROR
+
+======================================================================
+ERROR: setUpClass (test_preflight.PreflightTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-9j0r3f6v\EXPERIMENTS\EXP-X06\tests\test_preflight.py", line 17, in setUpClass
+    cls.record = preaudit(deps)
+                 ~~~~~~~~^^^^^^
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-9j0r3f6v\EXPERIMENTS\EXP-X06\contract.py", line 167, in preaudit
+    table = witnesses(deps)
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-9j0r3f6v\EXPERIMENTS\EXP-X06\contract.py", line 66, in witnesses
+    model = reference(deps, "X01", "model")
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-9j0r3f6v\EXPERIMENTS\EXP-X06\contract.py", line 21, in reference
+    source = (root / relative).read_bytes().replace(b"\r\n", b"\n")
+             ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\Saif malik\AppData\Local\Programs\Python\Python313\Lib\pathlib\_abc.py", line 625, in read_bytes
+    with self.open(mode='rb') as f:
+         ~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\Saif malik\AppData\Local\Programs\Python\Python313\Lib\pathlib\_local.py", line 537, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'C:\\Users\\Saif malik\\AppData\\Local\\Temp\\fg-9j0r3f6v\\EXPERIMENTS\\EXP-X06\\scratch\\deps\\X01\\EXPERIMENTS\\EXP-X01\\src\\model.py'
+
+----------------------------------------------------------------------
+Ran 0 tests in 0.057s
+
+FAILED (errors=1)
+
+exit 5

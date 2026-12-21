@@ -1,0 +1,18 @@
+agent,label,task,expected,status,mtime_utc,digest
+/root/challenge,challenge,selection,held/selector/public.md,delivered,2026-12-21T10:28:54.768011+00:00,0e0718cc15a8b3dee7142f334493240e636c0dafc3ec1f2e68e42a22c8a93e73
+/root/pcsource,pcsource,primary recovery,sources/pc/PC.md,delivered,2026-12-21T10:34:58.319077+00:00,d0d8c16772e43946fef87947af2628860388040b8a965b8bd9bdf359c8bdc8df
+/root/crosswalk,crosswalk,crosswalk,sources/crosswalk/README.md,delivered,2026-12-21T10:35:03.328065+00:00,34b3e4835c9dc260126a8faa5ee9f8b87ac277435e7cfba21161780ce267b3c3
+/root/gap_rival,gap_rival,independent alternative,supplement/rival/rival.md,delivered,2026-12-21T10:38:28.520626+00:00,d7920f3d6882764e80edf34dc75e97ffdb552f7928ae94f42545d512e0acd660
+/root/gap_effective,gap_effective,joint selection obstruction,supplement/effective/first.md,delivered,2026-12-21T10:41:08.039644+00:00,d2c899baaa8cfe69a74cd891b5f14a494bb06f0507afee30574f44b4f5e89d47
+/root/gap_unify,gap_unify,prior unification search,supplement/unify/first.md,delivered,2026-12-21T10:43:28.604094+00:00,587e9f09a587ce6ace58dd2e674b09a09a2ac8416163051f26402c73882e634b
+/root/inherited_prover,inherited_prover,PROVE,proof/B.csv,delivered,2026-12-21T11:17:14.327394+00:00,ab68e09f435df3e4c3299bdc63aca0b77bf01043a445f55aba99c041ef805a7a
+/root/inherited_attack,inherited_attack,ATTACK,attack/B-lines.csv,delivered,2026-12-21T11:21:30.104192+00:00,8421ee0629806a6cf4f2c5ae4a46d125ff63c860562e68d48b8febc514e24c1f
+/root/gap_proof,gap_proof,PROVE new,proof/new/integration.md,delivered,2026-12-21T11:14:41.960761+00:00,d0215f08e17f707c89036f53377c72fdaa8ecdd268ca3b891482e6d62eea1c3f
+/root/gap_attack,gap_attack,ATTACK new,attack/new/integration.md,delivered,2026-12-21T11:32:15.618492+00:00,2e0e1cf67c4840a60e37cd4c6aedbf7a4c31c6772358c0c2a6d1737cf44a81ff
+/root/inherited_verify,inherited_verify,VERIFY,verify/B.csv,delivered,2026-12-21T11:45:57.285365+00:00,f03f485e1aa333662c848efb41d3754477997854d4b5b983b3f2cae4b8e7d4db
+/root/inherited_prior,inherited_prior,PRIOR,prior/B.csv,delivered,2026-12-21T11:37:03.944878+00:00,2676148fea87d5e15d549389e4926e945631c3d28dbf662f05c433798590c424
+/root/gap_prior,gap_prior,PRIOR new,prior/new/integration.md,delivered,2026-12-21T12:12:08.083590+00:00,2f14c9039629bd75e53c6b425d337c495d9a5fbdb10562a224553fc26083d932
+/root/gap_verify,gap_verify,VERIFY new,verify/new/integration.md,delivered,2026-12-21T11:54:28.431778+00:00,8a54ae8114cc1ea642c55045b219c212c313a191e0dd5c890ace4191f12824ee
+/root/primary_grid,primary_grid,primary,experiments/P/raw.json,delivered,2026-12-21T11:36:10.217008+00:00,07e413047beecd05bb009a41a1aec58680c95b64cf258dc36ba53a063b91987a
+/root/second_grid,second_grid,reproduction,experiments/Q/raw.json,delivered,2026-12-21T11:44:00.614596+00:00,07e413047beecd05bb009a41a1aec58680c95b64cf258dc36ba53a063b91987a
+/root/repair_proof,repair_proof,PROVE v2,proof/new/repair.md,delivered,2026-12-21T12:00:43.564779+00:00,ddbf4a381245fd91ac800acb60ee13f66259f1a1281a2ae098d636d22ffeeef8

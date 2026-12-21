@@ -1,0 +1,2233 @@
+{
+  "head": "5b6b49608166fbea0de0ed45739d1f2484a9e356",
+  "refs": 154,
+  "ref_sha256": "09e0e9d1a890ad2cb604d18f9fe6d66188f461131919375092b6feb0d67c560b",
+  "object_list_sha256": "c8f453ae301e3e496d46fdaaaa42a29e364251ae88e1b32edbb2843127bda98e",
+  "engine": "2.2",
+  "query": "(?i)(?<![^\\W_])(?:(?:T|Thm\\.?|Theorem)[\\s_:{}.$#\\-–—]*(?:00?|zero)|zeroth[ _-]+theorem)(?![^\\W_])",
+  "charter_query": "(?i)turn1file0|(?:early|earlier|separate|extension|original)[ ,\\w-]{0,18}charter|attack\\s+(?:I{1,3}|IV|VI?)\\b",
+  "prior_hit_summary": [
+    37,
+    31320
+  ],
+  "kit_sha256": {
+    "evidence/papers/24823_Perceptive_Closure_Ident.pdf": "f27b6f6e593129592577a0863f46853540b4377ec9393a4f28d48026dd2ebcd4",
+    "evidence/papers/PC-X-Foundations-of-Solvability.pdf": "cb2d88a43cbeac4866801313053c7dc12ba037514af0d972416a9405cb1a4acc",
+    "evidence/papers/PC-X-FULL-PAPER.pdf": "e5d66ff327525237290516354e75b1d59beebb551158a26e60815f63bb43f248",
+    "evidence/papers/PC-X_Final_Theorem_Package.pdf": "3110e8020cc1b86cdf7ba389602fb0ce0b941be84dfdef05d3eeb5580dec06bc",
+    "evidence/SOLVABILITY-BASIS/sources/pc/t0.json": "666630b5b40bc21590cdad936be18d20a69d5f18ce6fcc154189ab7581329d9b"
+  },
+  "downloads_sha256_vs_baseline": {
+    "24823_Perceptive_Closure_Ident.pdf": [
+      "f27b6f6e593129592577a0863f46853540b4377ec9393a4f28d48026dd2ebcd4",
+      "same"
+    ],
+    "24823_Perceptive_Closure_Ident_Supplementary Material.zip": [
+      "0cd72cbea44c4ab54bbc1240f7de44cce81c3c8f4937c457f38c07a3c77ed62f",
+      "same"
+    ],
+    "PC-X-Common-Answer (1).md": [
+      "a7d4557bf03b2a8ba04c4914326ec44daab97363568df49d20d8b35080cbe209",
+      "same"
+    ],
+    "PC-X-Common-Answer (1).pdf": [
+      "477bad6e3f4c1a5e8f5fe51580719af9afae84a30f311644bd1671812db87ab1",
+      "same"
+    ],
+    "PC-X-Common-Answer.md": [
+      "a7d4557bf03b2a8ba04c4914326ec44daab97363568df49d20d8b35080cbe209",
+      "same"
+    ],
+    "PC-X-Common-Answer.pdf": [
+      "477bad6e3f4c1a5e8f5fe51580719af9afae84a30f311644bd1671812db87ab1",
+      "same"
+    ],
+    "PC-X-Foundations-of-Solvability-Codex-Prompt.md": [
+      "c2eaa60e047cfa37a1b40608ffdf786afd49e4fa2f1fb3e7e413a3842bfe6f4d",
+      "same"
+    ],
+    "PC-X-Foundations-of-Solvability.pdf": [
+      "cb2d88a43cbeac4866801313053c7dc12ba037514af0d972416a9405cb1a4acc",
+      "added_or_changed"
+    ],
+    "PC-X-Four-Gaps-Codex-Prompt.md": [
+      "39335956c08a36d05cb6b802fae9dfc6b371f0236b88f198ec227e797b132a92",
+      "added_or_changed"
+    ],
+    "PC-X-Four-Gaps-Research-Kit.zip": [
+      "1a23047ad66ef36e59bf73634196fdcbd8357fbc902d8c59c7e0c5859088e09a",
+      "added_or_changed"
+    ],
+    "PC-X-FULL-PAPER (1) (1).pdf": [
+      "e5d66ff327525237290516354e75b1d59beebb551158a26e60815f63bb43f248",
+      "same"
+    ],
+    "PC-X-FULL-PAPER (1).pdf": [
+      "e5d66ff327525237290516354e75b1d59beebb551158a26e60815f63bb43f248",
+      "same"
+    ],
+    "PC-X-FULL-PAPER.pdf": [
+      "1bbb8d8b78fb2537cf7a4a8845453d6522ae3c317a09f0e10535b4435a92adfb",
+      "same"
+    ],
+    "PC-X-MAIN-PAPER.pdf": [
+      "def065e473a4f3fdb750e9c4e1abbb4f1944eeaf0e183aa3a47d793d821b1d0f",
+      "same"
+    ],
+    "PC-X-Receipt-Bounds.pdf": [
+      "de8f93bb20befa5566a98a99bf79d752ec3bbb38497eed2de87b998700563b2d",
+      "added_or_changed"
+    ],
+    "PC-X-Solvability-Basis.md": [
+      "147247596a1dc4502327a1faa0571648bba5d4cf79ef748e38eab78e713588ef",
+      "same"
+    ],
+    "PC-X-Solvability-Codex-Kit.zip": [
+      "232c20626465d881b01f494a64834f4754f0767ea5c607d76f695c87c23afd14",
+      "same"
+    ],
+    "PC-X-T31-T40-Codex-Prompt.md": [
+      "3df3cdca6794b7676cf28354edf1787989a6822c66ab97e4583284760e052bfd",
+      "same"
+    ],
+    "PC-X-T31-T40.pdf": [
+      "a46d7b9ae3da6235a320c6f07c84066237a0021d8556330983bfabf94416201b",
+      "same"
+    ],
+    "PC-X-Theorem-Review.md": [
+      "705635e7a48033643290c24e7dac4ce7b468e043bb0eefac9cc9b9dd3a1d3b14",
+      "same"
+    ],
+    "PC-X-Theorem-Review.pdf": [
+      "5b914d52dea0d67edb65eb50e181692a8d2036661a19e8c9877d4ceaf6a05e3c",
+      "same"
+    ],
+    "PC-X_Final_Theorem_Package.pdf": [
+      "3110e8020cc1b86cdf7ba389602fb0ce0b941be84dfdef05d3eeb5580dec06bc",
+      "same"
+    ],
+    "pcx_cost_check (1).py": [
+      "49d9c13ac3c415939d3d4a1fcb6cfb9f6fa64888c0ca1fbdd3e5437780e3eec6",
+      "same"
+    ],
+    "pcx_cost_check.py": [
+      "49d9c13ac3c415939d3d4a1fcb6cfb9f6fa64888c0ca1fbdd3e5437780e3eec6",
+      "same"
+    ],
+    "pcx_receipt_check.py": [
+      "a963d142f24af57e8fca75ef6f0e3f576ed36c257ed68f87948cfbffd8e750cd",
+      "added_or_changed"
+    ],
+    "Universal_Resource_Federation_PCX_Founders_Proposal.pdf": [
+      "78a7988c15fdcb6c39a739ac1c97e792223e8376264f4cb606d8e3c8cc597d1e",
+      "same"
+    ]
+  },
+  "counts": {
+    "members_listed": 3221,
+    "documents_in_archives": 743,
+    "text_documents": 2725,
+    "commit": 246,
+    "tree": 1370,
+    "blob": 2146,
+    "excluded": 5,
+    "non_document_skipped": 154
+  },
+  "pdfs": {
+    "kit/evidence/papers/24823_Perceptive_Closure_Ident.pdf": [
+      "f27b6f6e593129592577a0863f46853540b4377ec9393a4f28d48026dd2ebcd4",
+      18
+    ],
+    "kit/evidence/papers/PC-X-Foundations-of-Solvability.pdf": [
+      "cb2d88a43cbeac4866801313053c7dc12ba037514af0d972416a9405cb1a4acc",
+      168
+    ],
+    "kit/evidence/papers/PC-X-FULL-PAPER.pdf": [
+      "e5d66ff327525237290516354e75b1d59beebb551158a26e60815f63bb43f248",
+      131
+    ],
+    "kit/evidence/papers/PC-X_Final_Theorem_Package.pdf": [
+      "3110e8020cc1b86cdf7ba389602fb0ce0b941be84dfdef05d3eeb5580dec06bc",
+      43
+    ],
+    "Downloads/24823_Perceptive_Closure_Ident.pdf": [
+      "f27b6f6e593129592577a0863f46853540b4377ec9393a4f28d48026dd2ebcd4",
+      18
+    ],
+    "Downloads/PC-X-Common-Answer (1).pdf": [
+      "477bad6e3f4c1a5e8f5fe51580719af9afae84a30f311644bd1671812db87ab1",
+      9
+    ],
+    "Downloads/PC-X-Common-Answer.pdf": [
+      "477bad6e3f4c1a5e8f5fe51580719af9afae84a30f311644bd1671812db87ab1",
+      9
+    ],
+    "Downloads/PC-X-Foundations-of-Solvability.pdf": [
+      "cb2d88a43cbeac4866801313053c7dc12ba037514af0d972416a9405cb1a4acc",
+      168
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/papers/24823_Perceptive_Closure_Ident.pdf": [
+      "f27b6f6e593129592577a0863f46853540b4377ec9393a4f28d48026dd2ebcd4",
+      18
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/papers/PC-X-FULL-PAPER.pdf": [
+      "e5d66ff327525237290516354e75b1d59beebb551158a26e60815f63bb43f248",
+      131
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/papers/PC-X-Foundations-of-Solvability.pdf": [
+      "cb2d88a43cbeac4866801313053c7dc12ba037514af0d972416a9405cb1a4acc",
+      168
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/papers/PC-X_Final_Theorem_Package.pdf": [
+      "3110e8020cc1b86cdf7ba389602fb0ce0b941be84dfdef05d3eeb5580dec06bc",
+      43
+    ],
+    "Downloads/PC-X-FULL-PAPER (1) (1).pdf": [
+      "e5d66ff327525237290516354e75b1d59beebb551158a26e60815f63bb43f248",
+      131
+    ],
+    "Downloads/PC-X-FULL-PAPER (1).pdf": [
+      "e5d66ff327525237290516354e75b1d59beebb551158a26e60815f63bb43f248",
+      131
+    ],
+    "Downloads/PC-X-FULL-PAPER.pdf": [
+      "1bbb8d8b78fb2537cf7a4a8845453d6522ae3c317a09f0e10535b4435a92adfb",
+      125
+    ],
+    "Downloads/PC-X-MAIN-PAPER.pdf": [
+      "def065e473a4f3fdb750e9c4e1abbb4f1944eeaf0e183aa3a47d793d821b1d0f",
+      23
+    ],
+    "Downloads/PC-X-Receipt-Bounds.pdf": [
+      "de8f93bb20befa5566a98a99bf79d752ec3bbb38497eed2de87b998700563b2d",
+      4
+    ],
+    "Downloads/PC-X-T31-T40.pdf": [
+      "a46d7b9ae3da6235a320c6f07c84066237a0021d8556330983bfabf94416201b",
+      309
+    ],
+    "Downloads/PC-X-Theorem-Review.pdf": [
+      "5b914d52dea0d67edb65eb50e181692a8d2036661a19e8c9877d4ceaf6a05e3c",
+      55
+    ],
+    "Downloads/PC-X_Final_Theorem_Package.pdf": [
+      "3110e8020cc1b86cdf7ba389602fb0ce0b941be84dfdef05d3eeb5580dec06bc",
+      43
+    ],
+    "Downloads/Universal_Resource_Federation_PCX_Founders_Proposal.pdf": [
+      "78a7988c15fdcb6c39a739ac1c97e792223e8376264f4cb606d8e3c8cc597d1e",
+      25
+    ],
+    "a8dea5f76b5d579cb334488757f677ee945c6e9f PAPER/PC-X-FULL-PAPER.pdf": [
+      "e5d66ff327525237290516354e75b1d59beebb551158a26e60815f63bb43f248",
+      131
+    ],
+    "fdacf35f822a2ffce2c14043d1ac16230a2c09f5 PAPER/PC-X-MAIN-PAPER.pdf": [
+      "def065e473a4f3fdb750e9c4e1abbb4f1944eeaf0e183aa3a47d793d821b1d0f",
+      23
+    ],
+    "ea1221c7ccff976fbfda678989d02ef7a3e748e5 PAPER/manuscript/figures/pillars.pdf": [
+      "1bc2ca0f3797e526b74a5b43b716daa3f9be948099f5ee8710f58eed12653da5",
+      1
+    ],
+    "89b307d037372f1730bc9f06999f41f010306c2f PAPER/manuscript/figures/risk.pdf": [
+      "5fa9fca82c4063350c45828eb1539d5a0813411f66f990c1e4f14da895ecc351",
+      1
+    ],
+    "8395681bd6b8421f74660ddd9a385666573c4831 PAPER/manuscript/figures/service.pdf": [
+      "7c2411faeb71d50044e00e95e004b871387f3d56639f1ec892f60fc042cdf88f",
+      1
+    ],
+    "af9e4aa2cf628f882a7cdbb6866a21fa863a0fff PAPER/manuscript/figures/transport.pdf": [
+      "92e3aeff7e01ccbc265cba5dd7e89dea1cf7cb60f343e3db40c157ea1a474f7f",
+      1
+    ],
+    "e6a5a74fb7d150e665038a55b0acda486a695faa PAPER/manuscript/figures/worlds.pdf": [
+      "50ed653b03cb592aedafcec39f4f675aa2baa9f7d1e484c7e780c0d828e4814c",
+      1
+    ],
+    "7dff0e131b29b01cf81636486c15d41d33fd1d1c RESEARCH/output/pdf/PC-X-Foundations-of-Solvability.pdf": [
+      "cb2d88a43cbeac4866801313053c7dc12ba037514af0d972416a9405cb1a4acc",
+      168
+    ],
+    "7512e5f596a92906924e89ab345dbe7acf16c4f2 RESEARCH/output/pdf/PC-X-T31-T40.pdf": [
+      "a46d7b9ae3da6235a320c6f07c84066237a0021d8556330983bfabf94416201b",
+      309
+    ],
+    "a02984de7cf133626cdfdb6bd1036e88d2fac811 PAPER/PC-X-FULL-PAPER.pdf": [
+      "19f7354e022fa6d5eb60b8205afb349711030c120a48d9acef71ab8373247a73",
+      125
+    ],
+    "16b51c078613945b204b51f2ca5cc25555f4c5e5 PAPER/PC-X-FULL-PAPER.pdf": [
+      "1bbb8d8b78fb2537cf7a4a8845453d6522ae3c317a09f0e10535b4435a92adfb",
+      125
+    ]
+  },
+  "candidate_paths": [
+    "c7219d9b3f5c39a3fe757d65ac1aef4a01c979f8 RESEARCH/SOLVABILITY-BASIS/sources/pc/t0.json",
+    "37eecfa721439fb7bfba9f406edb34791b392ba6 RESEARCH/SOLVABILITY-BASIS/sources/pc/t0.py"
+  ],
+  "charter_references": {
+    "kit/evidence/papers/PC-X-Foundations-of-Solvability.pdf": [
+      8,
+      97,
+      166
+    ],
+    "kit/evidence/papers/PC-X-FULL-PAPER.pdf": [
+      21,
+      23
+    ],
+    "kit/evidence/papers/PC-X_Final_Theorem_Package.pdf": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      17,
+      24,
+      33,
+      35,
+      36,
+      41,
+      43
+    ],
+    "Downloads/PC-X-Foundations-of-Solvability-Codex-Prompt.md": [
+      "text"
+    ],
+    "Downloads/PC-X-Foundations-of-Solvability.pdf": [
+      8,
+      97,
+      166
+    ],
+    "Downloads/PC-X-Four-Gaps-Codex-Prompt.md": [
+      "text"
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/PC-X-Four-Gaps-Codex-Prompt.md": [
+      "text"
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/START-HERE.md": [
+      "text"
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/SOLVABILITY-BASIS/FINAL-REPORT.md": [
+      "text"
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/SOLVABILITY-BASIS/WorkPlan.md": [
+      "text"
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/SOLVABILITY-BASIS/kit/PC-X-Foundations-of-Solvability-Codex-Prompt.md": [
+      "text"
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/SOLVABILITY-BASIS/sources/README.md": [
+      "text"
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/T31-T40/DEPENDENCIES.md": [
+      "text"
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/T31-T40/FINAL-REPORT.md": [
+      "text"
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/papers/PC-X-FULL-PAPER.pdf": [
+      21,
+      23
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/papers/PC-X-Foundations-of-Solvability.pdf": [
+      8,
+      97,
+      166
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/papers/PC-X_Final_Theorem_Package.pdf": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      17,
+      24,
+      33,
+      35,
+      36,
+      41,
+      43
+    ],
+    "Downloads/PC-X-FULL-PAPER (1) (1).pdf": [
+      21,
+      23
+    ],
+    "Downloads/PC-X-FULL-PAPER (1).pdf": [
+      21,
+      23
+    ],
+    "Downloads/PC-X-FULL-PAPER.pdf": [
+      17
+    ],
+    "Downloads/PC-X-MAIN-PAPER.pdf": [
+      21,
+      23
+    ],
+    "Downloads/PC-X-Solvability-Codex-Kit.zip!PC-X-Foundations-of-Solvability-Codex-Prompt.md": [
+      "text"
+    ],
+    "Downloads/PC-X-T31-T40.pdf": [
+      9,
+      18
+    ],
+    "Downloads/PC-X_Final_Theorem_Package.pdf": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      17,
+      24,
+      33,
+      35,
+      36,
+      41,
+      43
+    ],
+    "a8dea5f76b5d579cb334488757f677ee945c6e9f PAPER/PC-X-FULL-PAPER.pdf": [
+      21,
+      23
+    ],
+    "fdacf35f822a2ffce2c14043d1ac16230a2c09f5 PAPER/PC-X-MAIN-PAPER.pdf": [
+      21,
+      23
+    ],
+    "9c3185a83169885cdb6b65421667f86de805a6cb PAPER/Path.md": [
+      "text"
+    ],
+    "b192db232ab907f224f6e9020debf1f9605cf9bd PAPER/SOURCE-MANIFEST.md": [
+      "text"
+    ],
+    "c1321750236086dc1bf9963e140db7966dceb2c9 PAPER/WorkPlan.md": [
+      "text"
+    ],
+    "ce4c1502da7eba14f18fedd9def43b4e83a76839 PAPER/manuscript/references.bib": [
+      "text"
+    ],
+    "b7195de0a700a2134557c977a91212f590540f5e PAPER/manuscript/sections/discussion.tex": [
+      "text"
+    ],
+    "2a8664091d77e4896ff14dd3d47624d066494a41 PAPER/refinement/Path.md": [
+      "text"
+    ],
+    "7d89e7d3f8a2bc58ed005ba7c8ea632b45213865 PAPER/review/FINAL-ACCEPTANCE.md": [
+      "text"
+    ],
+    "d02aa01c0822e03d272609a09249d7f411c18a4f PAPER/review/math/WorkPlan.md": [
+      "text"
+    ],
+    "c0361d4bb592a945205e09cf4c657358c9570453 README.md": [
+      "text"
+    ],
+    "9d2487546f8eb80c4ee1103cd145a6f8dde08ea1 RESEARCH/SOLVABILITY-BASIS/FINAL-REPORT.md": [
+      "text"
+    ],
+    "dfa14bb08d1193c13f20c621077faa65e105d415 RESEARCH/SOLVABILITY-BASIS/PC-X-Solvability-Basis.zip!SOLVABILITY-BASIS/FINAL-REPORT.md": [
+      "text"
+    ],
+    "dfa14bb08d1193c13f20c621077faa65e105d415 RESEARCH/SOLVABILITY-BASIS/PC-X-Solvability-Basis.zip!SOLVABILITY-BASIS/kit/PC-X-Foundations-of-Solvability-Codex-Prompt.md": [
+      "text"
+    ],
+    "dfa14bb08d1193c13f20c621077faa65e105d415 RESEARCH/SOLVABILITY-BASIS/PC-X-Solvability-Basis.zip!SOLVABILITY-BASIS/sources/README.md": [
+      "text"
+    ],
+    "dfa14bb08d1193c13f20c621077faa65e105d415 RESEARCH/SOLVABILITY-BASIS/PC-X-Solvability-Basis.zip!SOLVABILITY-BASIS/WorkPlan.md": [
+      "text"
+    ],
+    "9e688354bb63558c3fe0c414374e691be5ceeefb RESEARCH/SOLVABILITY-BASIS/WorkPlan.md": [
+      "text"
+    ],
+    "dbe73d1edf261ae352a5b6bef2d92afa806fea19 RESEARCH/SOLVABILITY-BASIS/kit/PC-X-Foundations-of-Solvability-Codex-Prompt.md": [
+      "text"
+    ],
+    "557d393bc1a895d742c60f9a124802a5777e0f41 RESEARCH/SOLVABILITY-BASIS/sources/README.md": [
+      "text"
+    ],
+    "e6e03a25f1c5edbfa193fad043bff84e1b3400fc RESEARCH/T31-T40/DEPENDENCIES.md": [
+      "text"
+    ],
+    "d076159c9e8b27d13e9dee434d05ffcae454480b RESEARCH/T31-T40/FINAL-REPORT.md": [
+      "text"
+    ],
+    "7dff0e131b29b01cf81636486c15d41d33fd1d1c RESEARCH/output/pdf/PC-X-Foundations-of-Solvability.pdf": [
+      8,
+      97,
+      166
+    ],
+    "7512e5f596a92906924e89ab345dbe7acf16c4f2 RESEARCH/output/pdf/PC-X-T31-T40.pdf": [
+      9,
+      18
+    ],
+    "b98664a7672c99c07933eb2c9f1797c3d19689c9 THEORY-FINAL-FLAGSHIP/BASELINE-MANIFEST.md": [
+      "text"
+    ],
+    "47ba2fb05e79b411078dd39994111ca1b6e0903e THEORY-FINAL-FLAGSHIP/FINAL-MATHEMATICAL-ANALYSIS.md": [
+      "text"
+    ],
+    "f6b2e6638f963e94dc2eb74f2aa039a9ade8aac1 THEORY-FINAL-FLAGSHIP/FINAL-UNIFIED-THEOREM-PACKAGE.md": [
+      "text"
+    ],
+    "f72667e59a7bebab1ba0fe0620df8250b6266c33 THEORY-FINAL-FLAGSHIP/OPEN-PROOF-OBLIGATIONS.md": [
+      "text"
+    ],
+    "c31fbf78762ffee60095ad49fb964f4f7e4870fe THEORY-FLAGSHIP-GENERALIZATION/BASELINE-MANIFEST.md": [
+      "text"
+    ],
+    "912f51ffe5550e7035451a8895a2de0299474b9d THEORY-FLAGSHIP-GENERALIZATION/Path.md": [
+      "text"
+    ],
+    "fddde3c792950e894bb4673dddcb05c8abe8b1c2 THEORY-GENERALIZATION/BASELINE-MANIFEST.md": [
+      "text"
+    ],
+    "e9ada35c148c4521682cfc8d860852f0886bba7b THEORY-GENERALIZATION/OPEN-PROOF-OBLIGATIONS.md": [
+      "text"
+    ],
+    "a623f76727d18bd988ea9ad22b00c702b08528b8 THEORY-GENERALIZATION/Path.md": [
+      "text"
+    ],
+    "85371fcf995fd03e4a8e7fe6e3ee846f9ffcd23b THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T03/DOSSIER.md": [
+      "text"
+    ],
+    "fbb5415269324aeb03d001f0ec442296d7b21621 THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T07/DOSSIER.md": [
+      "text"
+    ],
+    "d497cb2b68f5dbec006eb98af76a3b7c08146795 THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T09/DOSSIER.md": [
+      "text"
+    ],
+    "75b63277e29c6d8b1ae1eb1dec6f7122e464f1e3 THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T10/DOSSIER.md": [
+      "text"
+    ],
+    "93db530215b246b50839a18d713902d489f110da THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T11/DOSSIER.md": [
+      "text"
+    ],
+    "568ff615eae7b49063f6f335b2c900c2bd5e22ec THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T12/DOSSIER.md": [
+      "text"
+    ],
+    "2016ea3398bbbd4850f11ed121ba3fba78a14fc2 THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T13/DOSSIER.md": [
+      "text"
+    ],
+    "9a9bab15e8e91d7d0bc4af7cf4e20bf8171d6649 THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T14/DOSSIER.md": [
+      "text"
+    ],
+    "befebc0be8ead240628bbd871b2b3639506bffbd THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T15/DOSSIER.md": [
+      "text"
+    ],
+    "fc2cd6814e432ac1eefe3276bc4f92b6dd06018e THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T16/DOSSIER.md": [
+      "text"
+    ],
+    "f64983f52d6d0c2d2082de396821576b72674c85 THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T18/DOSSIER.md": [
+      "text"
+    ],
+    "1a0c45dfb0f4e331967a2580ac415898d1211f64 THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T19/DOSSIER.md": [
+      "text"
+    ],
+    "7e445ef23e6ff88d71d1e90b444adffce15f620a THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T20/DOSSIER.md": [
+      "text"
+    ],
+    "3360aed64c7ad4aec5963ce65f80e266e1a6d3cf THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T22/DOSSIER.md": [
+      "text"
+    ],
+    "e3b9c9d3873d514f0e6d17c39399c77c0ffae0e2 THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T23/DOSSIER.md": [
+      "text"
+    ],
+    "f015b94dec81ed9a09ea5c100559e859506c14fd THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T24/DOSSIER.md": [
+      "text"
+    ],
+    "4654da194eb87e06efaadd311345fd0859c013ec THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T25/DOSSIER.md": [
+      "text"
+    ],
+    "e91b19375dedb562f018cc81363834478958a6c6 THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T26/DOSSIER.md": [
+      "text"
+    ],
+    "767069eb94a76162e24e709e48f38a21a350bea8 THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T27/DOSSIER.md": [
+      "text"
+    ],
+    "a9a026caa58f3ceda4b71f6d3bb4cbbb6c6e7ab5 THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T29/DOSSIER.md": [
+      "text"
+    ],
+    "518f0b5d720714448e801c3a9329be7e38f5251f THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T30/DOSSIER.md": [
+      "text"
+    ],
+    "babaa091cd2c4c630e06430a7a7726a9427d4492 THEORY-GENERALIZATION/WORKSTREAMS/M03/Path.md": [
+      "text"
+    ],
+    "b15d87c70ce9fdc41c36d9c8816227d6a988f4c6 THEORY-GENERALIZATION/WORKSTREAMS/M04/DOSSIER.md": [
+      "text"
+    ],
+    "f0e231ef65f60947e7117247013348e33aba757a THEORY-GENERALIZATION/WORKSTREAMS/M04/Path.md": [
+      "text"
+    ],
+    "7feb3e995795aadf903e0f1b1f8d021582d8f7f3 THEORY-GENERALIZATION/WORKSTREAMS/M05/Path.md": [
+      "text"
+    ],
+    "630f603a5efe9ae9e1dace30cb65881a79be3678 THEORY-RECONSTRUCTION/OPEN-PROOF-OBLIGATIONS.md": [
+      "text"
+    ],
+    "4a6a7d37f26e736334dce7555e80a18769087b72 THEORY-RECONSTRUCTION/Path.md": [
+      "text"
+    ],
+    "a0754598bc504e290443490b227f82f00421ed97 THEORY-RECONSTRUCTION/THEOREMS/T04/DOSSIER.md": [
+      "text"
+    ],
+    "502e88263f7f840ac972198ee7a1a0af61f3d68b THEORY-RECONSTRUCTION/THEOREMS/T05/DOSSIER.md": [
+      "text"
+    ],
+    "0db48e2aec0de15154f1cb457e48973d5a836ee2 THEORY-RECONSTRUCTION/THEOREMS/T06/DOSSIER.md": [
+      "text"
+    ],
+    "d6230aa37635418f31f1d554d7104f1b09cbd866 THEORY-RECONSTRUCTION/THEOREMS/T07/DOSSIER.md": [
+      "text"
+    ],
+    "138dd43d656ec251672112b6cb39d8e84986b771 THEORY-RECONSTRUCTION/THEOREMS/T08/DOSSIER.md": [
+      "text"
+    ],
+    "f7fffb1e42ea02d4de655f146ce0cb5d55dca506 THEORY-RECONSTRUCTION/THEOREMS/T09/DOSSIER.md": [
+      "text"
+    ],
+    "84272a4259ac6a0cc42621fecefa1ef68215d00e THEORY-RECONSTRUCTION/THEOREMS/T10/DOSSIER.md": [
+      "text"
+    ],
+    "a35bd09258e37c2d412eddebb1003d0aeec41d21 THEORY-RECONSTRUCTION/THEOREMS/T11/DOSSIER.md": [
+      "text"
+    ],
+    "6592dc7f5afb50b259a4e9517bccc47729ac60ec THEORY-RECONSTRUCTION/THEOREMS/T12/DOSSIER.md": [
+      "text"
+    ],
+    "942dc07514d31b3ea925348a3b077ed511bced2b THEORY-RECONSTRUCTION/THEOREMS/T13/DOSSIER.md": [
+      "text"
+    ],
+    "cf61aaf8edd9d2c9243fda0e1e055abe30d2acda THEORY-RECONSTRUCTION/THEOREMS/T14/DOSSIER.md": [
+      "text"
+    ],
+    "c0eef077ed2585840872dfd8178e2e2971c7e140 THEORY-RECONSTRUCTION/VERIFICATION/late/BLIND-DERIVATION.md": [
+      "text"
+    ],
+    "bfcd6d613eb864b9268964d33524d787787b62b9 THEORY-RECONSTRUCTION/WORKSTREAMS/deployment/STATEMENTS.md": [
+      "text"
+    ],
+    "1dc25802d7fbb4a03922d89f2c0545d6dcc95952 THEORY-RECONSTRUCTION/WORKSTREAMS/exact/WorkPlan.md": [
+      "text"
+    ],
+    "03fab6fa10d5e5942f6ab45deb9a0436ad2ebf75 THEORY-RECONSTRUCTION/WORKSTREAMS/verify-late/Path.md": [
+      "text"
+    ],
+    "2f7b6ca018cfa8cd5fa560cee33d35300d3be753 THEORY-RECONSTRUCTION/WorkPlan.md": [
+      "text"
+    ],
+    "798b08d13e73a6ec8c354502e341b144faba9784 PAPER/refinement/Path.md": [
+      "text"
+    ],
+    "a02984de7cf133626cdfdb6bd1036e88d2fac811 PAPER/PC-X-FULL-PAPER.pdf": [
+      17
+    ],
+    "b4498ae65fbbf22789f816341a21d8c03285d242 PAPER/Path.md": [
+      "text"
+    ],
+    "f30190b8a6603cbbeef49a4944479e81a9f22b91 PAPER/SOURCE-MANIFEST.md": [
+      "text"
+    ],
+    "780a98bf195efaf60534d499d7b4d6793c88c412 PAPER/manuscript/references.bib": [
+      "text"
+    ],
+    "3293bd49a92d224fa5000ecad94817719cf3b6e0 PAPER/manuscript/sections/discussion.tex": [
+      "text"
+    ],
+    "df656ec5601cdb7871634b16f9aa9f5e1c5c9af5 PAPER/review/FINAL-ACCEPTANCE.md": [
+      "text"
+    ],
+    "16b51c078613945b204b51f2ca5cc25555f4c5e5 PAPER/PC-X-FULL-PAPER.pdf": [
+      17
+    ],
+    "07f142fd1f472a9ab15ab5377318c90cf3c9a3ed PAPER/Path.md": [
+      "text"
+    ],
+    "40b4e21f36a6fe59fa036fa981306960f4635f90 PAPER/review/FINAL-ACCEPTANCE.md": [
+      "text"
+    ],
+    "35d1ea2b7696d60cd24794c9c91bf988318405f4 THEORY-FLAGSHIP-GENERALIZATION/Path.md": [
+      "text"
+    ],
+    "8a0e890767756069c6d74635a3867dd328eef837 THEORY-GENERALIZATION/BASELINE-MANIFEST.md": [
+      "text"
+    ],
+    "8df67de0d36489fe02a95040baaa32b687ad884c THEORY-GENERALIZATION/Path.md": [
+      "text"
+    ],
+    "118044e15dba0796b94500727e97795097cdb754 THEORY-GENERALIZATION/Path.md": [
+      "text"
+    ],
+    "c64f67cf713a4fad34be14f912aeeb148f77d122 THEORY-GENERALIZATION/WORKSTREAMS/M03/Path.md": [
+      "text"
+    ],
+    "778fb03e17d2bd9b11a3f4c301b9948a1c49a33c THEORY-GENERALIZATION/WORKSTREAMS/M04/Path.md": [
+      "text"
+    ],
+    "6cb9c843fa44cd277d65872130affdc1f27d1e11 THEORY-GENERALIZATION/WORKSTREAMS/M05/Path.md": [
+      "text"
+    ],
+    "644efbd90aac8bc56805e43c6bff91c8d87e970f THEORY-GENERALIZATION/Path.md": [
+      "text"
+    ],
+    "979c9fe2cf03f43094f99dc63fd41f02079049e1 THEORY-GENERALIZATION/Path.md": [
+      "text"
+    ],
+    "a5cec22c76d0ffc1d12079c9fbb832c10c336a73 THEORY-GENERALIZATION/WORKSTREAMS/M03/Path.md": [
+      "text"
+    ],
+    "8fc367a65ff8dba2bb2148bc1279de76662bcfe4 THEORY-GENERALIZATION/Path.md": [
+      "text"
+    ],
+    "b4d5272b225434ab71c90c69d104584e44dcfd25 THEORY-RECONSTRUCTION/Path.md": [
+      "text"
+    ],
+    "3e392f6a385102e1b108377342825f74f174045d THEORY-RECONSTRUCTION/Path.md": [
+      "text"
+    ],
+    "f7595db75f7798fd8c4524bc1ccdfbb961b4c95b THEORY-RECONSTRUCTION/THEOREMS/T04/DOSSIER.md": [
+      "text"
+    ],
+    "a5a771f1a9687d893d4e9d7c1b686e55811f3d02 THEORY-RECONSTRUCTION/THEOREMS/T05/DOSSIER.md": [
+      "text"
+    ],
+    "25b8dc728e71e3dd7d93983d75e7988b063c4fa3 THEORY-RECONSTRUCTION/THEOREMS/T06/DOSSIER.md": [
+      "text"
+    ],
+    "4f09a1d17af20e4a4aa2261ddcb1c8bce279b454 THEORY-RECONSTRUCTION/THEOREMS/T07/DOSSIER.md": [
+      "text"
+    ],
+    "6a1980154ae5caf4bb51d7b545c2f97ac350d16d THEORY-RECONSTRUCTION/THEOREMS/T08/DOSSIER.md": [
+      "text"
+    ],
+    "c183c18f6ef27a6dd3bbdd644e89b2756e2ebca6 THEORY-RECONSTRUCTION/THEOREMS/T09/DOSSIER.md": [
+      "text"
+    ],
+    "18abffd7a069fc4487b0e53a0403d89b3440a24b THEORY-RECONSTRUCTION/THEOREMS/T10/DOSSIER.md": [
+      "text"
+    ],
+    "cb37d1aa15c77eee800ed0fa22d22f5db77d45aa THEORY-RECONSTRUCTION/THEOREMS/T11/DOSSIER.md": [
+      "text"
+    ],
+    "1004b0b634ed9aa413dc17b6f8dfec2bc2cfb027 THEORY-RECONSTRUCTION/THEOREMS/T12/DOSSIER.md": [
+      "text"
+    ],
+    "6b1298960bc950518d415c6af48fff7f002c1bed THEORY-RECONSTRUCTION/THEOREMS/T13/DOSSIER.md": [
+      "text"
+    ],
+    "210dcd4eb3e0862d7dd83c1bb56e141bbbfa123d THEORY-RECONSTRUCTION/THEOREMS/T14/DOSSIER.md": [
+      "text"
+    ],
+    "69a042ea85327ad3a9937e7cc14d6ea001fcd50d THEORY-RECONSTRUCTION/Path.md": [
+      "text"
+    ],
+    "f299f5efad2960c7b3817c605e8ee4c0c292bbe1 THEORY-RECONSTRUCTION/Path.md": [
+      "text"
+    ],
+    "b1abf4e9be5f8d71b70bc358d992a8d601711d54 THEORY-RECONSTRUCTION/Path.md": [
+      "text"
+    ],
+    "7633ebc6b952a2be680a8171f29005191216bdbe THEORY-RECONSTRUCTION/WORKSTREAMS/verify-late/Path.md": [
+      "text"
+    ],
+    "d222ca12119309e281cfcff10c6ff685a38a6896 THEORY-RECONSTRUCTION/Path.md": [
+      "text"
+    ],
+    "0655b0bd7503fbe547fd7a1e8a4b90e3cd303d20 THEORY-RECONSTRUCTION/THEOREMS/T07/DOSSIER.md": [
+      "text"
+    ]
+  },
+  "hits": {
+    "kit/evidence/papers/PC-X-Foundations-of-Solvability.pdf": [
+      [
+        "p8",
+        "identifiers or documents. T0_UNRESOLVED and the earlier separat"
+      ],
+      [
+        "p44",
+        "ills pattern 1,3 T,T –,3 F,T 0,3 T,F –,4 F,F Thus the attempted de"
+      ],
+      [
+        "p92",
+        "reserved, machine-specific T0 search. A quick option --quick omit"
+      ],
+      [
+        "p97",
+        "irical reports. See pc.md, T0 evidence and the targeted T3(ii), P"
+      ],
+      [
+        "p97",
+        "olved coverage No distinct T0 or authoritative alias was located"
+      ],
+      [
+        "p98",
+        "tion problem is warranted. T0 remains unresolved. Inventory conta"
+      ],
+      [
+        "p100",
+        "he specified calculations. T0_UNRESOLVED Run python t0.py \"$HOME/"
+      ],
+      [
+        "p100",
+        ". T0_UNRESOLVED Run python t0.py \"$HOME/​Downloads\" > t0-recheck."
+      ],
+      [
+        "p100",
+        "t0.py \"$HOME/​Downloads\" > t0-recheck.json with PyMuPDF in a loca"
+      ],
+      [
+        "p100",
+        "X subscripts, and variants T0, T00, Theorem 0, Thm. zero, zeroth"
+      ],
+      [
+        "p100",
+        "bscripts, and variants T0, T00, Theorem 0, Thm. zero, zeroth theo"
+      ],
+      [
+        "p100",
+        "pts, and variants T0, T00, Theorem 0, Thm. zero, zeroth theorem and rel"
+      ],
+      [
+        "p100",
+        "riants T0, T00, Theorem 0, Thm. zero, zeroth theorem and related spelli"
+      ],
+      [
+        "p100",
+        "urn identifiers ending in |t0. Of the 37 other hits, 13 Git match"
+      ],
+      [
+        "p100",
+        "nce timing. One uppercase T0 in Experiment/​Stage-​3-​Positive-​"
+      ],
+      [
+        "p100",
+        "supplies either a distinct theorem zero or an explicit equivalence to anot"
+      ],
+      [
+        "p156",
+        "ble overlaps. Original PC, T0, clauses, aliases and later discov"
+      ],
+      [
+        "p162",
+        "el the bound is exact. sup T: 0<CF(T)<∞ CG(T) CF(T) = max B∈GN(B) ="
+      ],
+      [
+        "p166",
+        "ive statement or alias for T0 and any separately identi­ fiable e"
+      ],
+      [
+        "p166",
+        "plied checker reproduced. T0 search negatives retained. • 19:55:"
+      ],
+      [
+        "p167",
+        "ruction, original PC P01–7 T0 atlas / v1 · adjudicated Source rec"
+      ]
+    ],
+    "Downloads/24823_Perceptive_Closure_Ident_Supplementary Material.zip!Experiment/Stage-3-Positive-XACML--anonymous/artifacts/audits/certification_rehearsal/REHEARSAL_SWEEP_001/raw_reports/C_redteam.md": [
+      [
+        "L7",
+        "M4 split-transaction Atom: T0 Detail feedback into experimenter w"
+      ]
+    ],
+    "Downloads/PC-X-Common-Answer (1).pdf": [
+      [
+        "p5",
+        "el the bound is exact. sup T: 0<CF (T) < ∞ CG(T) CF(T) = max B∈G N("
+      ]
+    ],
+    "Downloads/PC-X-Common-Answer.pdf": [
+      [
+        "p5",
+        "el the bound is exact. sup T: 0<CF (T) < ∞ CG(T) CF(T) = max B∈G N("
+      ]
+    ],
+    "Downloads/PC-X-Foundations-of-Solvability-Codex-Prompt.md": [
+      [
+        "L58",
+        "n identifiable. **Resolve T0 explicitly.** Search for T0, T00, T"
+      ],
+      [
+        "L58",
+        "0 explicitly.** Search for T0, T00, Theorem 0 and equivalent labe"
+      ],
+      [
+        "L58",
+        "plicitly.** Search for T0, T00, Theorem 0 and equivalent labels as"
+      ],
+      [
+        "L58",
+        "tly.** Search for T0, T00, Theorem 0 and equivalent labels as whole iden"
+      ],
+      [
+        "L58",
+        "exact source of a distinct T0 or prove an alias from the texts. O"
+      ],
+      [
+        "L58",
+        "the texts. Otherwise keep `T0_UNRESOLVED` and identify the missin"
+      ],
+      [
+        "L87",
+        "agents for original PC and T0 tracing, PC-X and variant reconcili"
+      ],
+      [
+        "L152",
+        "sters and add original PC, T0, clauses, aliases and any missing r"
+      ],
+      [
+        "L243",
+        "ns, original PC inventory, T0 ruling, aliases, dependency graph,"
+      ]
+    ],
+    "Downloads/PC-X-Foundations-of-Solvability.pdf": [
+      [
+        "p8",
+        "identifiers or documents. T0_UNRESOLVED and the earlier separat"
+      ],
+      [
+        "p44",
+        "ills pattern 1,3 T,T –,3 F,T 0,3 T,F –,4 F,F Thus the attempted de"
+      ],
+      [
+        "p92",
+        "reserved, machine-specific T0 search. A quick option --quick omit"
+      ],
+      [
+        "p97",
+        "irical reports. See pc.md, T0 evidence and the targeted T3(ii), P"
+      ],
+      [
+        "p97",
+        "olved coverage No distinct T0 or authoritative alias was located"
+      ],
+      [
+        "p98",
+        "tion problem is warranted. T0 remains unresolved. Inventory conta"
+      ],
+      [
+        "p100",
+        "he specified calculations. T0_UNRESOLVED Run python t0.py \"$HOME/"
+      ],
+      [
+        "p100",
+        ". T0_UNRESOLVED Run python t0.py \"$HOME/​Downloads\" > t0-recheck."
+      ],
+      [
+        "p100",
+        "t0.py \"$HOME/​Downloads\" > t0-recheck.json with PyMuPDF in a loca"
+      ],
+      [
+        "p100",
+        "X subscripts, and variants T0, T00, Theorem 0, Thm. zero, zeroth"
+      ],
+      [
+        "p100",
+        "bscripts, and variants T0, T00, Theorem 0, Thm. zero, zeroth theo"
+      ],
+      [
+        "p100",
+        "pts, and variants T0, T00, Theorem 0, Thm. zero, zeroth theorem and rel"
+      ],
+      [
+        "p100",
+        "riants T0, T00, Theorem 0, Thm. zero, zeroth theorem and related spelli"
+      ],
+      [
+        "p100",
+        "urn identifiers ending in |t0. Of the 37 other hits, 13 Git match"
+      ],
+      [
+        "p100",
+        "nce timing. One uppercase T0 in Experiment/​Stage-​3-​Positive-​"
+      ],
+      [
+        "p100",
+        "supplies either a distinct theorem zero or an explicit equivalence to anot"
+      ],
+      [
+        "p156",
+        "ble overlaps. Original PC, T0, clauses, aliases and later discov"
+      ],
+      [
+        "p162",
+        "el the bound is exact. sup T: 0<CF(T)<∞ CG(T) CF(T) = max B∈GN(B) ="
+      ],
+      [
+        "p166",
+        "ive statement or alias for T0 and any separately identi­ fiable e"
+      ],
+      [
+        "p166",
+        "plied checker reproduced. T0 search negatives retained. • 19:55:"
+      ],
+      [
+        "p167",
+        "ruction, original PC P01–7 T0 atlas / v1 · adjudicated Source rec"
+      ]
+    ],
+    "Downloads/PC-X-Four-Gaps-Codex-Prompt.md": [
+      [
+        "L49",
+        "rately. Study the complete T0–T40 corpus, including all lettered"
+      ],
+      [
+        "L51",
+        "the exact countermodel. **T0 is an open source question.** Check"
+      ],
+      [
+        "L51",
+        "stion.** Check `sources/pc/t0.json`, the originals, charter, mani"
+      ],
+      [
+        "L51",
+        "ly recoverable history for T0, T00, Theorem 0 or a documented ali"
+      ],
+      [
+        "L51",
+        "ecoverable history for T0, T00, Theorem 0 or a documented alias. R"
+      ],
+      [
+        "L51",
+        "rable history for T0, T00, Theorem 0 or a documented alias. Revisit the"
+      ],
+      [
+        "L51",
+        "rimary evidence or retain `T0_UNRESOLVED`. Continue the rest of t"
+      ],
+      [
+        "L61",
+        "agents for original PC and T0 recovery, the T01–T40 and basis cro"
+      ]
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/PC-X-Four-Gaps-Codex-Prompt.md": [
+      [
+        "L49",
+        "rately. Study the complete T0–T40 corpus, including all lettered"
+      ],
+      [
+        "L51",
+        "the exact countermodel. **T0 is an open source question.** Check"
+      ],
+      [
+        "L51",
+        "stion.** Check `sources/pc/t0.json`, the originals, charter, mani"
+      ],
+      [
+        "L51",
+        "ly recoverable history for T0, T00, Theorem 0 or a documented ali"
+      ],
+      [
+        "L51",
+        "ecoverable history for T0, T00, Theorem 0 or a documented alias. R"
+      ],
+      [
+        "L51",
+        "rable history for T0, T00, Theorem 0 or a documented alias. Revisit the"
+      ],
+      [
+        "L51",
+        "rimary evidence or retain `T0_UNRESOLVED`. Continue the rest of t"
+      ],
+      [
+        "L61",
+        "agents for original PC and T0 recovery, the T01–T40 and basis cro"
+      ]
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/START-HERE.md": [
+      [
+        "L7",
+        "gn. Use original PC, every T0–T40 family including variants and r"
+      ],
+      [
+        "L22",
+        "h mappings when replaying. T0 and an earlier separate extension c"
+      ]
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/SOLVABILITY-BASIS/FINAL-REPORT.md": [
+      [
+        "L53",
+        "dentifiers or documents.** T0_UNRESOLVED and the earlier separate"
+      ]
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/SOLVABILITY-BASIS/JOBS.csv": [
+      [
+        "L2",
+        "ruction, original PC P01–7 T0\",sources/pc,adjudicated,/root/pc,\"i"
+      ],
+      [
+        "L2",
+        ".md,pc_check.py,replay.txt,t0.json,t0.py\" atlas,v1,\"Source recon"
+      ],
+      [
+        "L2",
+        "heck.py,replay.txt,t0.json,t0.py\" atlas,v1,\"Source reconstructio"
+      ]
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/SOLVABILITY-BASIS/Path.md": [
+      [
+        "L7",
+        "pplied checker reproduced. T0 search negatives retained. - 19:55:"
+      ]
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/SOLVABILITY-BASIS/WorkPlan.md": [
+      [
+        "L8",
+        "ive statement or alias for T0 and any separately identifiable ear"
+      ]
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/SOLVABILITY-BASIS/kit/PC-X-Foundations-of-Solvability-Codex-Prompt.md": [
+      [
+        "L58",
+        "n identifiable. **Resolve T0 explicitly.** Search for T0, T00, T"
+      ],
+      [
+        "L58",
+        "0 explicitly.** Search for T0, T00, Theorem 0 and equivalent labe"
+      ],
+      [
+        "L58",
+        "plicitly.** Search for T0, T00, Theorem 0 and equivalent labels as"
+      ],
+      [
+        "L58",
+        "tly.** Search for T0, T00, Theorem 0 and equivalent labels as whole iden"
+      ],
+      [
+        "L58",
+        "exact source of a distinct T0 or prove an alias from the texts. O"
+      ],
+      [
+        "L58",
+        "the texts. Otherwise keep `T0_UNRESOLVED` and identify the missin"
+      ],
+      [
+        "L87",
+        "agents for original PC and T0 tracing, PC-X and variant reconcili"
+      ],
+      [
+        "L152",
+        "sters and add original PC, T0, clauses, aliases and any missing r"
+      ],
+      [
+        "L243",
+        "ns, original PC inventory, T0 ruling, aliases, dependency graph,"
+      ]
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/SOLVABILITY-BASIS/kit/README.md": [
+      [
+        "L10",
+        "ble overlaps. Original PC, T0, clauses, aliases and later discove"
+      ]
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/SOLVABILITY-BASIS/sources/README.md": [
+      [
+        "L9",
+        "s. See [pc.md](pc/pc.md), [T0 evidence](pc/t0.json) and the targe"
+      ],
+      [
+        "L9",
+        "c/pc.md), [T0 evidence](pc/t0.json) and the targeted [T3(ii)](t3/"
+      ],
+      [
+        "L17",
+        "lved coverage No distinct T0 or authoritative alias was located"
+      ]
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/SOLVABILITY-BASIS/sources/pc/pc.md": [
+      [
+        "L3",
+        "tion problem is warranted. T0 remains unresolved. [Inventory](in"
+      ],
+      [
+        "L11",
+        "nd governing trees. [Scan](t0.json) records each local PDF hash."
+      ],
+      [
+        "L52",
+        "pecified calculations. ## T0_UNRESOLVED Run `python t0.py \"$HOM"
+      ],
+      [
+        "L54",
+        "T0_UNRESOLVED Run `python t0.py \"$HOME/Downloads\" > t0-recheck.j"
+      ],
+      [
+        "L54",
+        "t0.py \"$HOME/Downloads\" > t0-recheck.json` with PyMuPDF in a loc"
+      ],
+      [
+        "L54",
+        "roduced. [Frozen evidence](t0.json) includes versions, counts, ha"
+      ],
+      [
+        "L54",
+        "X subscripts, and variants T0, T00, Theorem 0, Thm. zero, zeroth"
+      ],
+      [
+        "L54",
+        "bscripts, and variants T0, T00, Theorem 0, Thm. zero, zeroth theor"
+      ],
+      [
+        "L54",
+        "pts, and variants T0, T00, Theorem 0, Thm. zero, zeroth theorem and rela"
+      ],
+      [
+        "L54",
+        "riants T0, T00, Theorem 0, Thm. zero, zeroth theorem and related spellin"
+      ],
+      [
+        "L54",
+        "T00, Theorem 0, Thm. zero, zeroth theorem and related spellings. T01 is exclu"
+      ],
+      [
+        "L58",
+        "urn identifiers ending in |t0. Of the 37 other hits, 13 Git match"
+      ],
+      [
+        "L58",
+        "ance timing. One uppercase T0 in `Experiment/Stage-3-Positive-XAC"
+      ],
+      [
+        "L58",
+        "supplies either a distinct theorem zero or an explicit equivalence to anoth"
+      ]
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/SOLVABILITY-BASIS/verification/README.md": [
+      [
+        "L8",
+        "reserved, machine-specific T0 search. A quick option `--quick` om"
+      ]
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/evidence/papers/PC-X-Foundations-of-Solvability.pdf": [
+      [
+        "p8",
+        "identifiers or documents. T0_UNRESOLVED and the earlier separat"
+      ],
+      [
+        "p44",
+        "ills pattern 1,3 T,T –,3 F,T 0,3 T,F –,4 F,F Thus the attempted de"
+      ],
+      [
+        "p92",
+        "reserved, machine-specific T0 search. A quick option --quick omit"
+      ],
+      [
+        "p97",
+        "irical reports. See pc.md, T0 evidence and the targeted T3(ii), P"
+      ],
+      [
+        "p97",
+        "olved coverage No distinct T0 or authoritative alias was located"
+      ],
+      [
+        "p98",
+        "tion problem is warranted. T0 remains unresolved. Inventory conta"
+      ],
+      [
+        "p100",
+        "he specified calculations. T0_UNRESOLVED Run python t0.py \"$HOME/"
+      ],
+      [
+        "p100",
+        ". T0_UNRESOLVED Run python t0.py \"$HOME/​Downloads\" > t0-recheck."
+      ],
+      [
+        "p100",
+        "t0.py \"$HOME/​Downloads\" > t0-recheck.json with PyMuPDF in a loca"
+      ],
+      [
+        "p100",
+        "X subscripts, and variants T0, T00, Theorem 0, Thm. zero, zeroth"
+      ],
+      [
+        "p100",
+        "bscripts, and variants T0, T00, Theorem 0, Thm. zero, zeroth theo"
+      ],
+      [
+        "p100",
+        "pts, and variants T0, T00, Theorem 0, Thm. zero, zeroth theorem and rel"
+      ],
+      [
+        "p100",
+        "riants T0, T00, Theorem 0, Thm. zero, zeroth theorem and related spelli"
+      ],
+      [
+        "p100",
+        "urn identifiers ending in |t0. Of the 37 other hits, 13 Git match"
+      ],
+      [
+        "p100",
+        "nce timing. One uppercase T0 in Experiment/​Stage-​3-​Positive-​"
+      ],
+      [
+        "p100",
+        "supplies either a distinct theorem zero or an explicit equivalence to anot"
+      ],
+      [
+        "p156",
+        "ble overlaps. Original PC, T0, clauses, aliases and later discov"
+      ],
+      [
+        "p162",
+        "el the bound is exact. sup T: 0<CF(T)<∞ CG(T) CF(T) = max B∈GN(B) ="
+      ],
+      [
+        "p166",
+        "ive statement or alias for T0 and any separately identi­ fiable e"
+      ],
+      [
+        "p166",
+        "plied checker reproduced. T0 search negatives retained. • 19:55:"
+      ],
+      [
+        "p167",
+        "ruction, original PC P01–7 T0 atlas / v1 · adjudicated Source rec"
+      ]
+    ],
+    "Downloads/PC-X-Four-Gaps-Research-Kit.zip!PC-X-Four-Gaps/SHA256SUMS.txt": [
+      [
+        "L80",
+        "LVABILITY-BASIS/sources/pc/t0.json 1bc571d41108dfdb3abf75842d47c0"
+      ],
+      [
+        "L81",
+        "LVABILITY-BASIS/sources/pc/t0.py 0226496e5df33a8ea3efd8505e868788"
+      ]
+    ],
+    "Downloads/PC-X-Solvability-Codex-Kit.zip!PC-X-Foundations-of-Solvability-Codex-Prompt.md": [
+      [
+        "L58",
+        "n identifiable. **Resolve T0 explicitly.** Search for T0, T00, T"
+      ],
+      [
+        "L58",
+        "0 explicitly.** Search for T0, T00, Theorem 0 and equivalent labe"
+      ],
+      [
+        "L58",
+        "plicitly.** Search for T0, T00, Theorem 0 and equivalent labels as"
+      ],
+      [
+        "L58",
+        "tly.** Search for T0, T00, Theorem 0 and equivalent labels as whole iden"
+      ],
+      [
+        "L58",
+        "exact source of a distinct T0 or prove an alias from the texts. O"
+      ],
+      [
+        "L58",
+        "the texts. Otherwise keep `T0_UNRESOLVED` and identify the missin"
+      ],
+      [
+        "L87",
+        "agents for original PC and T0 tracing, PC-X and variant reconcili"
+      ],
+      [
+        "L152",
+        "sters and add original PC, T0, clauses, aliases and any missing r"
+      ],
+      [
+        "L243",
+        "ns, original PC inventory, T0 ruling, aliases, dependency graph,"
+      ]
+    ],
+    "Downloads/PC-X-Solvability-Codex-Kit.zip!README.md": [
+      [
+        "L10",
+        "ble overlaps. Original PC, T0, clauses, aliases and later discove"
+      ]
+    ],
+    "2764912386f012da2b34d3f859c798f3e6e4916a EXPERIMENTS/EXP-X17/controller/CONTROL-FORECASTS.md": [
+      [
+        "L3",
+        "\\(\\varepsilon=3/8\\), and \\(t_0=\\theta/4+\\beta\\). | Control | Alte"
+      ],
+      [
+        "L14",
+        "ts \\(a=1\\) precisely on \\([t_0,t_0+1/16)\\) after reading the prote"
+      ],
+      [
+        "L14",
+        "(a=1\\) precisely on \\([t_0,t_0+1/16)\\) after reading the protected"
+      ],
+      [
+        "L14",
+        "nditional issued risk is \\(t_0+1/16\\), and the conditional violati"
+      ]
+    ],
+    "c0361d4bb592a945205e09cf4c657358c9570453 README.md": [
+      [
+        "L21",
+        "The source history leaves T0 and the earlier separate extension"
+      ]
+    ],
+    "9d2487546f8eb80c4ee1103cd145a6f8dde08ea1 RESEARCH/SOLVABILITY-BASIS/FINAL-REPORT.md": [
+      [
+        "L53",
+        "dentifiers or documents.** T0_UNRESOLVED and the earlier separate"
+      ]
+    ],
+    "ad46b251d5439f8279341e47d430ace8174e781e RESEARCH/SOLVABILITY-BASIS/JOBS.csv": [
+      [
+        "L2",
+        "ruction, original PC P01–7 T0\",sources/pc,adjudicated,/root/pc,\"i"
+      ],
+      [
+        "L2",
+        ".md,pc_check.py,replay.txt,t0.json,t0.py\" atlas,v1,\"Source recon"
+      ],
+      [
+        "L2",
+        "heck.py,replay.txt,t0.json,t0.py\" atlas,v1,\"Source reconstructio"
+      ]
+    ],
+    "dfa14bb08d1193c13f20c621077faa65e105d415 RESEARCH/SOLVABILITY-BASIS/PC-X-Solvability-Basis.zip!SOLVABILITY-BASIS/FINAL-REPORT.md": [
+      [
+        "L53",
+        "dentifiers or documents.** T0_UNRESOLVED and the earlier separate"
+      ]
+    ],
+    "dfa14bb08d1193c13f20c621077faa65e105d415 RESEARCH/SOLVABILITY-BASIS/PC-X-Solvability-Basis.zip!SOLVABILITY-BASIS/JOBS.csv": [
+      [
+        "L2",
+        "ruction, original PC P01–7 T0\",sources/pc,adjudicated,/root/pc,\"i"
+      ],
+      [
+        "L2",
+        ".md,pc_check.py,replay.txt,t0.json,t0.py\" atlas,v1,\"Source recon"
+      ],
+      [
+        "L2",
+        "heck.py,replay.txt,t0.json,t0.py\" atlas,v1,\"Source reconstructio"
+      ]
+    ],
+    "dfa14bb08d1193c13f20c621077faa65e105d415 RESEARCH/SOLVABILITY-BASIS/PC-X-Solvability-Basis.zip!SOLVABILITY-BASIS/kit/PC-X-Foundations-of-Solvability-Codex-Prompt.md": [
+      [
+        "L58",
+        "n identifiable. **Resolve T0 explicitly.** Search for T0, T00, T"
+      ],
+      [
+        "L58",
+        "0 explicitly.** Search for T0, T00, Theorem 0 and equivalent labe"
+      ],
+      [
+        "L58",
+        "plicitly.** Search for T0, T00, Theorem 0 and equivalent labels as"
+      ],
+      [
+        "L58",
+        "tly.** Search for T0, T00, Theorem 0 and equivalent labels as whole iden"
+      ],
+      [
+        "L58",
+        "exact source of a distinct T0 or prove an alias from the texts. O"
+      ],
+      [
+        "L58",
+        "the texts. Otherwise keep `T0_UNRESOLVED` and identify the missin"
+      ],
+      [
+        "L87",
+        "agents for original PC and T0 tracing, PC-X and variant reconcili"
+      ],
+      [
+        "L152",
+        "sters and add original PC, T0, clauses, aliases and any missing r"
+      ],
+      [
+        "L243",
+        "ns, original PC inventory, T0 ruling, aliases, dependency graph,"
+      ]
+    ],
+    "dfa14bb08d1193c13f20c621077faa65e105d415 RESEARCH/SOLVABILITY-BASIS/PC-X-Solvability-Basis.zip!SOLVABILITY-BASIS/kit/README.md": [
+      [
+        "L10",
+        "ble overlaps. Original PC, T0, clauses, aliases and later discove"
+      ]
+    ],
+    "dfa14bb08d1193c13f20c621077faa65e105d415 RESEARCH/SOLVABILITY-BASIS/PC-X-Solvability-Basis.zip!SOLVABILITY-BASIS/Path.md": [
+      [
+        "L7",
+        "pplied checker reproduced. T0 search negatives retained. - 19:55:"
+      ]
+    ],
+    "dfa14bb08d1193c13f20c621077faa65e105d415 RESEARCH/SOLVABILITY-BASIS/PC-X-Solvability-Basis.zip!SOLVABILITY-BASIS/sources/pc/pc.md": [
+      [
+        "L3",
+        "tion problem is warranted. T0 remains unresolved. [Inventory](in"
+      ],
+      [
+        "L11",
+        "nd governing trees. [Scan](t0.json) records each local PDF hash."
+      ],
+      [
+        "L52",
+        "pecified calculations. ## T0_UNRESOLVED Run `python t0.py \"$HOM"
+      ],
+      [
+        "L54",
+        "T0_UNRESOLVED Run `python t0.py \"$HOME/Downloads\" > t0-recheck.j"
+      ],
+      [
+        "L54",
+        "t0.py \"$HOME/Downloads\" > t0-recheck.json` with PyMuPDF in a loc"
+      ],
+      [
+        "L54",
+        "roduced. [Frozen evidence](t0.json) includes versions, counts, ha"
+      ],
+      [
+        "L54",
+        "X subscripts, and variants T0, T00, Theorem 0, Thm. zero, zeroth"
+      ],
+      [
+        "L54",
+        "bscripts, and variants T0, T00, Theorem 0, Thm. zero, zeroth theor"
+      ],
+      [
+        "L54",
+        "pts, and variants T0, T00, Theorem 0, Thm. zero, zeroth theorem and rela"
+      ],
+      [
+        "L54",
+        "riants T0, T00, Theorem 0, Thm. zero, zeroth theorem and related spellin"
+      ],
+      [
+        "L54",
+        "T00, Theorem 0, Thm. zero, zeroth theorem and related spellings. T01 is exclu"
+      ],
+      [
+        "L58",
+        "urn identifiers ending in |t0. Of the 37 other hits, 13 Git match"
+      ],
+      [
+        "L58",
+        "ance timing. One uppercase T0 in `Experiment/Stage-3-Positive-XAC"
+      ],
+      [
+        "L58",
+        "supplies either a distinct theorem zero or an explicit equivalence to anoth"
+      ]
+    ],
+    "dfa14bb08d1193c13f20c621077faa65e105d415 RESEARCH/SOLVABILITY-BASIS/PC-X-Solvability-Basis.zip!SOLVABILITY-BASIS/sources/README.md": [
+      [
+        "L9",
+        "s. See [pc.md](pc/pc.md), [T0 evidence](pc/t0.json) and the targe"
+      ],
+      [
+        "L9",
+        "c/pc.md), [T0 evidence](pc/t0.json) and the targeted [T3(ii)](t3/"
+      ],
+      [
+        "L17",
+        "lved coverage No distinct T0 or authoritative alias was located"
+      ]
+    ],
+    "dfa14bb08d1193c13f20c621077faa65e105d415 RESEARCH/SOLVABILITY-BASIS/PC-X-Solvability-Basis.zip!SOLVABILITY-BASIS/verification/README.md": [
+      [
+        "L8",
+        "reserved, machine-specific T0 search. A quick option `--quick` om"
+      ]
+    ],
+    "dfa14bb08d1193c13f20c621077faa65e105d415 RESEARCH/SOLVABILITY-BASIS/PC-X-Solvability-Basis.zip!SOLVABILITY-BASIS/WorkPlan.md": [
+      [
+        "L8",
+        "ive statement or alias for T0 and any separately identifiable ear"
+      ]
+    ],
+    "e641e9507272bb06b049e39146f6bc55acc16c45 RESEARCH/SOLVABILITY-BASIS/Path.md": [
+      [
+        "L7",
+        "pplied checker reproduced. T0 search negatives retained. - 19:55:"
+      ]
+    ],
+    "9e688354bb63558c3fe0c414374e691be5ceeefb RESEARCH/SOLVABILITY-BASIS/WorkPlan.md": [
+      [
+        "L8",
+        "ive statement or alias for T0 and any separately identifiable ear"
+      ]
+    ],
+    "343a3dae321a13dc047d22c2eb01073af817b579 RESEARCH/SOLVABILITY-BASIS/dispatch.json": [
+      [
+        "L2",
+        "on, original PC P01\\u20137 T0 | sources/pc\", \"atlas\": \"Source"
+      ]
+    ],
+    "dbe73d1edf261ae352a5b6bef2d92afa806fea19 RESEARCH/SOLVABILITY-BASIS/kit/PC-X-Foundations-of-Solvability-Codex-Prompt.md": [
+      [
+        "L58",
+        "n identifiable. **Resolve T0 explicitly.** Search for T0, T00, T"
+      ],
+      [
+        "L58",
+        "0 explicitly.** Search for T0, T00, Theorem 0 and equivalent labe"
+      ],
+      [
+        "L58",
+        "plicitly.** Search for T0, T00, Theorem 0 and equivalent labels as"
+      ],
+      [
+        "L58",
+        "tly.** Search for T0, T00, Theorem 0 and equivalent labels as whole iden"
+      ],
+      [
+        "L58",
+        "exact source of a distinct T0 or prove an alias from the texts. O"
+      ],
+      [
+        "L58",
+        "the texts. Otherwise keep `T0_UNRESOLVED` and identify the missin"
+      ],
+      [
+        "L87",
+        "agents for original PC and T0 tracing, PC-X and variant reconcili"
+      ],
+      [
+        "L152",
+        "sters and add original PC, T0, clauses, aliases and any missing r"
+      ],
+      [
+        "L243",
+        "ns, original PC inventory, T0 ruling, aliases, dependency graph,"
+      ]
+    ],
+    "9515be9f814d720b2ec570beb0a0c81265addd11 RESEARCH/SOLVABILITY-BASIS/kit/README.md": [
+      [
+        "L10",
+        "ble overlaps. Original PC, T0, clauses, aliases and later discove"
+      ]
+    ],
+    "557d393bc1a895d742c60f9a124802a5777e0f41 RESEARCH/SOLVABILITY-BASIS/sources/README.md": [
+      [
+        "L9",
+        "s. See [pc.md](pc/pc.md), [T0 evidence](pc/t0.json) and the targe"
+      ],
+      [
+        "L9",
+        "c/pc.md), [T0 evidence](pc/t0.json) and the targeted [T3(ii)](t3/"
+      ],
+      [
+        "L17",
+        "lved coverage No distinct T0 or authoritative alias was located"
+      ]
+    ],
+    "75a7657550235c98696074e30502bd2f298e7e26 RESEARCH/SOLVABILITY-BASIS/sources/pc/pc.md": [
+      [
+        "L3",
+        "tion problem is warranted. T0 remains unresolved. [Inventory](in"
+      ],
+      [
+        "L11",
+        "nd governing trees. [Scan](t0.json) records each local PDF hash."
+      ],
+      [
+        "L52",
+        "pecified calculations. ## T0_UNRESOLVED Run `python t0.py \"$HOM"
+      ],
+      [
+        "L54",
+        "T0_UNRESOLVED Run `python t0.py \"$HOME/Downloads\" > t0-recheck.j"
+      ],
+      [
+        "L54",
+        "t0.py \"$HOME/Downloads\" > t0-recheck.json` with PyMuPDF in a loc"
+      ],
+      [
+        "L54",
+        "roduced. [Frozen evidence](t0.json) includes versions, counts, ha"
+      ],
+      [
+        "L54",
+        "X subscripts, and variants T0, T00, Theorem 0, Thm. zero, zeroth"
+      ],
+      [
+        "L54",
+        "bscripts, and variants T0, T00, Theorem 0, Thm. zero, zeroth theor"
+      ],
+      [
+        "L54",
+        "pts, and variants T0, T00, Theorem 0, Thm. zero, zeroth theorem and rela"
+      ],
+      [
+        "L54",
+        "riants T0, T00, Theorem 0, Thm. zero, zeroth theorem and related spellin"
+      ],
+      [
+        "L54",
+        "T00, Theorem 0, Thm. zero, zeroth theorem and related spellings. T01 is exclu"
+      ],
+      [
+        "L58",
+        "urn identifiers ending in |t0. Of the 37 other hits, 13 Git match"
+      ],
+      [
+        "L58",
+        "ance timing. One uppercase T0 in `Experiment/Stage-3-Positive-XAC"
+      ],
+      [
+        "L58",
+        "supplies either a distinct theorem zero or an explicit equivalence to anoth"
+      ]
+    ],
+    "c7219d9b3f5c39a3fe757d65ac1aef4a01c979f8 RESEARCH/SOLVABILITY-BASIS/sources/pc/t0.json": [
+      [
+        "L141",
+        ", \"line 3\", \"t_0\", \"md), \\\\(\\\\varepsilon=3/8\\"
+      ],
+      [
+        "L142",
+        "\\varepsilon=3/8\\\\), and \\\\(t_0=\\\\theta/4+\\\\beta\\\\). | Control | Al"
+      ],
+      [
+        "L147",
+        "\"line 14\", \"t_0\", \"er sets \\\\(a=1\\\\) precise"
+      ],
+      [
+        "L148",
+        "\\\\(a=1\\\\) precisely on \\\\([t_0,t_0+1/16)\\\\) after reading the prot"
+      ],
+      [
+        "L148",
+        "=1\\\\) precisely on \\\\([t_0,t_0+1/16)\\\\) after reading the protecte"
+      ],
+      [
+        "L153",
+        "\"line 14\", \"t_0\", \"ets \\\\(a=1\\\\) precisely o"
+      ],
+      [
+        "L154",
+        "\\\\(a=1\\\\) precisely on \\\\([t_0,t_0+1/16)\\\\) after reading the prot"
+      ],
+      [
+        "L154",
+        "=1\\\\) precisely on \\\\([t_0,t_0+1/16)\\\\) after reading the protecte"
+      ],
+      [
+        "L159",
+        "\"line 14\", \"t_0\", \"unconditional issued risk"
+      ],
+      [
+        "L160",
+        "ditional issued risk is \\\\(t_0+1/16\\\\), and the conditional violat"
+      ],
+      [
+        "L165",
+        "\"line 13\", \"t0\", \"un. For each case, let ti"
+      ],
+      [
+        "L166",
+        "or each case, let tickets `t0, t1` and attestations `v0, v1` stan"
+      ],
+      [
+        "L171",
+        "\"line 13\", \"t0\", \". The history universe is"
+      ],
+      [
+        "L172",
+        "history universe is `[], [t0], [t1], [v0], [v1], [t0,v0], [t1,v1"
+      ],
+      [
+        "L172",
+        ", [t0], [t1], [v0], [v1], [t0,v0], [t1,v1]`. Each\" ], ["
+      ],
+      [
+        "L177",
+        "\"line 13\", \"t0\", \"s `[], [t0], [t1], [v0],"
+      ],
+      [
+        "L178",
+        "\"t0\", \"s `[], [t0], [t1], [v0], [v1], [t0,v0], [t1,v1"
+      ],
+      [
+        "L178",
+        ", [t0], [t1], [v0], [v1], [t0,v0], [t1,v1]`. Each world is compat"
+      ],
+      [
+        "L183",
+        "\"line 16\", \"t0\", \"d the initial renderer gr"
+      ],
+      [
+        "L184",
+        "initial renderer groups `[t0]` and `[t1]`. `publish` leaves admi"
+      ],
+      [
+        "L189",
+        "\"line 61\", \"t_0\", \"te separation Use $U=\\\\{h"
+      ],
+      [
+        "L190",
+        "paration Use $U=\\\\{h_0,h_1,t_0,t_1\\\\}$, with both histories indexe"
+      ],
+      [
+        "L195",
+        "\"line 61\", \"t_0\", \"e partition is $\\\\{\\\\{h_0"
+      ],
+      [
+        "L196",
+        "on is $\\\\{\\\\{h_0,h_1\\\\},\\\\{t_0\\\\},\\\\{t_1\\\\}\\\\}$. At entry $H=h_0$."
+      ],
+      [
+        "L201",
+        "\"line 63\", \"t_0\", \"pen and correctly certify"
+      ],
+      [
+        "L202",
+        "nd correctly certify both $t_0,t_1$. Its cell at $h_i$ therefore n"
+      ],
+      [
+        "L207",
+        "\"line 210\", \"t0\", \"else F(0))) def utility()"
+      ],
+      [
+        "L208",
+        "else F(0))) def utility(): t0,t1,t2,t3=(F(1,8),F(1,4),F(3,4),F(7,"
+      ],
+      [
+        "L213",
+        "\"line 233\", \"t0\", \"t('LR',range(2),(F(0),F(1"
+      ],
+      [
+        "L214",
+        "',range(2),(F(0),F(1,32)),(t0,t1,t2,t3))] for v in dat\" ],"
+      ],
+      [
+        "L219",
+        "\"line 225\", \"t0\", \"= task_id.split(\\\":\\\")[0]"
+      ],
+      [
+        "L220",
+        "\"= task_id.split(\\\":\\\")[0] t0 = time.perf_counter() successors, t"
+      ],
+      [
+        "L225",
+        "\"line 238\", \"t0\", \"elapsed = time.perf_count"
+      ],
+      [
+        "L226",
+        "ed = time.perf_counter() - t0 multi_action = n_viable >= 2 and le"
+      ],
+      [
+        "L231",
+        ", \"line 7\", \"T0\", \"ty. CM4 split-transaction"
+      ],
+      [
+        "L232",
+        "M4 split-transaction Atom: T0 Detail feedback into experimenter w"
+      ],
+      [
+        "L237",
+        ", \"page 5\", \"T: 0\", \"s model the bound is exac"
+      ],
+      [
+        "L238",
+        "el the bound is exact. sup T: 0<CF (T) < ∞ CG(T) CF(T) = max B∈G N("
+      ],
+      [
+        "L243",
+        ", \"page 5\", \"T: 0\", \"s model the bound is exac"
+      ],
+      [
+        "L244",
+        "el the bound is exact. sup T: 0<CF (T) < ∞ CG(T) CF(T) = max B∈G N("
+      ],
+      [
+        "L249",
+        "\"line 58\", \"T0\", \"lusion identifiable. **Re"
+      ],
+      [
+        "L250",
+        "on identifiable. **Resolve T0 explicitly.** Search for T0, T00, T"
+      ],
+      [
+        "L250",
+        "0 explicitly.** Search for T0, T00, Theorem 0\" ], ["
+      ],
+      [
+        "L250",
+        "plicitly.** Search for T0, T00, Theorem 0\" ], [ \""
+      ],
+      [
+        "L250",
+        "tly.** Search for T0, T00, Theorem 0\" ], [ \"PC-X-Founda"
+      ],
+      [
+        "L255",
+        "\"line 58\", \"T0\", \"lve T0 explicitly.** Sear"
+      ],
+      [
+        "L256",
+        ", \"T0\", \"lve T0 explicitly.** Search for T0, T00, T"
+      ],
+      [
+        "L256",
+        "0 explicitly.** Search for T0, T00, Theorem 0 and equivalent labe"
+      ],
+      [
+        "L256",
+        "plicitly.** Search for T0, T00, Theorem 0 and equivalent labels as"
+      ],
+      [
+        "L256",
+        "tly.** Search for T0, T00, Theorem 0 and equivalent labels as who\""
+      ],
+      [
+        "L261",
+        "\"line 58\", \"T00\", \"T0 explicitly.** Search f"
+      ],
+      [
+        "L262",
+        "58\", \"T00\", \"T0 explicitly.** Search for T0, T00, T"
+      ],
+      [
+        "L262",
+        "0 explicitly.** Search for T0, T00, Theorem 0 and equivalent labe"
+      ],
+      [
+        "L262",
+        "plicitly.** Search for T0, T00, Theorem 0 and equivalent labels as"
+      ],
+      [
+        "L262",
+        "tly.** Search for T0, T00, Theorem 0 and equivalent labels as whole id\""
+      ],
+      [
+        "L267",
+        "\"line 58\", \"Theorem 0\", \"plicitly.** Search for T0"
+      ],
+      [
+        "L268",
+        "\"plicitly.** Search for T0, T00, Theorem 0 and equivalent labe"
+      ],
+      [
+        "L268",
+        "plicitly.** Search for T0, T00, Theorem 0 and equivalent labels as"
+      ],
+      [
+        "L268",
+        "tly.** Search for T0, T00, Theorem 0 and equivalent labels as whole iden"
+      ],
+      [
+        "L273",
+        "\"line 58\", \"T0\", \"the exact source of a dis"
+      ],
+      [
+        "L274",
+        "exact source of a distinct T0 or prove an alias from the texts. O"
+      ],
+      [
+        "L279",
+        "\"line 58\", \"T0\", \"from the texts. Otherwise"
+      ],
+      [
+        "L280",
+        "the texts. Otherwise keep `T0_UNRESOLVED` and identify the missin"
+      ],
+      [
+        "L285",
+        "\"line 87\", \"T0\", \"rate agents for original"
+      ],
+      [
+        "L286",
+        "agents for original PC and T0 tracing, PC-X and variant reconcili"
+      ],
+      [
+        "L291",
+        "\"line 152\", \"T0\", \"registers and add origina"
+      ],
+      [
+        "L292",
+        "sters and add original PC, T0, clauses, aliases and any missing r"
+      ],
+      [
+        "L297",
+        "\"line 243\", \"T0\", \"ce pins, original PC inve"
+      ],
+      [
+        "L298",
+        "ns, original PC inventory, T0 ruling, aliases, dependency graph,"
+      ],
+      [
+        "L303",
+        "\"line 58\", \"T0\", \"lusion identifiable. **Re"
+      ],
+      [
+        "L304",
+        "on identifiable. **Resolve T0 explicitly.** Search for T0, T00, T"
+      ],
+      [
+        "L304",
+        "0 explicitly.** Search for T0, T00, Theorem 0\" ], ["
+      ],
+      [
+        "L304",
+        "plicitly.** Search for T0, T00, Theorem 0\" ], [ \""
+      ],
+      [
+        "L304",
+        "tly.** Search for T0, T00, Theorem 0\" ], [ \"PC-X-Solvab"
+      ],
+      [
+        "L309",
+        "\"line 58\", \"T0\", \"lve T0 explicitly.** Sear"
+      ],
+      [
+        "L310",
+        ", \"T0\", \"lve T0 explicitly.** Search for T0, T00, T"
+      ],
+      [
+        "L310",
+        "0 explicitly.** Search for T0, T00, Theorem 0 and equivalent labe"
+      ],
+      [
+        "L310",
+        "plicitly.** Search for T0, T00, Theorem 0 and equivalent labels as"
+      ],
+      [
+        "L310",
+        "tly.** Search for T0, T00, Theorem 0 and equivalent labels as who\""
+      ],
+      [
+        "L315",
+        "\"line 58\", \"T00\", \"T0 explicitly.** Search f"
+      ],
+      [
+        "L316",
+        "58\", \"T00\", \"T0 explicitly.** Search for T0, T00, T"
+      ],
+      [
+        "L316",
+        "0 explicitly.** Search for T0, T00, Theorem 0 and equivalent labe"
+      ],
+      [
+        "L316",
+        "plicitly.** Search for T0, T00, Theorem 0 and equivalent labels as"
+      ],
+      [
+        "L316",
+        "tly.** Search for T0, T00, Theorem 0 and equivalent labels as whole id\""
+      ],
+      [
+        "L321",
+        "\"line 58\", \"Theorem 0\", \"plicitly.** Search for T0"
+      ],
+      [
+        "L322",
+        "\"plicitly.** Search for T0, T00, Theorem 0 and equivalent labe"
+      ],
+      [
+        "L322",
+        "plicitly.** Search for T0, T00, Theorem 0 and equivalent labels as"
+      ],
+      [
+        "L322",
+        "tly.** Search for T0, T00, Theorem 0 and equivalent labels as whole iden"
+      ],
+      [
+        "L327",
+        "\"line 58\", \"T0\", \"the exact source of a dis"
+      ],
+      [
+        "L328",
+        "exact source of a distinct T0 or prove an alias from the texts. O"
+      ],
+      [
+        "L333",
+        "\"line 58\", \"T0\", \"from the texts. Otherwise"
+      ],
+      [
+        "L334",
+        "the texts. Otherwise keep `T0_UNRESOLVED` and identify the missin"
+      ],
+      [
+        "L339",
+        "\"line 87\", \"T0\", \"rate agents for original"
+      ],
+      [
+        "L340",
+        "agents for original PC and T0 tracing, PC-X and variant reconcili"
+      ],
+      [
+        "L345",
+        "\"line 152\", \"T0\", \"registers and add origina"
+      ],
+      [
+        "L346",
+        "sters and add original PC, T0, clauses, aliases and any missing r"
+      ],
+      [
+        "L351",
+        "\"line 243\", \"T0\", \"ce pins, original PC inve"
+      ],
+      [
+        "L352",
+        "ns, original PC inventory, T0 ruling, aliases, dependency graph,"
+      ],
+      [
+        "L357",
+        "\"line 10\", \"T0\", \"possible overlaps. Origin"
+      ],
+      [
+        "L358",
+        "ble overlaps. Original PC, T0, clauses, aliases and later discove"
+      ]
+    ],
+    "37eecfa721439fb7bfba9f406edb34791b392ba6 RESEARCH/SOLVABILITY-BASIS/sources/pc/t0.py": [
+      [
+        "L16",
+        "nd-alone labels, including T_{0}, T-00, Thm. zero and math/subscrip"
+      ],
+      [
+        "L16",
+        "e labels, including T_{0}, T-00, Thm. zero and math/subscript glyph"
+      ],
+      [
+        "L16",
+        "ls, including T_{0}, T-00, Thm. zero and math/subscript glyphs. pat = r"
+      ],
+      [
+        "L30",
+        "/\" in key and m.group(0)==\"t0\" and text[m.start()-1:m.start()]==\""
+      ]
+    ],
+    "b828834925788f3474574b54eefbcb1119b63a7d RESEARCH/SOLVABILITY-BASIS/verification/README.md": [
+      [
+        "L8",
+        "reserved, machine-specific T0 search. A quick option `--quick` om"
+      ]
+    ],
+    "99d061cd8c05f7a6187e42fedf12c02572c58d00 RESEARCH/T31-T40/experiments/EXP-X21/independent/oracle.py": [
+      [
+        "L210",
+        "F(0))) def utility(): t0,t1,t2,t3=(F(1,8),F(1,4),F(3,4),F(7,"
+      ],
+      [
+        "L233",
+        "',range(2),(F(0),F(1,32)),(t0,t1,t2,t3))] for"
+      ]
+    ],
+    "7dff0e131b29b01cf81636486c15d41d33fd1d1c RESEARCH/output/pdf/PC-X-Foundations-of-Solvability.pdf": [
+      [
+        "p8",
+        "identifiers or documents. T0_UNRESOLVED and the earlier separat"
+      ],
+      [
+        "p44",
+        "ills pattern 1,3 T,T –,3 F,T 0,3 T,F –,4 F,F Thus the attempted de"
+      ],
+      [
+        "p92",
+        "reserved, machine-specific T0 search. A quick option --quick omit"
+      ],
+      [
+        "p97",
+        "irical reports. See pc.md, T0 evidence and the targeted T3(ii), P"
+      ],
+      [
+        "p97",
+        "olved coverage No distinct T0 or authoritative alias was located"
+      ],
+      [
+        "p98",
+        "tion problem is warranted. T0 remains unresolved. Inventory conta"
+      ],
+      [
+        "p100",
+        "he specified calculations. T0_UNRESOLVED Run python t0.py \"$HOME/"
+      ],
+      [
+        "p100",
+        ". T0_UNRESOLVED Run python t0.py \"$HOME/​Downloads\" > t0-recheck."
+      ],
+      [
+        "p100",
+        "t0.py \"$HOME/​Downloads\" > t0-recheck.json with PyMuPDF in a loca"
+      ],
+      [
+        "p100",
+        "X subscripts, and variants T0, T00, Theorem 0, Thm. zero, zeroth"
+      ],
+      [
+        "p100",
+        "bscripts, and variants T0, T00, Theorem 0, Thm. zero, zeroth theo"
+      ],
+      [
+        "p100",
+        "pts, and variants T0, T00, Theorem 0, Thm. zero, zeroth theorem and rel"
+      ],
+      [
+        "p100",
+        "riants T0, T00, Theorem 0, Thm. zero, zeroth theorem and related spelli"
+      ],
+      [
+        "p100",
+        "urn identifiers ending in |t0. Of the 37 other hits, 13 Git match"
+      ],
+      [
+        "p100",
+        "nce timing. One uppercase T0 in Experiment/​Stage-​3-​Positive-​"
+      ],
+      [
+        "p100",
+        "supplies either a distinct theorem zero or an explicit equivalence to anot"
+      ],
+      [
+        "p156",
+        "ble overlaps. Original PC, T0, clauses, aliases and later discov"
+      ],
+      [
+        "p162",
+        "el the bound is exact. sup T: 0<CF(T)<∞ CG(T) CF(T) = max B∈GN(B) ="
+      ],
+      [
+        "p166",
+        "ive statement or alias for T0 and any separately identi­ fiable e"
+      ],
+      [
+        "p166",
+        "plied checker reproduced. T0 search negatives retained. • 19:55:"
+      ],
+      [
+        "p167",
+        "ruction, original PC P01–7 T0 atlas / v1 · adjudicated Source rec"
+      ]
+    ],
+    "4fb32c76377c1ec328fed06a163e05a464830bd3 RESEARCH/solvability-volume/README.md": [
+      [
+        "L37",
+        "investigator’s search for T0 depended on local historical materi"
+      ]
+    ],
+    "816330641a8874379126b1cad7b9b80b7caccf46 THEORY-RECONSTRUCTION/VERIFICATION/initial/BLIND-DERIVATION.md": [
+      [
+        "L61",
+        "paration Use $U=\\{h_0,h_1,t_0,t_1\\}$, with both histories indexed"
+      ],
+      [
+        "L61",
+        "tition is $\\{\\{h_0,h_1\\},\\{t_0\\},\\{t_1\\}\\}$. At entry $H=h_0$. A z"
+      ],
+      [
+        "L63",
+        "nd correctly certify both $t_0,t_1$. Its cell at $h_i$ therefore n"
+      ]
+    ],
+    "806f38531c5ccb2372f438edc7dcc01e08c4e824 EXPERIMENTS/EXP-X06/Protocol.md": [
+      [
+        "L13",
+        "or each case, let tickets `t0, t1` and attestations `v0, v1` stan"
+      ],
+      [
+        "L13",
+        "history universe is `[], [t0], [t1], [v0], [v1], [t0,v0], [t1,v1"
+      ],
+      [
+        "L13",
+        ", [t0], [t1], [v0], [v1], [t0,v0], [t1,v1]`. Each world is compat"
+      ],
+      [
+        "L16",
+        "initial renderer groups `[t0]` and `[t1]`. `publish` leaves admi"
+      ]
+    ]
+  }
+}

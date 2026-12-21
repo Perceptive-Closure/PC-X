@@ -1,0 +1,48 @@
+{
+  "prompt": "3df3cdca6794b7676cf28354edf1787989a6822c66ab97e4583284760e052bfd",
+  "pdf": "e5d66ff327525237290516354e75b1d59beebb551158a26e60815f63bb43f248",
+  "sources": [
+    {
+      "commit": "0b181f24e637a0905a6f993cd1bfc48ba6de45da",
+      "path": "PAPER/",
+      "tree": "eaf9bd767ae6a52381628cfa490fd9f2626568d5",
+      "local_head_equal": true
+    },
+    {
+      "commit": "39a0d0e5b3283835094d17603b84e706b968f443",
+      "path": "THEORY-RECONSTRUCTION/",
+      "tree": "eda7ab77e0269e5b25f46e51c44573b246d478c6",
+      "local_head_equal": true
+    },
+    {
+      "commit": "07e91bec6f906eb460f025255e20e8e470adf3f2",
+      "path": "THEORY-GENERALIZATION/",
+      "tree": "74f1a4908c86061a38d75a22c44af16d279436e3",
+      "local_head_equal": true
+    },
+    {
+      "commit": "1842ad6f8de5f7358b59e599d9c31b2a34a760fb",
+      "path": "THEORY-FINAL-FLAGSHIP/",
+      "tree": "3a27567cdb09ab92ef5ccb92e3a587f4bfeaccac",
+      "local_head_equal": true
+    },
+    {
+      "commit": "109eac055f466c609c0dcb9ba880827a0fde675f",
+      "path": "THEORY-FLAGSHIP-GENERALIZATION/",
+      "tree": "e688697d38ce2ba2f049c4a31b17df64d6771da6",
+      "local_head_equal": true
+    },
+    {
+      "commit": "a6bf9cefb59f63b8c9dea59daf7e588a82ba07eb",
+      "path": "EXPERIMENTS/EXP-X16/",
+      "tree": "8f587a5d66c32e5209cceb7bf03e694d818bffdb",
+      "local_head_equal": false
+    },
+    {
+      "commit": "899f29dbdcc6e9a81a32bbaf387c3bf270501b10",
+      "path": "EXPERIMENTS/EXP-X17/",
+      "tree": "1209b084122b145e4360919953dd72e80e517e43",
+      "local_head_equal": true
+    }
+  ]
+}

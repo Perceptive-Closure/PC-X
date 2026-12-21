@@ -1,0 +1,34 @@
+kind,anchor,crosswalk_line,linked_labels,source,source_heading,literal_names_in_dossier
+extension,T03,118,M01.2,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T03/DOSSIER.md,# T03 · Conditional anchored recovery,M01.2
+extension,T07,119,T07.K M02.3,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T07/DOSSIER.md,# T07 · Target versus full-contract identification,T07.K M02.3
+extension,T09,120,M02.2,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T09/DOSSIER.md,# T09 · Static–adaptive acquisition separation,M02.2
+extension,T10,121,M02.1 M02.4 M02.5,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T10/DOSSIER.md,# T10 · Computational hardness and tractability,M02.1 M02.4 M02.5
+extension,T11,122,M01.1 M02.1,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T11/DOSSIER.md,# T11 · Exact nonrectangular partial identification,M01.1 M02.1
+extension,T12,123,M01.1 M02.1,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T12/DOSSIER.md,# T12 · Closure-support and intervention-barrier duality,M01.1 M02.1
+extension,T13,124,M01.1 M01.3 M02.1 M02.4,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T13/DOSSIER.md,# T13 · Constructive ambiguity or certificate,M01.1 M01.3 M02.1 M02.4
+extension,T14,125,M02.1 M02.5 M03.2,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T14/DOSSIER.md,# T14 · Counterexample-guided minimum audit synthesis,M02.1 M02.5 M03.2
+extension,T15,126,M04.2,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T15/DOSSIER.md,# T15 · Evaluation-to-deployment non-identifiability,M04.2
+extension,T16,127,M01.3 M04.1,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T16/DOSSIER.md,# T16 · Implementation-relative alignment non-identifiability,M01.3 M04.1
+extension,T18,128,M03.1,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T18/DOSSIER.md,# T18 · Anchored evaluation-to-deployment transport,M03.1
+extension,T19,129,M03.1,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T19/DOSSIER.md,# T19 · Sharp deployment-risk and threshold identification,M03.1
+extension,T20,130,M03.1,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T20/DOSSIER.md,# T20 · Uncovered-context generalization limits,M03.1
+extension,T22,131,M02.3 M04.1 M04.4,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T22/DOSSIER.md,# T22 · Information-theoretic audit complexity,M02.3 M04.1 M04.4
+extension,T23,132,M04.1 M04.2 M04.3 M04.4,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T23/DOSSIER.md,# T23 · Confidence-certified adaptive identification,M04.1
+extension,T24,133,M04.1 M04.2 M04.3 M04.4,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T24/DOSSIER.md,# T24 · Evaluation-aware and adversarial audit complexity,M04.1
+extension,T25,134,T25.J,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T25/DOSSIER.md,# T25 · Monitorability identification,T25.J
+extension,T26,135,T26.C,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T26/DOSSIER.md,# T26 · Intervention validity and measurement disturbance,T26.C
+extension,T27,136,T27.J,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T27/DOSSIER.md,# T27 · Multi-agent compositional identification,T27.J
+extension,T29,137,T29.J,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T29/DOSSIER.md,# T29 · Alignment realizability under semantic uncertainty,T29.J
+extension,T30,138,T30.C T30.CG,07e91bec6f906eb460f025255e20e8e470adf3f2:THEORY-GENERALIZATION/THEOREM-EXTENSIONS/T30/DOSSIER.md,# T30 · Constructive governed deployment guarantees,T30.C T30.CG
+presentation,Unrestricted behavior and recovery,11,T01–T03,PAPER/manuscript/sections/identification.tex#L1,B.3,
+presentation,Exact service versus installation identification,12,T07.K,PAPER/manuscript/sections/acquisition.tex#L23,C.20,
+presentation,Counterexample-guided minimum evidence,13,T14,PAPER/manuscript/sections/acquisition.tex#L34,B.14,
+presentation,Deployment-risk intervals and anchors,14,T18 / M03.1–2,PAPER/manuscript/sections/transport.tex#L13,C.11,
+presentation,Fixed-parameter robust synthesis,15,P.G01.1,PAPER/manuscript/sections/transport.tex#L24,E.1,
+presentation,Strategic audit separation,16,A.G1,PAPER/manuscript/sections/strategy.tex#L7,F.1,
+presentation,Minimum sufficient safeguard facts,17,A.G2,PAPER/manuscript/sections/strategy.tex#L34,F.2,
+presentation,Worldwise joint policy vectors,18,T30.U.1,PAPER/manuscript/sections/unified.tex#L7,D.9,
+presentation,Reference and prior-free state representations,19,T30.U.2 / U.G1,PAPER/manuscript/sections/unified.tex#L22,G.1,
+presentation,Certified actual acquisition interval,20,U.G2,PAPER/manuscript/sections/unified.tex#L34,G.2,
+presentation,Common guarded service and counted prelude,21,U.G3,PAPER/manuscript/sections/unified.tex#L52,G.3,
+presentation,Prospective service comparisons,22,X16–X17,PAPER/manuscript/sections/experiments.tex#L1,H,

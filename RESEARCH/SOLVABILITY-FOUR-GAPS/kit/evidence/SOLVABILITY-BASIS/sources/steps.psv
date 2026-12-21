@@ -1,0 +1,32 @@
+T31.v0|#38|restriction|Fix the first move and paste winning children only at prefixes reached under a winning root. Known debit, gate and unit clock are indispensable.
+T31.v1|#61|domain|Induct on phase and time. Quantify forced effects first. Filter every policy at first unrepairable prefix. Pasting uses public recall.
+T32.info|#24|domain|Expand physical occurrences, guard agreement only on histories under the same plan. Pairwise tests cannot witness all conflicts.
+T32.v0|#36|domain|Induct on remaining rank, complement the quantifier over every allowed command. Restrict or paste actual suffixes, never hidden modes.
+T33.v0|#5|negative|Balanced split then a point query distinguishes four routes. Any fixed pair collides, three point tests work, one positive point settles its own route.
+T33.v1|#15|domain|Finite descent gives minimal successful packages. Under pure reads a leaf must avoid each minimal unready set, using actual joint incidences.
+T34.B|#28|domain|Charge reserve and erase-time slots separately, realize adverse answers jointly by Cartesian support and attain by test-first dispatch.
+T34.U1.1|UTILITY-PROOF|domain|Mix deterministic one-bit decisions. Matched endpoints fix the likelihood gain, third endpoint blocks improvement under exposure. Check setup separately.
+T34.v0|#3|negative|A silent feeder can change the physical score despite matching records. One extra forced slot breaks bypass.
+T34.v1|#3|domain|Restrict to the lawful silence strategy and lift by a lossless disabled call. Require both scored maps to preserve every supported successor.
+T35.N1|#27|repair|Clip each error at one and include startup. Multiply successive conditional survival probabilities on matched modes, bound loss by complement.
+T35.transfer|#13|negative|Hidden retained tag makes two commands conflict after the second switch. Repair by a single suffix on the reached residual cell and inert discharged branches only.
+T35.v0|#5|direct|Substitute a strategy already inside the universal quantifier. A new power would change its range.
+T36.P4|#31|domain|Rank belief and physical pairs, uniform supported commands plus positive chance atoms give a geometric block bound. Informed response order matters.
+T36.P5|#43|domain|Pass continuous finite constraints through a diagonal limit of real kernels with one fixed tail envelope. Exact biases need not stay rational.
+T36.R|RESET-PROOF|domain|Iterate the one-reset attractor at nonempty diagonal beliefs. The binary-mask construction forces strict increment until irreversible stall.
+T36.v0|#5|restriction|Finite branching gives a common infinite safety branch of policy prefixes. Finite goals with moving endpoints lack the closure premise.
+T37.v0|#3|negative|Two people require opposite lockers on a common record. Dropping either makes a winner but no common action exists.
+T37.v1|#21|domain|Authenticated selectors force each binding coordinate to survive. Sum only the independent prices with every selector possible.
+T38.dose|#28|domain|Maximize one group at a time by saturating integer capacity, then sum under exact conditional product support for each prefix.
+T38.measurement|#41|restriction|Push the two fixed point modes through the same record map, compare different allocations. Permitting randomized splitting fills intermediate rates.
+T38.v0|#13|negative|Dose (2,0) and (1,1) produce the same green trace. Cross the exposure choice with compliant and deviant routes.
+T39.v0|#5|negative|Buying a relay can delay the only reading past the slot. Positive monotone clauses cannot encode that reversal.
+T39.v1|#15|restriction|Under fixed support, pure enablement and passive projections, exclude the minimal bad cells. Optional free reads matter to inclusion minima.
+T40.F|#95|domain|Each possible late edge needs an endpoint read in advance, then one remaining coordinate suffices. Do not transfer beyond that menu.
+T40.G|#103|domain|One from each pair before intake, one final read at minimum. Compare prepaid upgrade on full bills, not read cost alone.
+T40.R1|RECEIPT-PROOF|domain|Use a common zero prefix for every revision. Kernel inclusion gives linear decoding from the complete stored record including pre-answers.
+T40.R2|ANCHOR-PROOF|domain|Choose consistent reference answers on shared edges. Perturb within each full affine fiber, then factor target through the measurement map.
+T40.R3|#122|domain|Unroll d levels of pure tests and force the entire path before receipt by naming any visited vertex. Joint availability essential.
+T40.R4|ROUND-PROOF|domain|Least-populated child forces geometric charges for path hits. Balance integer level counts. For expected cost contract revealed turns before conditional counting.
+T40.R4.6|ROUND-CAPS|domain|Retain actual per-round capacities and prices when charging geometric level blocks. Witness contiguous blocks for the upper bound.
+T40.v0|#5|domain|Expand the public tree and test every represented interest at each prefix. Glue a common command or supply adverse cover over commands.

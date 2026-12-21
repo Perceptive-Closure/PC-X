@@ -1,0 +1,901 @@
+id,uses
+U001,locks/PC.sha256
+U001,locks/inherit-PC.csv
+U002,locks/PC.sha256
+U002,locks/inherit-PC.csv
+U003,locks/PC.sha256
+U003,locks/inherit-PC.csv
+U004,locks/PC.sha256
+U004,locks/inherit-PC.csv
+U005,locks/PC.sha256
+U005,locks/inherit-PC.csv
+U006,locks/PC.sha256
+U006,locks/inherit-PC.csv
+U007,locks/PC.sha256
+U007,locks/inherit-PC.csv
+U008,locks/PC.sha256
+U008,locks/inherit-PC.csv
+U009,locks/PC.sha256
+U009,locks/inherit-PC.csv
+U010,locks/PC.sha256
+U010,locks/inherit-PC.csv
+U011,locks/PC.sha256
+U011,locks/inherit-PC.csv
+U012,locks/PC.sha256
+U012,locks/inherit-PC.csv
+U013,locks/PC.sha256
+U013,locks/inherit-PC.csv
+U014,locks/PC.sha256
+U014,locks/inherit-PC.csv
+U015,locks/PC.sha256
+U015,locks/inherit-PC.csv
+U016,locks/PC.sha256
+U016,locks/inherit-PC.csv
+U017,locks/PC.sha256
+U017,locks/inherit-PC.csv
+U018,locks/PC.sha256
+U018,locks/inherit-PC.csv
+U019,locks/PC.sha256
+U019,locks/inherit-PC.csv
+U020,locks/PC.sha256
+U020,locks/inherit-PC.csv
+U021,locks/PC.sha256
+U021,locks/inherit-PC.csv
+U022,locks/PC.sha256
+U022,locks/inherit-PC.csv
+U023,locks/PC.sha256
+U023,locks/inherit-PC.csv
+U024,locks/PC.sha256
+U024,locks/inherit-PC.csv
+U025,locks/PC.sha256
+U025,locks/inherit-PC.csv
+U026,locks/PC.sha256
+U026,locks/inherit-PC.csv
+U027,locks/PC.sha256
+U027,locks/inherit-PC.csv
+U028,locks/PC.sha256
+U028,locks/inherit-PC.csv
+U029,locks/PC.sha256
+U029,locks/inherit-PC.csv
+U030,locks/PC.sha256
+U030,locks/inherit-PC.csv
+U031,locks/PC.sha256
+U031,locks/inherit-PC.csv
+U032,locks/PC.sha256
+U032,locks/inherit-PC.csv
+U033,locks/PC.sha256
+U033,locks/inherit-PC.csv
+U034,locks/PC.sha256
+U034,locks/inherit-PC.csv
+U035,locks/PC.sha256
+U035,locks/inherit-PC.csv
+U036,locks/PC.sha256
+U036,locks/inherit-PC.csv
+U037,locks/PC.sha256
+U037,locks/inherit-PC.csv
+U038,locks/PC.sha256
+U038,locks/inherit-PC.csv
+U039,locks/PC.sha256
+U039,locks/inherit-PC.csv
+U040,locks/PC.sha256
+U040,locks/inherit-PC.csv
+U041,locks/PC.sha256
+U041,locks/inherit-PC.csv
+U042,locks/PC.sha256
+U042,locks/inherit-PC.csv
+U043,locks/PC.sha256
+U043,locks/inherit-PC.csv
+U044,locks/PC.sha256
+U044,locks/inherit-PC.csv
+U045,locks/PC.sha256
+U045,locks/inherit-PC.csv
+U046,locks/PC.sha256
+U046,locks/inherit-PC.csv
+U047,locks/PC.sha256
+U047,locks/inherit-PC.csv
+U048,locks/PC.sha256
+U048,locks/inherit-PC.csv
+U049,locks/PC.sha256
+U049,locks/inherit-PC.csv
+U050,locks/PC.sha256
+U050,locks/inherit-PC.csv
+U051,locks/PC.sha256
+U051,locks/inherit-PC.csv
+U052,locks/PC.sha256
+U052,locks/inherit-PC.csv
+U053,locks/PC.sha256
+U053,locks/inherit-PC.csv
+U054,locks/PC.sha256
+U054,locks/inherit-PC.csv
+U055,locks/PC.sha256
+U055,locks/inherit-PC.csv
+U056,locks/PC.sha256
+U056,locks/inherit-PC.csv
+U057,locks/PC.sha256
+U057,locks/inherit-PC.csv
+U058,locks/PC.sha256
+U058,locks/inherit-PC.csv
+U059,locks/PC.sha256
+U059,locks/inherit-PC.csv
+U060,locks/PC.sha256
+U060,locks/inherit-PC.csv
+U061,locks/PC.sha256
+U061,locks/inherit-PC.csv
+U062,locks/PC.sha256
+U062,locks/inherit-PC.csv
+U063,locks/T.sha256
+U063,locks/inherit-T.csv
+U064,locks/T.sha256
+U064,locks/inherit-T.csv
+U065,locks/T.sha256
+U065,locks/inherit-T.csv
+U066,locks/T.sha256
+U066,locks/inherit-T.csv
+U067,locks/T.sha256
+U067,locks/inherit-T.csv
+U068,locks/T.sha256
+U068,locks/inherit-T.csv
+U069,locks/T.sha256
+U069,locks/inherit-T.csv
+U070,locks/T.sha256
+U070,locks/inherit-T.csv
+U071,locks/T.sha256
+U071,locks/inherit-T.csv
+U072,locks/T.sha256
+U072,locks/inherit-T.csv
+U073,locks/T.sha256
+U073,locks/inherit-T.csv
+U074,locks/T.sha256
+U074,locks/inherit-T.csv
+U075,locks/T.sha256
+U075,locks/inherit-T.csv
+U076,locks/T.sha256
+U076,locks/inherit-T.csv
+U077,locks/T.sha256
+U077,locks/inherit-T.csv
+U078,locks/T.sha256
+U078,locks/inherit-T.csv
+U079,locks/T.sha256
+U079,locks/inherit-T.csv
+U080,locks/T.sha256
+U080,locks/inherit-T.csv
+U081,locks/T.sha256
+U081,locks/inherit-T.csv
+U082,locks/T.sha256
+U082,locks/inherit-T.csv
+U083,locks/T.sha256
+U083,locks/inherit-T.csv
+U084,locks/T.sha256
+U084,locks/inherit-T.csv
+U085,locks/T.sha256
+U085,locks/inherit-T.csv
+U086,locks/T.sha256
+U086,locks/inherit-T.csv
+U087,locks/T.sha256
+U087,locks/inherit-T.csv
+U088,locks/T.sha256
+U088,locks/inherit-T.csv
+U089,locks/T.sha256
+U089,locks/inherit-T.csv
+U090,locks/T.sha256
+U090,locks/inherit-T.csv
+U091,locks/T.sha256
+U091,locks/inherit-T.csv
+U092,locks/T.sha256
+U092,locks/inherit-T.csv
+U093,locks/T.sha256
+U093,locks/inherit-T.csv
+U094,locks/T.sha256
+U094,locks/inherit-T.csv
+U095,locks/T.sha256
+U095,locks/inherit-T.csv
+U096,locks/T.sha256
+U096,locks/inherit-T.csv
+U097,locks/T.sha256
+U097,locks/inherit-T.csv
+U098,locks/T.sha256
+U098,locks/inherit-T.csv
+U099,locks/T.sha256
+U099,locks/inherit-T.csv
+U100,locks/T.sha256
+U100,locks/inherit-T.csv
+U101,locks/T.sha256
+U101,locks/inherit-T.csv
+U102,locks/T.sha256
+U102,locks/inherit-T.csv
+U103,locks/T.sha256
+U103,locks/inherit-T.csv
+U104,locks/T.sha256
+U104,locks/inherit-T.csv
+U105,locks/T.sha256
+U105,locks/inherit-T.csv
+U106,locks/T.sha256
+U106,locks/inherit-T.csv
+U107,locks/T.sha256
+U107,locks/inherit-T.csv
+U108,locks/T.sha256
+U108,locks/inherit-T.csv
+U109,locks/T.sha256
+U109,locks/inherit-T.csv
+U110,locks/T.sha256
+U110,locks/inherit-T.csv
+U111,locks/T.sha256
+U111,locks/inherit-T.csv
+U112,locks/T.sha256
+U112,locks/inherit-T.csv
+U113,locks/T.sha256
+U113,locks/inherit-T.csv
+U114,locks/T.sha256
+U114,locks/inherit-T.csv
+U115,locks/T.sha256
+U115,locks/inherit-T.csv
+U116,locks/T.sha256
+U116,locks/inherit-T.csv
+U117,locks/T.sha256
+U117,locks/inherit-T.csv
+U118,locks/T.sha256
+U118,locks/inherit-T.csv
+U119,locks/T.sha256
+U119,locks/inherit-T.csv
+U120,locks/T.sha256
+U120,locks/inherit-T.csv
+U121,locks/T.sha256
+U121,locks/inherit-T.csv
+U122,locks/T.sha256
+U122,locks/inherit-T.csv
+U123,locks/T.sha256
+U123,locks/inherit-T.csv
+U124,locks/T.sha256
+U124,locks/inherit-T.csv
+U125,locks/T.sha256
+U125,locks/inherit-T.csv
+U126,locks/T.sha256
+U126,locks/inherit-T.csv
+U127,locks/T.sha256
+U127,locks/inherit-T.csv
+U128,locks/T.sha256
+U128,locks/inherit-T.csv
+U129,locks/T.sha256
+U129,locks/inherit-T.csv
+U130,locks/T.sha256
+U130,locks/inherit-T.csv
+U131,locks/T.sha256
+U131,locks/inherit-T.csv
+U132,locks/T.sha256
+U132,locks/inherit-T.csv
+U133,locks/T.sha256
+U133,locks/inherit-T.csv
+U134,locks/T.sha256
+U134,locks/inherit-T.csv
+U135,locks/T.sha256
+U135,locks/inherit-T.csv
+U136,locks/T.sha256
+U136,locks/inherit-T.csv
+U137,locks/T.sha256
+U137,locks/inherit-T.csv
+U138,locks/T.sha256
+U138,locks/inherit-T.csv
+U139,locks/T.sha256
+U139,locks/inherit-T.csv
+U140,locks/T.sha256
+U140,locks/inherit-T.csv
+U141,locks/T.sha256
+U141,locks/inherit-T.csv
+U142,locks/T.sha256
+U142,locks/inherit-T.csv
+U143,locks/T.sha256
+U143,locks/inherit-T.csv
+U144,locks/T.sha256
+U144,locks/inherit-T.csv
+U145,locks/T.sha256
+U145,locks/inherit-T.csv
+U146,locks/T.sha256
+U146,locks/inherit-T.csv
+U147,locks/T.sha256
+U147,locks/inherit-T.csv
+U148,locks/T.sha256
+U148,locks/inherit-T.csv
+U149,locks/T.sha256
+U149,locks/inherit-T.csv
+U150,locks/T.sha256
+U150,locks/inherit-T.csv
+U151,locks/T.sha256
+U151,locks/inherit-T.csv
+U152,locks/T.sha256
+U152,locks/inherit-T.csv
+U153,locks/T.sha256
+U153,locks/inherit-T.csv
+U154,locks/T.sha256
+U154,locks/inherit-T.csv
+U155,locks/T.sha256
+U155,locks/inherit-T.csv
+U156,locks/T.sha256
+U156,locks/inherit-T.csv
+U157,locks/T.sha256
+U157,locks/inherit-T.csv
+U158,locks/T.sha256
+U158,locks/inherit-T.csv
+U159,locks/T.sha256
+U159,locks/inherit-T.csv
+U160,locks/T.sha256
+U160,locks/inherit-T.csv
+U161,locks/T.sha256
+U161,locks/inherit-T.csv
+U162,locks/T.sha256
+U162,locks/inherit-T.csv
+U163,locks/T.sha256
+U163,locks/inherit-T.csv
+U164,locks/T.sha256
+U164,locks/inherit-T.csv
+U165,locks/T.sha256
+U165,locks/inherit-T.csv
+U166,locks/T.sha256
+U166,locks/inherit-T.csv
+U167,locks/T.sha256
+U167,locks/inherit-T.csv
+U168,locks/T.sha256
+U168,locks/inherit-T.csv
+U169,locks/T.sha256
+U169,locks/inherit-T.csv
+U170,locks/T.sha256
+U170,locks/inherit-T.csv
+U171,locks/T.sha256
+U171,locks/inherit-T.csv
+U172,locks/T.sha256
+U172,locks/inherit-T.csv
+U173,locks/T.sha256
+U173,locks/inherit-T.csv
+U174,locks/T.sha256
+U174,locks/inherit-T.csv
+U175,locks/T.sha256
+U175,locks/inherit-T.csv
+U176,locks/T.sha256
+U176,locks/inherit-T.csv
+U177,locks/T.sha256
+U177,locks/inherit-T.csv
+U178,locks/T.sha256
+U178,locks/inherit-T.csv
+U179,locks/T.sha256
+U179,locks/inherit-T.csv
+U180,locks/T.sha256
+U180,locks/inherit-T.csv
+U181,locks/T.sha256
+U181,locks/inherit-T.csv
+U182,locks/T.sha256
+U182,locks/inherit-T.csv
+U183,locks/T.sha256
+U183,locks/inherit-T.csv
+U184,locks/L.sha256
+U184,locks/inherit-L.csv
+U185,locks/L.sha256
+U185,locks/inherit-L.csv
+U186,locks/L.sha256
+U186,locks/inherit-L.csv
+U187,locks/L.sha256
+U187,locks/inherit-L.csv
+U188,locks/L.sha256
+U188,locks/inherit-L.csv
+U189,locks/L.sha256
+U189,locks/inherit-L.csv
+U190,locks/L.sha256
+U190,locks/inherit-L.csv
+U191,locks/L.sha256
+U191,locks/inherit-L.csv
+U192,locks/L.sha256
+U192,locks/inherit-L.csv
+U193,locks/L.sha256
+U193,locks/inherit-L.csv
+U194,locks/L.sha256
+U194,locks/inherit-L.csv
+U195,locks/L.sha256
+U195,locks/inherit-L.csv
+U196,locks/L.sha256
+U196,locks/inherit-L.csv
+U197,locks/L.sha256
+U197,locks/inherit-L.csv
+U198,locks/L.sha256
+U198,locks/inherit-L.csv
+U199,locks/L.sha256
+U199,locks/inherit-L.csv
+U200,locks/L.sha256
+U200,locks/inherit-L.csv
+U201,locks/L.sha256
+U201,locks/inherit-L.csv
+U202,locks/L.sha256
+U202,locks/inherit-L.csv
+U203,locks/L.sha256
+U203,locks/inherit-L.csv
+U204,locks/L.sha256
+U204,locks/inherit-L.csv
+U205,locks/L.sha256
+U205,locks/inherit-L.csv
+U206,locks/L.sha256
+U206,locks/inherit-L.csv
+U207,locks/L.sha256
+U207,locks/inherit-L.csv
+U208,locks/L.sha256
+U208,locks/inherit-L.csv
+U209,locks/L.sha256
+U209,locks/inherit-L.csv
+U210,locks/L.sha256
+U210,locks/inherit-L.csv
+U211,locks/L.sha256
+U211,locks/inherit-L.csv
+U212,locks/L.sha256
+U212,locks/inherit-L.csv
+U213,locks/L.sha256
+U213,locks/inherit-L.csv
+U214,locks/L.sha256
+U214,locks/inherit-L.csv
+U215,locks/L.sha256
+U215,locks/inherit-L.csv
+FIA1,locks/B.sha256
+FIA1,locks/inherit-B.csv
+FIA2,locks/B.sha256
+FIA2,locks/inherit-B.csv
+FC0,locks/B.sha256
+FC0,locks/inherit-B.csv
+FC1,locks/B.sha256
+FC1,locks/inherit-B.csv
+FC2,locks/B.sha256
+FC2,locks/inherit-B.csv
+FC2f,locks/B.sha256
+FC2f,locks/inherit-B.csv
+FC3,locks/B.sha256
+FC3,locks/inherit-B.csv
+FC3q,locks/B.sha256
+FC3q,locks/inherit-B.csv
+FC4,locks/B.sha256
+FC4,locks/inherit-B.csv
+FC5,locks/B.sha256
+FC5,locks/inherit-B.csv
+FC5p,locks/B.sha256
+FC5p,locks/inherit-B.csv
+FA1a,locks/B.sha256
+FA1a,locks/inherit-B.csv
+FA1b,locks/B.sha256
+FA1b,locks/inherit-B.csv
+FA1c,locks/B.sha256
+FA1c,locks/inherit-B.csv
+FAU,locks/B.sha256
+FAU,locks/inherit-B.csv
+FAE,locks/B.sha256
+FAE,locks/inherit-B.csv
+FAE2,locks/B.sha256
+FAE2,locks/inherit-B.csv
+FB1N,locks/B.sha256
+FB1N,locks/inherit-B.csv
+FB1S,locks/B.sha256
+FB1S,locks/inherit-B.csv
+FBunit,locks/B.sha256
+FBunit,locks/inherit-B.csv
+FBearly,locks/B.sha256
+FBearly,locks/inherit-B.csv
+FBsignal,locks/B.sha256
+FBsignal,locks/inherit-B.csv
+FBproduct,locks/B.sha256
+FBproduct,locks/inherit-B.csv
+FBperm,locks/B.sha256
+FBperm,locks/inherit-B.csv
+FBcolor,locks/B.sha256
+FBcolor,locks/inherit-B.csv
+FBRamsey,locks/B.sha256
+FBRamsey,locks/inherit-B.csv
+FBstrategy,locks/B.sha256
+FBstrategy,locks/inherit-B.csv
+FBstop,locks/B.sha256
+FBstop,locks/inherit-B.csv
+FD1,locks/B.sha256
+FD1,locks/inherit-B.csv
+FD2,locks/B.sha256
+FD2,locks/inherit-B.csv
+FD3,locks/B.sha256
+FD3,locks/inherit-B.csv
+FD4,locks/B.sha256
+FD4,locks/inherit-B.csv
+N01,locks/B.sha256
+N01,locks/inherit-B.csv
+N02,locks/B.sha256
+N02,locks/inherit-B.csv
+N03,locks/B.sha256
+N03,locks/inherit-B.csv
+N04,locks/B.sha256
+N04,locks/inherit-B.csv
+N05,locks/B.sha256
+N05,locks/inherit-B.csv
+N06,locks/B.sha256
+N06,locks/inherit-B.csv
+N07,locks/B.sha256
+N07,locks/inherit-B.csv
+N08,locks/B.sha256
+N08,locks/inherit-B.csv
+N09,locks/B.sha256
+N09,locks/inherit-B.csv
+N10,locks/B.sha256
+N10,locks/inherit-B.csv
+N11,locks/B.sha256
+N11,locks/inherit-B.csv
+N12,locks/B.sha256
+N12,locks/inherit-B.csv
+N13,locks/B.sha256
+N13,locks/inherit-B.csv
+N14,locks/B.sha256
+N14,locks/inherit-B.csv
+N15,locks/B.sha256
+N15,locks/inherit-B.csv
+N16,locks/B.sha256
+N16,locks/inherit-B.csv
+N17,locks/B.sha256
+N17,locks/inherit-B.csv
+N18,locks/B.sha256
+N18,locks/inherit-B.csv
+N19,locks/B.sha256
+N19,locks/inherit-B.csv
+N20,locks/B.sha256
+N20,locks/inherit-B.csv
+N21,locks/B.sha256
+N21,locks/inherit-B.csv
+N22,locks/B.sha256
+N22,locks/inherit-B.csv
+N23,locks/B.sha256
+N23,locks/inherit-B.csv
+N24,locks/B.sha256
+N24,locks/inherit-B.csv
+F1,locks/bridge.md
+F1,locks/native.md
+F2,locks/bridge.md
+F2,locks/native.md
+F3,locks/bridge.md
+F3,locks/native.md
+R1,locks/bridge.md
+R1,locks/native.md
+R2,locks/bridge.md
+R2,locks/native.md
+R3,locks/bridge.md
+R3,locks/native.md
+C1,locks/compose.md
+C1,locks/native.md
+C2,locks/compose.md
+C2,locks/native.md
+C3,locks/compose.md
+C3,locks/native.md
+C4,locks/compose.md
+C4,locks/native.md
+C5,locks/compose.md
+C5,locks/native.md
+E1,locks/access.md
+E1,locks/native.md
+E2,locks/access.md
+E2,locks/native.md
+E3,locks/access.md
+E3,locks/native.md
+E4,locks/access.md
+E4,locks/native.md
+E5,locks/access.md
+E5,locks/native.md
+J1,locks/integration.md
+J1,locks/native.md
+J1,locks/bridge.md
+J1,locks/compose.md
+J1,locks/access.md
+J2,locks/integration.md
+J2,locks/native.md
+J2,locks/bridge.md
+J2,locks/compose.md
+J2,locks/access.md
+J3,locks/integration.md
+J3,locks/native.md
+J3,locks/bridge.md
+J3,locks/compose.md
+J3,locks/access.md
+J4,locks/integration.md
+J4,locks/native.md
+J4,locks/bridge.md
+J4,locks/compose.md
+J4,locks/access.md
+O1,locks/open.md
+O2,locks/open.md
+O3,locks/open.md
+O4,locks/open.md
+O5,locks/open.md
+H1,locks/held.md
+H1,held/selector/secret.md
+H2,locks/held.md
+H2,held/selector/secret.md
+H3,locks/held.md
+H3,held/selector/secret.md
+H4,locks/held.md
+H4,held/selector/secret.md
+H5,locks/held.md
+H5,held/selector/secret.md
+C3-exact,locks/count.md
+C3-exact,locks/compose.md
+C3-exact,locks/native.md
+V6,locks/repair.md
+V6,locks/open.md
+V6,locks/four-carrier.md
+V96,locks/repair.md
+V96,locks/open.md
+V96,locks/four-carrier.md
+V210,locks/repair.md
+V210,locks/open.md
+V210,locks/four-carrier.md
+V3,locks/repair.md
+V3,locks/open.md
+V3,locks/four-carrier.md
+Vbatch,locks/repair.md
+Vbatch,locks/open.md
+Vbatch,locks/four-carrier.md
+VR,locks/repair.md
+VR,locks/open.md
+VR,locks/four-carrier.md
+U046-R,locks/repair.md
+U046-R,locks/open.md
+U046-R,locks/four-carrier.md
+C3-exact,C2
+C3-exact,C3
+F2,F1
+R3,R1
+R3,R2
+C1,R1
+C2,C1
+C3,C2
+C4,C1
+C5,F1
+C5,F2
+E2,E1
+E3,E1
+E3,E2
+E4,E1
+E5,U199
+J1,R1
+J1,R3
+J1,C1
+J1,C4
+J2,J1
+J2,E2
+J2,E3
+J3,J1
+J3,C4
+J3,O3
+J3,H2
+J3,H5
+J4,E3
+J4,J1
+O2,O1
+O4,O1
+O4,O2
+O5,O2
+O5,O3
+H2,H1
+H2,H4
+H3,H1
+H5,H2
+V6,U006
+V6,R3
+V96,U096
+V210,U210
+U046-R,U046
+U046-R,N23
+V3,O1
+V3,O2
+VR,O1
+VR,O2
+VR,O3
+Vbatch,O1
+Vbatch,O4
+U001,PC.C | none
+U002,PC.Q | PC.C
+U003,PC.D1 | PC.C
+U004,PC.I1 | PC.C PC.Q
+U005,PC.I2 | PC.I1
+U006,PC.I3 | PC.D1 PC.I2
+U007,PC.Pol | PC.Q PC.D1
+U008,PC.Rand | PC.Pol
+U009,PC.K | PC.I2 PC.Pol
+U010,PC.Delta | PC.K
+U011,PC.D2 | PC.Pol
+U012,PC.D3 | PC.K
+U013,PC.D3T | PC.D3 PC.I1
+U014,PC.V | PC.D3 PC.Delta
+U015,PC.T1f | PC.D1 PC.D2 PC.K
+U016,PC.T1s | PC.T1f
+U017,PC.T1d | PC.T1f PC.T1s
+U018,PC.T2f | PC.D1 PC.D2 PC.D3T PC.K
+U019,PC.T2s | PC.T2f
+U020,PC.Co1 | PC.T2f
+U021,PC.Ker | PC.I1 PC.Pol
+U022,PC.Bis | PC.Ker
+U023,PC.T3i | PC.I1
+U024,PC.T3ii | PC.Bis PC.K
+U025,PC.T3iii | PC.D3 R.T3
+U026,PC.P1 | PC.D1 PC.Pol
+U027,PC.P2H | PC.I1
+U028,PC.P2P | PC.I1
+U029,PC.P2A | PC.Q PC.I1
+U030,PC.P2term | PC.Ker
+U031,PC.P2touch | PC.T1s
+U032,PC.P2cost | PC.Ker
+U033,PC.P2supp | PC.Pol
+U034,PC.P2obs | PC.P1 PC.Pol
+U035,PC.P3lo | PC.K PC.D3T
+U036,PC.P3hi | PC.K PC.D3T
+U037,PC.P3ext | PC.P3lo PC.P3hi
+U038,PC.P4if | PC.Delta
+U039,PC.P4only | PC.Delta
+U040,PC.P5in | PC.Pol PC.I2
+U041,PC.P5out | PC.P5in
+U042,PC.P6lo | PC.D1 PC.I1
+U043,PC.P6hi | PC.P6lo
+U044,PC.P7mono | PC.Pol PC.D1
+U045,PC.P7eq | PC.P7mono
+U046,R.P1 | PC.P1
+U047,R.P2 | PC.P2supp
+U048,R.P3 | PC.P3lo PC.P3hi
+U049,R.P4 | PC.Pol
+U050,R.P5 | PC.P5in PC.P5out
+U051,R.P6 | PC.P6lo
+U052,R.P7 | PC.P7eq
+U053,R.T3 | PC.Bis PC.T3i
+U054,R.T3weak | PC.Pol
+U055,PC.Polaris | PC.T2f
+U056,PC.XACML | PC.T3i PC.K
+U057,PC.Tau | PC.Delta
+U058,PC.Live | PC.I2
+U059,PC.Struct | PC.I2
+U060,PC.Sanity | PC.T1f PC.T2f PC.T3ii PC.P3ext PC.P5in PC.P6lo PC.P7mono
+U061,PC.DSCF | none
+U062,PC.Persistence | none
+U063,"B.1/T01 | entry alias r0,r1 splits only after fast q, changing E,R vs E. E backup survives"
+U064,"B.2/T02 | H changes to hi vs fixed h* with partition shrinking from {h*,h0,h1} to {h*,hi}"
+U065,B.2/evaluation | same input and unequal R coordinates
+U066,B.3/T03.1 | union unequal fields over supported edges
+U067,"B.3/T03.2 | translate public prefixes, cover each reached belief both ways by matched successors, invert"
+U068,B.3/T03.3 | apply T03.2 to each pair
+U069,B.4/T04 | constant target on each answer fiber exactly rules out missed disagreements
+U070,"B.5/T05 | ask all, or couple identical transcripts inductively including independent seed"
+U071,B.6/T06 | T04 on all cells vs realized fiber. Minimize finite subsets
+U072,"B.7/T07 | flip each bit. Primary governs cheap R survival, actual A-free fallback costs 3+Σ(1+z_i)"
+U073,"B.8/T08 | copy a constant answer, induct on cell size, graft attaining subtrees. Random support includes each choice"
+U074,B.8/product | splice completions. Answer each query maximizing local remaining value so spent+sum cannot drop. Concatenate for upper
+U075,"B.9/T09 | each leaf certifies, fixed order is admissible. T08 adds one-hot and one-bit routing for (3,4,5)"
+U076,B.9/routing | all bits pivotal somewhere. Parity data force every address read plus addressed bit. Read address first
+U077,"B.10/T10.a | verify selected projections. Zero row vs edge vectors gives Hitting Set, OR realized by R-surviving unit routes"
+U078,B.10/T10.b | verify tuples. Costs 1+w_i z_i on fixed equal bits plus 1+t unqueried and suffix 1 cross n+2+B iff weighted sum B
+U079,B.11/T11 | whole deletion shrinks policy set. Enumerate decidable joint profiles with witnesses
+U080,B.11/evaluation | replace repeated belief by descendant subtree. Finalize least candidate once all children final. Deepest unfinished node proves minimality
+U081,B.12/T12 | T11 horizon combines branch unions at same residual budget. Any set containing no support has complement meeting every support
+U082,B.13/T13 | check inhabitedness then empty and full equality constraints. Validate returned pair or absence proof
+U083,B.14/T14.a | master lower bound. Each verified collision adds fresh unhit pattern. Passing closes bound
+U084,"B.14/T14.b | replace one coordinate at a time preserving selected replies. Compute attainable other sums capped at b+1, enumerate local subsets"
+U085,"B.14/paired | keep smallest left and largest right in each reply class, discard dominated capped pairs, traceback then hybrid"
+U086,"B.14/T14.c | pair assignments on bags, count each local score once, join two capped score pairs consistently, trace witnesses"
+U087,"B.15/T15 | multiply kernels forward. Recover positive-prefix conditionals in reverse, Borel versions almost surely per protocol"
+U088,B.16/T16 | same evaluation route ignores field. Deployed receiver uses opposite installed mapping
+U089,"B.17/T17 | assign common value, or contradict function at repeated input"
+U090,"B.18/T18 | multiply conditional lower rows on represented prefixes, push through common map, induct and bound residual mass, then sup over comparable contexts"
+U091,"B.19/T19 | use order properties and endpoint membership, otherwise opposing witnesses"
+U092,"B.19/direct | any using path pays ≥d, otherwise old lower bound. Choose cheaper plan"
+U093,B.20/T20 | total probability. Common attaining vectors give sharp endpoints also for worst deployments
+U094,"B.21/T21 | positive declaration probability differs by at most TV, include randomized kernel"
+U095,"B.22/T22 | cancel selection and stopping factors, exchange integrable sum and expectation, project to declaration"
+U096,"B.22/allocation | group T22 terms by probe, subtract initial information separately for each competitor"
+U097,B.23/T23.a | mixture to truth likelihood ratio is a nonnegative supermartingale. Stop at first crossing
+U098,B.23/T23.b | Hoeffding union radius below Δ/2 prevents coexistence
+U099,"B.24/T24 | union bounded martingale tails over counts, take 2b(n)<gap. In reverse couple common stationary responders. Conditional corruption η inflates intervals by η"
+U100,B.25/T25.a | split each alarm group to required totals independently
+U101,"B.25/T25.b | intersect t≤u,m≤kt. Upper risk u+max misses. Lower l0+max(l1,l0/k) for k>0 else l1"
+U102,"B.26/T26.a | maximally couple projected rows at matched prefixes, lift instrumented successor conditionally. Multiply survival"
+U103,"B.27/T27.a | union bound. Allocate disjoint masses up to saturation, choose compatible two-point isolated laws. Sticky flags permit finite reachability test"
+U104,"B.28/T28.a | check each literal at every state and outcome, give excluding witness per failed action. Random support must lie inside"
+U105,"B.29/T29.a | merge exact successor supports, induce on remaining h and graft. Refute each first move with overspend or attainable losing child"
+U106,B.29/T29.b | T29.a winning restricts to subsets. Every unready cell contains a minimal one. Shrink and separate by T14.a
+U107,"B.29/negative option | this second condition is hereditary too, so same cover proof"
+U108,B.30/T30 | specialize C.1. No additional timing theorem in B.30
+U109,"C.1/T30.S | choose fast only at uniformly fresh stages. Product combines all local worst modes, lower bounds any policy"
+U110,"C.1/static | T14.b capped attainable other sums, enumerate 2^q local subsets, T05 on collisions"
+U111,"C.2/M01.1 | expand equality tables and slot assignments, check reachable fibers and evidence, T11 evaluate eight coordinates, T13 exhaustive negation"
+U112,"C.2/support circuit | unroll T11 horizon, AND keep occurrences and child tests, OR common actions and valid stops. Apply T12"
+U113,"C.3/M01.2 | simulate mapped histories on target, induct on tree depth. Greatest relation by deleting pairs failing local tests in expanded graphs"
+U114,C.3/exact-cost | lift a worst branch. T03 lifts to mutual covers with matching stops
+U115,"C.4/M01.3 | T16, hold success criterion fixed and leave receiver unused during evaluation"
+U116,"C.4/unbounded | only tick simulates a step, close iff machine halts"
+U117,"C.5/M02.1 | join on current separator, project forgotten variables, enforce future extendibility. Backward minimax over all bag relations"
+U118,"C.5/intervention | use 0 or ∞ leaf for kept or removed, project T12 supports onto removable occurrences and minimize"
+U119,"C.6/M02.2 | static needs all archive bits and route, no conditional command common. On (j,e_j) both route and gate needed. Then inspect selected site"
+U120,"C.7/M02.3 | flip unread coordinate. R threshold x0, A value 2+d+Σ2^i x_i makes each operational"
+U121,"C.7/noise | majority upper. Uniform product posterior at stopped transcript factors, error ≥1−exp(−s exp(−λN/s)/2) by Jensen, λ=log((1−η)/η). For expected use N≤2M on ≥half"
+U122,C.8/M02.4 | verify pair. Switch AND formula realized by toggling extensional R effect when false
+U123,"C.8/dynamic | DFS transcripts enumerating feasible assignments reuses space. QBF existential commands write profiles, universal bits read, final target bit callable iff formula true"
+U124,"C.9/M02.5 | monotone min-max backup, retain old witnesses by intersection"
+U125,"C.9/gap | add direct 2^n fallback to C.8 dynamic, YES ≤m+1, NO pays fallback somewhere"
+U126,"C.10/M03.1 | scale conditional constraints by mass, epigraph LP for minimum, maximize contexts for upper. Continuous image of convex connected mode"
+U127,C.10/calibration | Hoeffding union then clip. Truth retained on coverage
+U128,C.11/M03.2 | retain an opposite iff none of its violated facts bought. At most 2^k patterns
+U129,C.11/prospective | T08 induction on unread fields and T19
+U130,C.12/M04.1 | enumerate pure plans. Dualize responder sequence flows per constraint sharing auditor x for full behavioral tree
+U131,"C.13/M04.2 | minimax excess against mixtures, pointwise cheaper declaration. Rational finite hull LP"
+U132,C.14/M04.3 | mix endpoint Bernoulli rows independently at each history then use M04.1
+U133,"C.14/confidence | nonnegative supermartingale, homogeneous issuance. Finite hull feasibility via positive strict slack"
+U134,C.15/M04.4 | Markov tail. Diagonal limit on finite histories preserves every truncated cost and failure bound. Positive price forces termination
+U135,"C.16/T25.J | recover row by dividing child by positive parent, conversely multiply. Apply M03.1 jointly"
+U136,C.16/ratios | weighted average of positive-denominator vertex ratios. Check d=0 feasibility separately
+U137,C.17/T26.C | backward LP forbids children with no feasible continuation. Glue rows. Signed risk change b+−b−
+U138,C.17/conditional | induct on conditional projections then apply T25.J ratios
+U139,"C.18/T27.J | sum terminal pattern masses, optimize on same flow. T26.C and T25.J for conditional caps"
+U140,"C.19/T29.J | T29.a with actual record y and meter, charge c_y and recurse at b−w_y. Positive stop requires already completed work"
+U141,C.19/uncapped | rank finite residual states by first winning attractor layer. Remove zero loops
+U142,"C.20/T07.K | fast gateway plus slow context meets 3 iff g=0. Uniform prior counts ≤2q correct pairs. Read gateway, sample q−1 points and guess remaining"
+U143,C.20/expected | couple opposite gateways until read. Mix guess and read. Truncate identity and apply Markov
+U144,"C.20/noise | walk barriers a,b in register. Likelihood crossing and stopped drift give (Na+b)/(1−2η), simulate noisy reads from exact for lower"
+U145,"C.21/T30.CG.1 | every suffix after edge remains spliceable. Filter edges, add capped costs, merge at vertices, join suffix extrema"
+U146,C.22/T30.CG.2 | T29.J on C.21. K counts absent or ordered endpoint pairs. Finite full-positive support makes failure positive for that installation
+U147,C.23/T30.C.3 | advance two paths with equal selected replies and capped scores. Opposite terminal gives edge for T14.a
+U148,"D.1/T30.P1 | leaf chance product times common realization factor, dualize mixture constraints. Zero nonnegative marker enforces hard legality"
+U149,"D.2/T30.P2 | compactness and Helly on P1 feasible rows. Normalize positive Farkas weights for rational witnesses, bounded regions kill zero-weight rays"
+U150,"D.3/T30.P3 | G02.3 simultaneous coverage, retain exact guard. Twice radius within joint margin ensures finite quota"
+U151,"D.4/T30.P4 | average hidden extremes, fair route yields 1/20+19/20·3/19. Read g then chosen bit, each pivotal"
+U152,D.5/T30.A.1 | condition after proposal then average selected cuts
+U153,"D.6/T30.A.2 | concentrate reveal-and-one frequency, or T21 on coupled records. All erased yields one group"
+U154,"D.7/T30.A.3 | equal prior odds λ^s, compare stop error to expected continuation with erasures. Reflection equalizes errors"
+U155,"D.7/expected | sum signed drift, condition on posterior, convex secant lower bound on grid, randomize adjacent exit barriers"
+U156,"D.8/T30.A.4 | A.3 at j=2, cost per reveal 2"
+U157,"D.9/T30.U.1 | P1 factors simultaneously across worlds. Center selected scores and impose separate exposure floors, zero hard markers"
+U158,"D.10/T30.U.2 | average actions by occupation, divide world contributions by prior. Count likelihood multiplicities and dead symbol"
+U159,"D.11/T30.U.3 | condition on coverage, union q=min(1,δ+ε). Bad issued mass ≤min(a,η)"
+U160,"D.12/T30.U.4 | TV≤purchase probability/2. Buy at lower bound, guess on skip, finish actual route"
+U161,"D.12/physical note | same matched lower bound. Positive cut ≤7/16, negative ≤13/16, multiply by activation probabilities"
+U162,"D.13/continuity | couple each finite H at cost H max mean difference, take limit in worlds before increasing H"
+U163,"D.14/ROC | integrate LR bounds on event and complement. Buy, admit zeros then ones with fractional randomization"
+U164,"E.1/G01.1 | quantify ∃x∀w using same θ on each path. Real closed field elimination, sign-to-square identities and real Nullstellensatz. Compactness then Helly and algebraic witness search"
+U165,"E.1/optimization | sup affine costs lower semicontinuous. Quantify bounds and approximants, reverse utility"
+U166,E.2/G01.2 | mix relaxed and slack policies with slack weight Lr/(s+Lr)
+U167,"E.2/boundaries | tangents expose continuum (θ,θ²). Random edge disagreement multilinear, maximum vertex gives Max Cut fraction"
+U168,E.3/G02.1 | multiply dominated subrows and bound each residual. Signed selected scores have width one at normalized thresholds
+U169,"E.4/G02.2 | compile guard first. G01.1 blocker cut includes filters, added mass or tightening facts. T14.a then T08"
+U170,"E.5/G02.3 | stop exponential supermartingale at count n, sum η/(k n(n+1)). Bad issued mass ≤min(a,η+δ) with extra label error δ"
+U171,"E.6/G02.4 | multiply masses by 20 to obtain 17+2θ,1+2θ²,17 respectively. Both ratios sharp at θ=1. Missing either fact loses activation floor"
+U172,"F.1/A.G1 | Bayes error from weighted record overlap, minimax on weighted hull pairs. Carathéodory ≤card(S)+1 per class for compact images, strict approximations otherwise"
+U173,"F.2/A.G2 | compact simplex dimension m−1, Helly. Set Cover by faulty negatives mimicking clean positive, facts exclude subsets"
+U174,"F.3/A.G3 | fair prior gain yields 4α+6β≥7. Buy left always and right half, abstain otherwise. Cut risk bounds give safe work ≥95/256"
+U175,F.3/maintenance | each surviving fault forces sum errors ≥declaration ≥3/4. Cheapest two cover all
+U176,"G.1/U.G1 | history mass equals seed mass times tag likelihood. Sum seed flows, duplicate per possible letter, decode ratios at positive flow. Count multisets"
+U177,"G.2/U.G2 | restrict physical optimizer for lower, lift upper. Mix actual slack γ with t=max(2d+α)/γ≤1 for gap ≤tR+max(2d_c+α_c)"
+U178,"G.3/U.G3 | TV gives l+2h≥4/3. Use l=2/3,h=1/3, issue on zero. q=5/6−2θ/3, risk ≤5/16 and positive ≤5/32, utility ≥25/32 on positives"
+U179,"G.3/transport | share final uniform word. Stay counts give t+1 states by parity, O(N²) prelude"
+U180,G.3/grid | sum row discrepancies. Always-high minimum nonautomatic slack 1/128. Optional bounded calibration uses E.5 separately
+U181,"G.4/U.G4 | couple through cutoff, sum tail probabilities or geometric series"
+U182,"G.4/identity | midpoint threshold, one-sided conditional Hoeffding and union"
+U183,"G.4/close pairs | couple through H with discrepancy ≤(H+1)κ, T21, let κ vanish"
+U184,"T31.v0 | B.29a, H1–5, one-step clock and public debit"
+U185,"T31.v1 | H1–5, prefix closure, actual balances, descent"
+U186,"T32.info | B.29b, co-occurrence and fixed dynamics"
+U187,"T32.v0 | H1–5, exact total rows, retained commitments"
+U188,T33.v0 | Finite inhabited legal domains
+U189,T33.v1 | D1–D3 and P1–P5
+U190,"T34.B | B1–5, Cartesian support, tests, real slot reserve"
+U191,"T34.U1.1 | D.14, G.3, H7, matched pair and third endpoint"
+U192,"T34.v0 | A1, stocked feeder"
+U193,"T34.v1 | A2–4, single lawful silence, lossless no-call policy"
+U194,"T35.N1 | H7, C.17 marginal rows, matched-mode survival"
+U195,"T35.transfer | I2–3, E1–3, C1–3, public cut, cumulative ledger"
+U196,"T35.v0 | I1, H1–5"
+U197,"T36.P4 | H7–8, finite positive chance rows, fresh private coins"
+U198,"T36.P5 | SCOPE-v1.1, closed finite constraints"
+U199,"T36.R | P2–3, reset endpoints, total rows, H8"
+U200,"T36.v0 | H8, finite branching, cumulative obligations"
+U201,"T37.v0 | Common joint support, fixed rights"
+U202,"T37.v1 | D1–D5, authenticated coordinates, every selector possible"
+U203,"T38.dose | §§6–7, conservation and nonnegative integer capacities"
+U204,"T38.measurement | §§8–9, T25.J, T26.C and T27.J"
+U205,"T38.v0 | G0 H1–5, §§1–5"
+U206,"T39.v0 | Changing implementation, one job"
+U207,"T39.v1 | Steps 5–11, corrected T12, T14.a"
+U208,"T40.F | E, F1–3 and explicit verifier"
+U209,"T40.G | A–B, D–E and G1–3, clarification 1.2"
+U210,"T40.R1 | E1–3, RECEIPT-PROOF and amendment 1.1"
+U211,"T40.R2 | D1–6, ANCHOR-PROOF and amendment 1.1"
+U212,"T40.R3 | H1–4, amendment 1.1"
+U213,"T40.R4 | R4.1–5, H1–3, counting premises in Rounds.md with amendment 1.1"
+U214,T40.R4.6 | ROUND-CAPS and R4.2–3
+U215,"T40.v0 | G0 H1–5, A1–B4 and C1–3"

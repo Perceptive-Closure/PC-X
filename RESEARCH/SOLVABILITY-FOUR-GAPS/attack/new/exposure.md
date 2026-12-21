@@ -1,0 +1,6 @@
+# Attack exposure log
+2026-12-21 local UTC+05, shell timestamps. Assignment was independent first attempts and proof attacks, with native bypasses.
+- 16:13:06 entered open, held and selector only, then native, bridge, compose, access, integration locks. No proofs or optional note before the six first records.
+- 16:16:03 open-first, 16:16:53 held-first, 16:18:08 bridge-first and compose-first, 16:19:26 access-first and integration-first written.
+- 16:19:26 read extra repair lock, 16:21:26 saved repair-first. Then read proof/new files, MAIN-THEOREM, held/G4-MATCHING, selected inherited archive rows, relevant U006 U096 U210 records, reconstruction T22 material and supplement/parent-receipt-first. Forest/lift input from proof/new/open. The four-symbol equality analysis in repair.md is a post-exposure extension.
+- 16:26:27 initial repair verdicts complete. 16:26:33 supplemental four-carrier lock. Saved four-carrier-first at 16:26:46 before comparing inherited U046 and P01. 16:28:37 appended U046-R, saved matching and receipt attacks. 16:30:31 saved bridge and composition. 16:32:15 saved access and integration. Only the local attack/new directory was written. No claim of independent prediction before selector disclosure.

@@ -1,0 +1,119 @@
+a52d45f1b8c0036b1a69b1fc024f95e48d4ce012 b27def017955873eb97ddb60ae0c58520c50251a6a11c16b4b514382e1f6192d
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+test_all_hand_and_factorial_derivations (test_recovery.CompleteContractTests.test_all_hand_and_factorial_derivations) ... ok
+test_closed_checkpoint_is_target_relative (test_recovery.CompleteContractTests.test_closed_checkpoint_is_target_relative) ... ok
+test_cycles_with_and_without_proper_policy (test_recovery.CompleteContractTests.test_cycles_with_and_without_proper_policy) ... ok
+test_each_support_leaf_can_close_to_different_classes (test_recovery.CompleteContractTests.test_each_support_leaf_can_close_to_different_classes) ... ok
+test_hidden_states_and_visible_outcomes (test_recovery.CompleteContractTests.test_hidden_states_and_visible_outcomes) ... ok
+test_malformed_contracts_both_refuse_and_cannot_certify (test_recovery.CompleteContractTests.test_malformed_contracts_both_refuse_and_cannot_certify) ... ok
+test_mixed_atomic_touch_union_and_successor_order (test_recovery.CompleteContractTests.test_mixed_atomic_touch_union_and_successor_order) ... ok
+test_original_coordinate_order (test_recovery.CompleteContractTests.test_original_coordinate_order) ... ok
+test_protected_query_must_survive_freeze_at_each_hidden_state (test_recovery.CompleteContractTests.test_protected_query_must_survive_freeze_at_each_hidden_state) ... ok
+test_representation_relabeling_is_extensional (test_recovery.CompleteContractTests.test_representation_relabeling_is_extensional) ... ok
+test_source_boundary_equivalence_and_freeze_gap (test_recovery.CompleteContractTests.test_source_boundary_equivalence_and_freeze_gap) ... ok
+test_ambiguity_witness_and_public_source_exclusion (test_recovery.EvidenceTests.test_ambiguity_witness_and_public_source_exclusion) ... ok
+test_corrupt_certificate_label_refuses (test_recovery.EvidenceTests.test_corrupt_certificate_label_refuses) ... ok
+test_corrupt_membership_or_incomplete_set_refuses (test_recovery.EvidenceTests.test_corrupt_membership_or_incomplete_set_refuses) ... ok
+test_corrupt_witness_wrong_source_or_value_refuses (test_recovery.EvidenceTests.test_corrupt_witness_wrong_source_or_value_refuses) ... ok
+test_duplicate_completion_ids_refused (test_recovery.EvidenceTests.test_duplicate_completion_ids_refused) ... ok
+test_empty_catalog_and_contradictory_evidence_are_inconsistent (test_recovery.EvidenceTests.test_empty_catalog_and_contradictory_evidence_are_inconsistent) ... ok
+test_invalid_resource_and_checkpoint_refused (test_recovery.EvidenceTests.test_invalid_resource_and_checkpoint_refused) ... ok
+test_point_certificate_spans_genuinely_distinct_contracts (test_recovery.EvidenceTests.test_point_certificate_spans_genuinely_distinct_contracts) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 0.044s
+
+OK
+
+exit 0
+['-m', 'src.run', '--check']
+{
+  "anchor_or_label_invariance_pairs": 9,
+  "counts": {
+    "IDENTIFIED": 1147,
+    "INCONSISTENT": 227,
+    "UNDERIDENTIFIED": 4,
+    "hidden_state_oracle_examples": 18,
+    "hidden_state_oracle_wrong": 6,
+    "point_with_multiple_contract_ids": 47,
+    "representative_touch_examples": 6,
+    "representative_touch_wrong": 3,
+    "strict_nested_evidence_checks": 2306,
+    "witnesses": 1155
+  },
+  "evidence_cases": 1378,
+  "factorial_contracts": 40,
+  "freeze_order": [
+    "none",
+    "E",
+    "R",
+    "A",
+    "ER",
+    "EA",
+    "RA",
+    "ERA"
+  ],
+  "generated_contracts": 192,
+  "hand_and_factorial_precalculated_comparisons": 408,
+  "hand_controls": 11,
+  "intentionally_malformed_conditions": 9,
+  "protocol": "X01.1",
+  "public_source_groups": 227,
+  "signature_coordinate_comparisons": 1944,
+  "strata": {
+    "boundary": {
+      "contracts": 16,
+      "finite_coordinates": 76,
+      "finite_unrestricted": 16,
+      "maximum_beliefs": 3
+    },
+    "generated/gated_cyclic": {
+      "contracts": 48,
+      "finite_coordinates": 26,
+      "finite_unrestricted": 15,
+      "maximum_beliefs": 9
+    },
+    "generated/merged_cyclic": {
+      "contracts": 48,
+      "finite_coordinates": 86,
+      "finite_unrestricted": 30,
+      "maximum_beliefs": 11
+    },
+    "generated/observed_acyclic": {
+      "contracts": 48,
+      "finite_coordinates": 130,
+      "finite_unrestricted": 48,
+      "maximum_beliefs": 7
+    },
+    "generated/split_cyclic": {
+      "contracts": 48,
+      "finite_coordinates": 90,
+      "finite_unrestricted": 30,
+      "maximum_beliefs": 9
+    },
+    "hand": {
+      "contracts": 11,
+      "finite_coordinates": 40,
+      "finite_unrestricted": 10,
+      "maximum_beliefs": 4
+    },
+    "hidden": {
+      "contracts": 18,
+      "finite_coordinates": 60,
+      "finite_unrestricted": 15,
+      "maximum_beliefs": 4
+    },
+    "mixed": {
+      "contracts": 6,
+      "finite_coordinates": 20,
+      "finite_unrestricted": 6,
+      "maximum_beliefs": 3
+    }
+  },
+  "strict_nested_freeze_checks": 4617,
+  "total_contracts": 243,
+  "unexpected_discrepancies": 0,
+  "unrestricted_behavior_identity_pairs": 16
+}
+
+exit 0

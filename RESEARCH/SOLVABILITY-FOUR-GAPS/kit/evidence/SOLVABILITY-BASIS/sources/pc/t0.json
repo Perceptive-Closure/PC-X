@@ -1,0 +1,361 @@
+{
+  "engine": "2.2",
+  "refs_hash": "dc959ac1c21bd739021fd9cc7b2b5303e7702c6a16e25a87f65ec84b98a47d5b",
+  "counts": {
+    "refs": 152,
+    "reachable_and_reflog_objects": 3585,
+    "reachable_commits": 243,
+    "tree": 1356,
+    "blob": 2054,
+    "commit": 249,
+    "gzip": 13,
+    "pdf_pages": 1596,
+    "zip_file_members": 2876,
+    "binary_skipped.parquet": 21,
+    "binary_skipped.jar": 12,
+    "utf16": 1
+  },
+  "downloaded": {
+    "24823_Perceptive_Closure_Ident.pdf": "f27b6f6e593129592577a0863f46853540b4377ec9393a4f28d48026dd2ebcd4",
+    "24823_Perceptive_Closure_Ident_Supplementary Material.zip": "0cd72cbea44c4ab54bbc1240f7de44cce81c3c8f4937c457f38c07a3c77ed62f",
+    "PC-X-Common-Answer (1).md": "a7d4557bf03b2a8ba04c4914326ec44daab97363568df49d20d8b35080cbe209",
+    "PC-X-Common-Answer (1).pdf": "477bad6e3f4c1a5e8f5fe51580719af9afae84a30f311644bd1671812db87ab1",
+    "PC-X-Common-Answer.md": "a7d4557bf03b2a8ba04c4914326ec44daab97363568df49d20d8b35080cbe209",
+    "PC-X-Common-Answer.pdf": "477bad6e3f4c1a5e8f5fe51580719af9afae84a30f311644bd1671812db87ab1",
+    "PC-X-Foundations-of-Solvability-Codex-Prompt.md": "c2eaa60e047cfa37a1b40608ffdf786afd49e4fa2f1fb3e7e413a3842bfe6f4d",
+    "PC-X-FULL-PAPER (1) (1).pdf": "e5d66ff327525237290516354e75b1d59beebb551158a26e60815f63bb43f248",
+    "PC-X-FULL-PAPER (1).pdf": "e5d66ff327525237290516354e75b1d59beebb551158a26e60815f63bb43f248",
+    "PC-X-FULL-PAPER.pdf": "1bbb8d8b78fb2537cf7a4a8845453d6522ae3c317a09f0e10535b4435a92adfb",
+    "PC-X-MAIN-PAPER.pdf": "def065e473a4f3fdb750e9c4e1abbb4f1944eeaf0e183aa3a47d793d821b1d0f",
+    "PC-X-Solvability-Basis.md": "147247596a1dc4502327a1faa0571648bba5d4cf79ef748e38eab78e713588ef",
+    "PC-X-Solvability-Codex-Kit.zip": "232c20626465d881b01f494a64834f4754f0767ea5c607d76f695c87c23afd14",
+    "PC-X-T31-T40-Codex-Prompt.md": "3df3cdca6794b7676cf28354edf1787989a6822c66ab97e4583284760e052bfd",
+    "PC-X-T31-T40.pdf": "a46d7b9ae3da6235a320c6f07c84066237a0021d8556330983bfabf94416201b",
+    "PC-X-Theorem-Review.md": "705635e7a48033643290c24e7dac4ce7b468e043bb0eefac9cc9b9dd3a1d3b14",
+    "PC-X-Theorem-Review.pdf": "5b914d52dea0d67edb65eb50e181692a8d2036661a19e8c9877d4ceaf6a05e3c",
+    "PC-X_Final_Theorem_Package.pdf": "3110e8020cc1b86cdf7ba389602fb0ce0b941be84dfdef05d3eeb5580dec06bc",
+    "pcx_cost_check (1).py": "49d9c13ac3c415939d3d4a1fcb6cfb9f6fa64888c0ca1fbdd3e5437780e3eec6",
+    "pcx_cost_check.py": "49d9c13ac3c415939d3d4a1fcb6cfb9f6fa64888c0ca1fbdd3e5437780e3eec6",
+    "Universal_Resource_Federation_PCX_Founders_Proposal.pdf": "78a7988c15fdcb6c39a739ac1c97e792223e8376264f4cb606d8e3c8cc597d1e"
+  },
+  "pdfs": {
+    "16b51c078613945b204b51f2ca5cc25555f4c5e5 PAPER/PC-X-FULL-PAPER.pdf": [
+      "1bbb8d8b78fb2537cf7a4a8845453d6522ae3c317a09f0e10535b4435a92adfb",
+      125
+    ],
+    "7512e5f596a92906924e89ab345dbe7acf16c4f2 RESEARCH/output/pdf/PC-X-T31-T40.pdf": [
+      "a46d7b9ae3da6235a320c6f07c84066237a0021d8556330983bfabf94416201b",
+      309
+    ],
+    "8395681bd6b8421f74660ddd9a385666573c4831 PAPER/manuscript/figures/service.pdf": [
+      "7c2411faeb71d50044e00e95e004b871387f3d56639f1ec892f60fc042cdf88f",
+      1
+    ],
+    "89b307d037372f1730bc9f06999f41f010306c2f PAPER/manuscript/figures/risk.pdf": [
+      "5fa9fca82c4063350c45828eb1539d5a0813411f66f990c1e4f14da895ecc351",
+      1
+    ],
+    "a02984de7cf133626cdfdb6bd1036e88d2fac811 PAPER/PC-X-FULL-PAPER.pdf": [
+      "19f7354e022fa6d5eb60b8205afb349711030c120a48d9acef71ab8373247a73",
+      125
+    ],
+    "a8dea5f76b5d579cb334488757f677ee945c6e9f PAPER/PC-X-FULL-PAPER.pdf": [
+      "e5d66ff327525237290516354e75b1d59beebb551158a26e60815f63bb43f248",
+      131
+    ],
+    "af9e4aa2cf628f882a7cdbb6866a21fa863a0fff PAPER/manuscript/figures/transport.pdf": [
+      "92e3aeff7e01ccbc265cba5dd7e89dea1cf7cb60f343e3db40c157ea1a474f7f",
+      1
+    ],
+    "e6a5a74fb7d150e665038a55b0acda486a695faa PAPER/manuscript/figures/worlds.pdf": [
+      "50ed653b03cb592aedafcec39f4f675aa2baa9f7d1e484c7e780c0d828e4814c",
+      1
+    ],
+    "ea1221c7ccff976fbfda678989d02ef7a3e748e5 PAPER/manuscript/figures/pillars.pdf": [
+      "1bc2ca0f3797e526b74a5b43b716daa3f9be948099f5ee8710f58eed12653da5",
+      1
+    ],
+    "fdacf35f822a2ffce2c14043d1ac16230a2c09f5 PAPER/PC-X-MAIN-PAPER.pdf": [
+      "def065e473a4f3fdb750e9c4e1abbb4f1944eeaf0e183aa3a47d793d821b1d0f",
+      23
+    ],
+    "24823_Perceptive_Closure_Ident.pdf": [
+      "f27b6f6e593129592577a0863f46853540b4377ec9393a4f28d48026dd2ebcd4",
+      18
+    ],
+    "PC-X-Common-Answer (1).pdf": [
+      "477bad6e3f4c1a5e8f5fe51580719af9afae84a30f311644bd1671812db87ab1",
+      9
+    ],
+    "PC-X-Common-Answer.pdf": [
+      "477bad6e3f4c1a5e8f5fe51580719af9afae84a30f311644bd1671812db87ab1",
+      9
+    ],
+    "PC-X-FULL-PAPER (1) (1).pdf": [
+      "e5d66ff327525237290516354e75b1d59beebb551158a26e60815f63bb43f248",
+      131
+    ],
+    "PC-X-FULL-PAPER (1).pdf": [
+      "e5d66ff327525237290516354e75b1d59beebb551158a26e60815f63bb43f248",
+      131
+    ],
+    "PC-X-FULL-PAPER.pdf": [
+      "1bbb8d8b78fb2537cf7a4a8845453d6522ae3c317a09f0e10535b4435a92adfb",
+      125
+    ],
+    "PC-X-MAIN-PAPER.pdf": [
+      "def065e473a4f3fdb750e9c4e1abbb4f1944eeaf0e183aa3a47d793d821b1d0f",
+      23
+    ],
+    "PC-X-T31-T40.pdf": [
+      "a46d7b9ae3da6235a320c6f07c84066237a0021d8556330983bfabf94416201b",
+      309
+    ],
+    "PC-X-Theorem-Review.pdf": [
+      "5b914d52dea0d67edb65eb50e181692a8d2036661a19e8c9877d4ceaf6a05e3c",
+      55
+    ],
+    "PC-X_Final_Theorem_Package.pdf": [
+      "3110e8020cc1b86cdf7ba389602fb0ce0b941be84dfdef05d3eeb5580dec06bc",
+      43
+    ],
+    "Universal_Resource_Federation_PCX_Founders_Proposal.pdf": [
+      "78a7988c15fdcb6c39a739ac1c97e792223e8376264f4cb606d8e3c8cc597d1e",
+      25
+    ]
+  },
+  "turn_ids": {
+    "24823_Perceptive_Closure_Ident_Supplementary Material.zip!Experiment/PC-TAU-anonymous/llm1/raw/api_requests.jsonl": 3817,
+    "24823_Perceptive_Closure_Ident_Supplementary Material.zip!Experiment/PC-TAU-anonymous/llm1/raw/api_responses.jsonl": 3236,
+    "24823_Perceptive_Closure_Ident_Supplementary Material.zip!Experiment/PC-TAU-anonymous/llm1/raw/calibration_requests.jsonl": 36,
+    "24823_Perceptive_Closure_Ident_Supplementary Material.zip!Experiment/PC-TAU-anonymous/llm1/raw/calibration_responses.jsonl": 46,
+    "24823_Perceptive_Closure_Ident_Supplementary Material.zip!Experiment/PC-TAU-anonymous/llm1/raw/cost_ledger.jsonl": 4189,
+    "24823_Perceptive_Closure_Ident_Supplementary Material.zip!Experiment/PC-TAU-anonymous/llm1/raw/quarantine_duplicate_responses.jsonl": 4752,
+    "24823_Perceptive_Closure_Ident_Supplementary Material.zip!Experiment/PC-TAU-anonymous/llm1/raw/transport_attempts.jsonl": 15244
+  },
+  "n_other_hits": 37,
+  "hits": [
+    [
+      "2764912386f012da2b34d3f859c798f3e6e4916a EXPERIMENTS/EXP-X17/controller/CONTROL-FORECASTS.md",
+      "line 3",
+      "t_0",
+      "md), \\(\\varepsilon=3/8\\), and \\(t_0=\\theta/4+\\beta\\). | Control | Altered premi"
+    ],
+    [
+      "2764912386f012da2b34d3f859c798f3e6e4916a EXPERIMENTS/EXP-X17/controller/CONTROL-FORECASTS.md",
+      "line 14",
+      "t_0",
+      "er sets \\(a=1\\) precisely on \\([t_0,t_0+1/16)\\) after reading the protected draw"
+    ],
+    [
+      "2764912386f012da2b34d3f859c798f3e6e4916a EXPERIMENTS/EXP-X17/controller/CONTROL-FORECASTS.md",
+      "line 14",
+      "t_0",
+      "ets \\(a=1\\) precisely on \\([t_0,t_0+1/16)\\) after reading the protected draw. Th"
+    ],
+    [
+      "2764912386f012da2b34d3f859c798f3e6e4916a EXPERIMENTS/EXP-X17/controller/CONTROL-FORECASTS.md",
+      "line 14",
+      "t_0",
+      "unconditional issued risk is \\(t_0+1/16\\), and the conditional violation on the"
+    ],
+    [
+      "806f38531c5ccb2372f438edc7dcc01e08c4e824 EXPERIMENTS/EXP-X06/Protocol.md",
+      "line 13",
+      "t0",
+      "un. For each case, let tickets `t0, t1` and attestations `v0, v1` stand for app"
+    ],
+    [
+      "806f38531c5ccb2372f438edc7dcc01e08c4e824 EXPERIMENTS/EXP-X06/Protocol.md",
+      "line 13",
+      "t0",
+      ". The history universe is `[], [t0], [t1], [v0], [v1], [t0,v0], [t1,v1]`. Each"
+    ],
+    [
+      "806f38531c5ccb2372f438edc7dcc01e08c4e824 EXPERIMENTS/EXP-X06/Protocol.md",
+      "line 13",
+      "t0",
+      "s `[], [t0], [t1], [v0], [v1], [t0,v0], [t1,v1]`. Each world is compatible with"
+    ],
+    [
+      "806f38531c5ccb2372f438edc7dcc01e08c4e824 EXPERIMENTS/EXP-X06/Protocol.md",
+      "line 16",
+      "t0",
+      "d the initial renderer groups `[t0]` and `[t1]`. `publish` leaves admission unc"
+    ],
+    [
+      "816330641a8874379126b1cad7b9b80b7caccf46 THEORY-RECONSTRUCTION/VERIFICATION/initial/BLIND-DERIVATION.md",
+      "line 61",
+      "t_0",
+      "te separation Use $U=\\{h_0,h_1,t_0,t_1\\}$, with both histories indexed $i$ comp"
+    ],
+    [
+      "816330641a8874379126b1cad7b9b80b7caccf46 THEORY-RECONSTRUCTION/VERIFICATION/initial/BLIND-DERIVATION.md",
+      "line 61",
+      "t_0",
+      "e partition is $\\{\\{h_0,h_1\\},\\{t_0\\},\\{t_1\\}\\}$. At entry $H=h_0$. A zero-cost"
+    ],
+    [
+      "816330641a8874379126b1cad7b9b80b7caccf46 THEORY-RECONSTRUCTION/VERIFICATION/initial/BLIND-DERIVATION.md",
+      "line 63",
+      "t_0",
+      "pen and correctly certify both $t_0,t_1$. Its cell at $h_i$ therefore needs a re"
+    ],
+    [
+      "99d061cd8c05f7a6187e42fedf12c02572c58d00 RESEARCH/T31-T40/experiments/EXP-X21/independent/oracle.py",
+      "line 210",
+      "t0",
+      "else F(0))) def utility(): t0,t1,t2,t3=(F(1,8),F(1,4),F(3,4),F(7,8)) a"
+    ],
+    [
+      "99d061cd8c05f7a6187e42fedf12c02572c58d00 RESEARCH/T31-T40/experiments/EXP-X21/independent/oracle.py",
+      "line 233",
+      "t0",
+      "t('LR',range(2),(F(0),F(1,32)),(t0,t1,t2,t3))] for v in dat"
+    ],
+    [
+      "24823_Perceptive_Closure_Ident_Supplementary Material.zip!Experiment/PC-TAU-anonymous/scripts/phase1_pilot.py",
+      "line 225",
+      "t0",
+      "= task_id.split(\":\")[0] t0 = time.perf_counter() successors, to"
+    ],
+    [
+      "24823_Perceptive_Closure_Ident_Supplementary Material.zip!Experiment/PC-TAU-anonymous/scripts/phase1_pilot.py",
+      "line 238",
+      "t0",
+      "elapsed = time.perf_counter() - t0 multi_action = n_viable >= 2 and len"
+    ],
+    [
+      "24823_Perceptive_Closure_Ident_Supplementary Material.zip!Experiment/Stage-3-Positive-XACML--anonymous/artifacts/audits/certification_rehearsal/REHEARSAL_SWEEP_001/raw_reports/C_redteam.md",
+      "line 7",
+      "T0",
+      "ty. CM4 split-transaction Atom: T0 Detail feedback into experimenter world-valu"
+    ],
+    [
+      "PC-X-Common-Answer (1).pdf",
+      "page 5",
+      "T: 0",
+      "s model the bound is exact. sup T: 0<CF (T) < ∞ CG(T) CF(T) = max B∈G N(B)=Γ. Sha"
+    ],
+    [
+      "PC-X-Common-Answer.pdf",
+      "page 5",
+      "T: 0",
+      "s model the bound is exact. sup T: 0<CF (T) < ∞ CG(T) CF(T) = max B∈G N(B)=Γ. Sha"
+    ],
+    [
+      "PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 58",
+      "T0",
+      "lusion identifiable. **Resolve T0 explicitly.** Search for T0, T00, Theorem 0"
+    ],
+    [
+      "PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 58",
+      "T0",
+      "lve T0 explicitly.** Search for T0, T00, Theorem 0 and equivalent labels as who"
+    ],
+    [
+      "PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 58",
+      "T00",
+      "T0 explicitly.** Search for T0, T00, Theorem 0 and equivalent labels as whole id"
+    ],
+    [
+      "PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 58",
+      "Theorem 0",
+      "plicitly.** Search for T0, T00, Theorem 0 and equivalent labels as whole identifiers i"
+    ],
+    [
+      "PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 58",
+      "T0",
+      "the exact source of a distinct T0 or prove an alias from the texts. Otherwise"
+    ],
+    [
+      "PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 58",
+      "T0",
+      "from the texts. Otherwise keep `T0_UNRESOLVED` and identify the missing evidenc"
+    ],
+    [
+      "PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 87",
+      "T0",
+      "rate agents for original PC and T0 tracing, PC-X and variant reconciliation, in"
+    ],
+    [
+      "PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 152",
+      "T0",
+      "registers and add original PC, T0, clauses, aliases and any missing results. I"
+    ],
+    [
+      "PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 243",
+      "T0",
+      "ce pins, original PC inventory, T0 ruling, aliases, dependency graph, per-resul"
+    ],
+    [
+      "PC-X-Solvability-Codex-Kit.zip!PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 58",
+      "T0",
+      "lusion identifiable. **Resolve T0 explicitly.** Search for T0, T00, Theorem 0"
+    ],
+    [
+      "PC-X-Solvability-Codex-Kit.zip!PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 58",
+      "T0",
+      "lve T0 explicitly.** Search for T0, T00, Theorem 0 and equivalent labels as who"
+    ],
+    [
+      "PC-X-Solvability-Codex-Kit.zip!PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 58",
+      "T00",
+      "T0 explicitly.** Search for T0, T00, Theorem 0 and equivalent labels as whole id"
+    ],
+    [
+      "PC-X-Solvability-Codex-Kit.zip!PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 58",
+      "Theorem 0",
+      "plicitly.** Search for T0, T00, Theorem 0 and equivalent labels as whole identifiers i"
+    ],
+    [
+      "PC-X-Solvability-Codex-Kit.zip!PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 58",
+      "T0",
+      "the exact source of a distinct T0 or prove an alias from the texts. Otherwise"
+    ],
+    [
+      "PC-X-Solvability-Codex-Kit.zip!PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 58",
+      "T0",
+      "from the texts. Otherwise keep `T0_UNRESOLVED` and identify the missing evidenc"
+    ],
+    [
+      "PC-X-Solvability-Codex-Kit.zip!PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 87",
+      "T0",
+      "rate agents for original PC and T0 tracing, PC-X and variant reconciliation, in"
+    ],
+    [
+      "PC-X-Solvability-Codex-Kit.zip!PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 152",
+      "T0",
+      "registers and add original PC, T0, clauses, aliases and any missing results. I"
+    ],
+    [
+      "PC-X-Solvability-Codex-Kit.zip!PC-X-Foundations-of-Solvability-Codex-Prompt.md",
+      "line 243",
+      "T0",
+      "ce pins, original PC inventory, T0 ruling, aliases, dependency graph, per-resul"
+    ],
+    [
+      "PC-X-Solvability-Codex-Kit.zip!README.md",
+      "line 10",
+      "T0",
+      "possible overlaps. Original PC, T0, clauses, aliases and later discoveries need"
+    ]
+  ]
+}

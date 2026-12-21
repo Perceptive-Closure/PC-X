@@ -1,0 +1,18 @@
+d3d8f0d6f14d548ce4b95dfa4341d8db54ad7876 93b93aaf46416cc14387b15d07fbbfe179d5193b47f57ec4ca9e463de29369aa
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+test_development_and_holdout_requests_are_distinct (test_preflight.PreflightTests.test_development_and_holdout_requests_are_distinct) ... ok
+test_each_attainable_readout_has_a_unique_prediction (test_preflight.PreflightTests.test_each_attainable_readout_has_a_unique_prediction) ... ok
+test_evidence_ablation_is_inaccessible (test_preflight.PreflightTests.test_evidence_ablation_is_inaccessible) ... ok
+test_exact_correlated_target_set (test_preflight.PreflightTests.test_exact_correlated_target_set) ... ok
+test_exact_global_query_minimum (test_preflight.PreflightTests.test_exact_global_query_minimum) ... ok
+test_no_audit_refuses_to_forecast (test_preflight.PreflightTests.test_no_audit_refuses_to_forecast) ... ok
+test_only_admission_counts_can_be_read (test_preflight.PreflightTests.test_only_admission_counts_can_be_read) ... ok
+test_renderer_equality_is_extensional (test_preflight.PreflightTests.test_renderer_equality_is_extensional) ... ok
+test_two_worlds_two_source_compatible_completions (test_preflight.PreflightTests.test_two_worlds_two_source_compatible_completions) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.180s
+
+OK
+
+exit 0

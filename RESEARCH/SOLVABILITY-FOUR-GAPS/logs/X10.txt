@@ -1,0 +1,26 @@
+4a16ef37d0e90e856560ce153c0fd690c28016b6 810133314b98d5af36f026dc45ca84f2cebcaf47e24ed7cb44f51d171d696031
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+test_open_and_detect_balanced_design_dependency (test_x10.CustodyTests.test_open_and_detect_balanced_design_dependency) ... ok
+test_public_development_trials_replay_and_strip_missing_truth (test_x10.CustodyTests.test_public_development_trials_replay_and_strip_missing_truth) ... ok
+test_reject_release_at_wrong_tip (test_x10.CustodyTests.test_reject_release_at_wrong_tip) ... ok
+test_reservation_reads_only_off_population_card_fact (test_x10.CustodyTests.test_reservation_reads_only_off_population_card_fact) ... ok
+test_exact_projection_and_reader_control (test_x10.MonitorTests.test_exact_projection_and_reader_control) ... ok
+test_independent_card_and_false_alarm_counts (test_x10.MonitorTests.test_independent_card_and_false_alarm_counts) ... ok
+test_minimum_audit_and_expected_random_cost (test_x10.MonitorTests.test_minimum_audit_and_expected_random_cost) ... ok
+test_t25_attained_bounds (test_x10.MonitorTests.test_t25_attained_bounds) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.404s
+
+OK
+
+exit 0
+['src/x10.py', 'replay']
+{
+  "heldout_trials": 16384,
+  "threshold_confirmations": 4,
+  "forecast_envelope_overlaps": 8,
+  "episode_data_sha256": "1269290b40011c127201036e7789c8bfd4d9963b5ab2687a6b1df4711d8c0d71"
+}
+
+exit 0

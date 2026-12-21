@@ -1,0 +1,272 @@
+group,record,original_id,upstream_status_or_role,source_path,source_detail
+inherited,1,PC.C,definition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 1
+inherited,2,PC.Q,definition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 2
+inherited,3,PC.D1,definition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 3
+inherited,4,PC.I1,definition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 4
+inherited,5,PC.I2,definition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 5
+inherited,6,PC.I3,witness,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 6
+inherited,7,PC.Pol,definition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 7
+inherited,8,PC.Rand,derived,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 8
+inherited,9,PC.K,definition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 9
+inherited,10,PC.Delta,definition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 10
+inherited,11,PC.D2,definition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 11
+inherited,12,PC.D3,definition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 12
+inherited,13,PC.D3T,definition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 13
+inherited,14,PC.V,definition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 14
+inherited,15,PC.T1f,witness,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 15
+inherited,16,PC.T1s,witness,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 16
+inherited,17,PC.T1d,derived,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 17
+inherited,18,PC.T2f,witness,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 18
+inherited,19,PC.T2s,witness,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 19
+inherited,20,PC.Co1,derived,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 20
+inherited,21,PC.Ker,definition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 21
+inherited,22,PC.Bis,definition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 22
+inherited,23,PC.T3i,derived,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 23
+inherited,24,PC.T3ii,proof gap,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 24
+inherited,25,PC.T3iii,conditional,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 25
+inherited,26,PC.P1,proof detail missing,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 26
+inherited,27,PC.P2H,witness,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 27
+inherited,28,PC.P2P,witness,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 28
+inherited,29,PC.P2A,witness,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 29
+inherited,30,PC.P2term,witness,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 30
+inherited,31,PC.P2touch,witness,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 31
+inherited,32,PC.P2cost,witness,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 32
+inherited,33,PC.P2supp,conditional,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 33
+inherited,34,PC.P2obs,witness,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 34
+inherited,35,PC.P3lo,derived,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 35
+inherited,36,PC.P3hi,derived,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 36
+inherited,37,PC.P3ext,conditional,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 37
+inherited,38,PC.P4if,derived,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 38
+inherited,39,PC.P4only,derived,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 39
+inherited,40,PC.P5in,conditional,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 40
+inherited,41,PC.P5out,derived,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 41
+inherited,42,PC.P6lo,witness,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 42
+inherited,43,PC.P6hi,witness,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 43
+inherited,44,PC.P7mono,derived,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 44
+inherited,45,PC.P7eq,derived,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 45
+inherited,46,R.P1,repaired witness,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 46
+inherited,47,R.P2,clarified,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 47
+inherited,48,R.P3,generalization,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 48
+inherited,49,R.P4,extension,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 49
+inherited,50,R.P5,extension,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 50
+inherited,51,R.P6,clarified,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 51
+inherited,52,R.P7,clarified,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 52
+inherited,53,R.T3,repaired proof,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 53
+inherited,54,R.T3weak,refuted weakening,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 54
+inherited,55,PC.Polaris,reported example,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 55
+inherited,56,PC.XACML,"conditional, seal checked",evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 56
+inherited,57,PC.Tau,reported,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 57
+inherited,58,PC.Live,reported,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 58
+inherited,59,PC.Struct,reported,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 59
+inherited,60,PC.Sanity,reported,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 60
+inherited,61,PC.DSCF,reported,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 61
+inherited,62,PC.Persistence,reported,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,pc/inventory.csv record 62
+inherited,63,B.1/T01,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 1
+inherited,64,B.2/T02,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 2
+inherited,65,B.2/evaluation,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 3
+inherited,66,B.3/T03.1,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 4
+inherited,67,B.3/T03.2,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 5
+inherited,68,B.3/T03.3,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 6
+inherited,69,B.4/T04,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 7
+inherited,70,B.5/T05,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 8
+inherited,71,B.6/T06,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 9
+inherited,72,B.7/T07,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 10
+inherited,73,B.8/T08,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 11
+inherited,74,B.8/product,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 12
+inherited,75,B.9/T09,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 13
+inherited,76,B.9/routing,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 14
+inherited,77,B.10/T10.a,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 15
+inherited,78,B.10/T10.b,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 16
+inherited,79,B.11/T11,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 17
+inherited,80,B.11/evaluation,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 18
+inherited,81,B.12/T12,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 19
+inherited,82,B.13/T13,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 20
+inherited,83,B.14/T14.a,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 21
+inherited,84,B.14/T14.b,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 22
+inherited,85,B.14/paired,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 23
+inherited,86,B.14/T14.c,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 24
+inherited,87,B.15/T15,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 25
+inherited,88,B.16/T16,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 26
+inherited,89,B.17/T17,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 27
+inherited,90,B.18/T18,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 28
+inherited,91,B.19/T19,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 29
+inherited,92,B.19/direct,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 30
+inherited,93,B.20/T20,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 31
+inherited,94,B.21/T21,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 32
+inherited,95,B.22/T22,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 33
+inherited,96,B.22/allocation,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 34
+inherited,97,B.23/T23.a,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 35
+inherited,98,B.23/T23.b,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 36
+inherited,99,B.24/T24,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 37
+inherited,100,B.25/T25.a,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 38
+inherited,101,B.25/T25.b,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 39
+inherited,102,B.26/T26.a,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 40
+inherited,103,B.27/T27.a,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 41
+inherited,104,B.28/T28.a,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 42
+inherited,105,B.29/T29.a,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 43
+inherited,106,B.29/T29.b,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 44
+inherited,107,B.29/negative option,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 45
+inherited,108,B.30/T30,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 46
+inherited,109,C.1/T30.S,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 47
+inherited,110,C.1/static,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 48
+inherited,111,C.2/M01.1,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 49
+inherited,112,C.2/support circuit,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 50
+inherited,113,C.3/M01.2,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 51
+inherited,114,C.3/exact-cost,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 52
+inherited,115,C.4/M01.3,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 53
+inherited,116,C.4/unbounded,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 54
+inherited,117,C.5/M02.1,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 55
+inherited,118,C.5/intervention,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 56
+inherited,119,C.6/M02.2,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 57
+inherited,120,C.7/M02.3,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 58
+inherited,121,C.7/noise,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 59
+inherited,122,C.8/M02.4,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 60
+inherited,123,C.8/dynamic,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 61
+inherited,124,C.9/M02.5,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 62
+inherited,125,C.9/gap,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 63
+inherited,126,C.10/M03.1,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 64
+inherited,127,C.10/calibration,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 65
+inherited,128,C.11/M03.2,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 66
+inherited,129,C.11/prospective,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 67
+inherited,130,C.12/M04.1,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 68
+inherited,131,C.13/M04.2,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 69
+inherited,132,C.14/M04.3,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 70
+inherited,133,C.14/confidence,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 71
+inherited,134,C.15/M04.4,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 72
+inherited,135,C.16/T25.J,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 73
+inherited,136,C.16/ratios,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 74
+inherited,137,C.17/T26.C,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 75
+inherited,138,C.17/conditional,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 76
+inherited,139,C.18/T27.J,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 77
+inherited,140,C.19/T29.J,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 78
+inherited,141,C.19/uncapped,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 79
+inherited,142,C.20/T07.K,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 80
+inherited,143,C.20/expected,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 81
+inherited,144,C.20/noise,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 82
+inherited,145,C.21/T30.CG.1,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 83
+inherited,146,C.22/T30.CG.2,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 84
+inherited,147,C.23/T30.C.3,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 85
+inherited,148,D.1/T30.P1,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 86
+inherited,149,D.2/T30.P2,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 87
+inherited,150,D.3/T30.P3,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 88
+inherited,151,D.4/T30.P4,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 89
+inherited,152,D.5/T30.A.1,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 90
+inherited,153,D.6/T30.A.2,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 91
+inherited,154,D.7/T30.A.3,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 92
+inherited,155,D.7/expected,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 93
+inherited,156,D.8/T30.A.4,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 94
+inherited,157,D.9/T30.U.1,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 95
+inherited,158,D.10/T30.U.2,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 96
+inherited,159,D.11/T30.U.3,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 97
+inherited,160,D.12/T30.U.4,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 98
+inherited,161,D.12/physical note,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 99
+inherited,162,D.13/continuity,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 100
+inherited,163,D.14/ROC,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 101
+inherited,164,E.1/G01.1,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 102
+inherited,165,E.1/optimization,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 103
+inherited,166,E.2/G01.2,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 104
+inherited,167,E.2/boundaries,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 105
+inherited,168,E.3/G02.1,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 106
+inherited,169,E.4/G02.2,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 107
+inherited,170,E.5/G02.3,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 108
+inherited,171,E.6/G02.4,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 109
+inherited,172,F.1/A.G1,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 110
+inherited,173,F.2/A.G2,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 111
+inherited,174,F.3/A.G3,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 112
+inherited,175,F.3/maintenance,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 113
+inherited,176,G.1/U.G1,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 114
+inherited,177,G.2/U.G2,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 115
+inherited,178,G.3/U.G3,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 116
+inherited,179,G.3/transport,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 117
+inherited,180,G.3/grid,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 118
+inherited,181,G.4/U.G4,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 119
+inherited,182,G.4/identity,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 120
+inherited,183,G.4/close pairs,as scoped in named edition,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,atlas/recovery.csv record 121
+inherited,184,T31.v0,Qualified. Broader G0 reading false,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 1
+inherited,185,T31.v1,Proved on bounded complete prefix trees,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 2
+inherited,186,T32.info,Proved on expanded occurrences,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 3
+inherited,187,T32.v0,Proved for finite games,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 4
+inherited,188,T33.v0,Refuted twice,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 5
+inherited,189,T33.v1,Proved under respective menu and pure-read conditions,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 6
+inherited,190,T34.B,Proved for charged exclusive access,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 7
+inherited,191,T34.U1.1,Proved for U.G3 stochastic menu,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 8
+inherited,192,T34.v0,Refuted on weak reading,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 9
+inherited,193,T34.v1,Proved,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 10
+inherited,194,T35.N1,Repaired for startup and probability factors,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 11
+inherited,195,T35.transfer,Refuted. Residual cell test exact and C1 sufficient,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 12
+inherited,196,T35.v0,Proved by support inclusion,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 13
+inherited,197,T36.P4,Proved with informed opponent observing each action,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 14
+inherited,198,T36.P5,Proved for real behavioral kernels. False for exact rational preservation,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 15
+inherited,199,T36.R,Proved. Exactly 2^n−1,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 16
+inherited,200,T36.v0,Proved for prefix safety and fixed due dates. False for repeated quotas,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 17
+inherited,201,T37.v0,Refuted,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 18
+inherited,202,T37.v1,Proved on binding authenticated families,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 19
+inherited,203,T38.dose,Proved. Conditional iff for all caps,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 20
+inherited,204,T38.measurement,Proved with the fixed-mode qualification,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 21
+inherited,205,T38.v0,Both refuted. Joint feasibility is distinct,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 22
+inherited,206,T39.v0,Refuted,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 23
+inherited,207,T39.v1,Proved with scope 1.1,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 24
+inherited,208,T40.F,"Proved. Cover plus one iff the pre-cap suffices, NP-complete in the listed menu encoding",evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 25
+inherited,209,T40.G,"Proved. 5+min(n,d) at p≥n, 5+d otherwise with upgrade available",evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 26
+inherited,210,T40.R1,Proved with stored pre-answers. Exact min–max price,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 27
+inherited,211,T40.R2,Proved. Equal feasible hard caps with decisions independent of measurement answers until delivery,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 28
+inherited,212,T40.R3,Proved sharp worst-family price (q^d−1)/(q−1),evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 29
+inherited,213,T40.R4,Proved sharp balanced geometric sum with same lower bound in uniform mean on the attaining tree,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 30
+inherited,214,T40.R4.6,Proved. Minimum cost of feasible geometric level blocks,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 31
+inherited,215,T40.v0,Proved by dual positive and all-command negative certificates,evidence/SOLVABILITY-BASIS/sources/dependency-edges.csv,later.csv record 32
+basis,1,IA1,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,basis/matrix.md
+basis,2,IA2,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,basis/matrix.md
+basis,3,C0,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,MAIN-THEOREM.md
+basis,4,C1,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,MAIN-THEOREM.md
+basis,5,C2,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,MAIN-THEOREM.md
+basis,6,C2f,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/extensions.md
+basis,7,C3,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/C3-first.md
+basis,8,C3q,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/C3-first.md
+basis,9,C4,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,MAIN-THEOREM.md
+basis,10,C5,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/bands-v2-proof.md
+basis,11,C5p,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/clarifications.md
+basis,12,A1a,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/A.md
+basis,13,A1b,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/A.md
+basis,14,A1c,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/A.md
+basis,15,AU,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/A.md
+basis,16,AE,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/A.md
+basis,17,AE2,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/extensions.md
+basis,18,B1N,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/B.md
+basis,19,B1S,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/B.md
+basis,20,Bunit,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/B.md
+basis,21,Bearly,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/B.md
+basis,22,Bsignal,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/B.md
+basis,23,Bproduct,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/B.md
+basis,24,Bperm,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/B.md
+basis,25,Bcolor,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/B.md
+basis,26,BRamsey,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/B.md
+basis,27,Bstrategy,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/B.md
+basis,28,Bstop,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/B.md
+basis,29,D1,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/domains.md
+basis,30,D2,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/A.md
+basis,31,D3,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/domains.md
+basis,32,D4,accept,evidence/SOLVABILITY-BASIS/results/decisions.psv,results/domains.md
+boundary,1,N01,retain public fibers,evidence/SOLVABILITY-BASIS/results/failures.csv,A.md
+boundary,2,N02,require A1,evidence/SOLVABILITY-BASIS/results/failures.csv,../basis/matrix.md
+boundary,3,N03,require A2,evidence/SOLVABILITY-BASIS/results/failures.csv,../basis/matrix.md
+boundary,4,N04,require attainment,evidence/SOLVABILITY-BASIS/results/failures.csv,../MAIN-THEOREM.md
+boundary,5,N05,add sensitivities,evidence/SOLVABILITY-BASIS/results/failures.csv,../MAIN-THEOREM.md
+boundary,6,N06,retain contacts and provenance,evidence/SOLVABILITY-BASIS/results/failures.csv,extensions.md
+boundary,7,N07,add all cylinders,evidence/SOLVABILITY-BASIS/results/failures.csv,A.md
+boundary,8,N08,compact ambient required for general implication,evidence/SOLVABILITY-BASIS/results/failures.csv,A.md
+boundary,9,N09,quantify per finite cap,evidence/SOLVABILITY-BASIS/results/failures.csv,A.md
+boundary,10,N10,closed choice is additional,evidence/SOLVABILITY-BASIS/results/failures.csv,A.md
+boundary,11,N11,refute total uniform bound,evidence/SOLVABILITY-BASIS/results/failures.csv,extensions.md
+boundary,12,N12,unbounded conflict at cap n−1,evidence/SOLVABILITY-BASIS/results/failures.csv,B.md
+boundary,13,N13,require independent access,evidence/SOLVABILITY-BASIS/results/failures.csv,B.md
+boundary,14,N14,keep receipt late,evidence/SOLVABILITY-BASIS/results/failures.csv,B.md
+boundary,15,N15,countermodel,evidence/SOLVABILITY-BASIS/results/failures.csv,domains.md
+boundary,16,N16,check permission,evidence/SOLVABILITY-BASIS/results/failures.csv,domains.md
+boundary,17,N17,carry supported state and time,evidence/SOLVABILITY-BASIS/results/failures.csv,domains.md
+boundary,18,N18,need forced resets,evidence/SOLVABILITY-BASIS/results/failures.csv,domains.md
+boundary,19,N19,distinguish estimators,evidence/SOLVABILITY-BASIS/results/failures.csv,clarifications.md
+boundary,20,N20,require integer ends,evidence/SOLVABILITY-BASIS/results/failures.csv,bands-v2-proof.md
+boundary,21,N21,require eligible ambient extremes,evidence/SOLVABILITY-BASIS/results/failures.csv,../agents/confirm/first.md
+boundary,22,N22,transport public histories,evidence/SOLVABILITY-BASIS/results/failures.csv,../sources/t3/review.md
+boundary,23,N23,restrict carrier,evidence/SOLVABILITY-BASIS/results/failures.csv,../sources/p1/review.md
+boundary,24,N24,erase dependent incidence,evidence/SOLVABILITY-BASIS/results/failures.csv,../sources/p2/review.md

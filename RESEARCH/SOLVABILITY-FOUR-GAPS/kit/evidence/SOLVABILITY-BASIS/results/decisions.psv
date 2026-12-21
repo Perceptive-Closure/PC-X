@@ -1,0 +1,33 @@
+ID|decision|domain|scope or reason|proof|attack|verification|priority
+IA1|accept|shared|Independence and general operational necessity. Dominated pairs limit necessity.|basis/matrix.md|agents/external/review.md|agents/confirm/review.md|agents/priority/prior.md
+IA2|accept|shared|Charge additivity independent. Both projection and pasting can misprice without it.|basis/matrix.md|agents/external/review.md|agents/confirm/review.md|agents/priority/prior.md
+C0|accept|shared|Infima always. Equality at the cap requires attainment.|MAIN-THEOREM.md|agents/hostile/first.md|agents/confirm/review.md|agents/priority/prior.md
+C1|accept|shared|Price equality and discrepancy iff envelope agreement and norm, respectively. Contact required for the same optimal settings.|MAIN-THEOREM.md|agents/hostile/first.md|agents/confirm/review.md|agents/priority/prior.md
+C2|accept|shared|Sharp total variation allowance for two independent nonnegative Lipschitz tariffs.|MAIN-THEOREM.md|agents/hostile/first.md|agents/confirm/review.md|agents/priority/prior.md
+C2f|accept|shared|Fixed continuous tariff on the stated compact metric model. Round pair charges in integer dial ambiguity.|results/extensions.md|agents/external/first.md|agents/confirm/review.md|agents/priority/prior.md
+C3|accept|geometry|Middle endpoints and gap certificates. Integral ambient endpoints. No reuse of intervals.|results/C3-first.md|agents/hostile/first.md|agents/confirm/review.md|agents/priority/prior.md
+C3q|accept|geometry|Equal records reveal clipped integer slopes at the rounded rate. Full-domain padding available.|results/C3-first.md|agents/hostile/first.md|agents/confirm/review.md|agents/priority/prior.md
+C4|accept|service|Same setting, rectangular conditional outcomes and additive setup. Direct finite translation only.|MAIN-THEOREM.md|agents/hostile/first.md|agents/confirm/review.md|agents/priority/prior.md
+C5|accept|geometry|Both fixed continuous tariff losses with integer anchors. Post-holdout.|results/bands-v2-proof.md|agents/confirm/first.md|agents/verify_ab/review.md|agents/prior_v2/prior.md
+C5p|accept|geometry|Continuous rational affine pieces, O(p) arithmetic including floors. Bit costs separately.|results/clarifications.md|verification/anchor/report.md|agents/verify_ab/review.md|agents/prior_v2/prior.md
+A1a|accept|compactness|Closed to finite character on a compact product.|results/A.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+A1b|accept|compactness|Finite character to closedness using all commitments.|results/A.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+A1c|accept|compactness|Cut identity in both directions at integer budgets.|results/A.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+AU|accept|compactness|Unique irredundant finite supports for the specified supremum rule only.|results/A.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+AE|accept|computability|Diagonal failure and negative-information closed choice. Representation matters.|results/A.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+AE2|accept|computability|No total computable bound on all promised codes. Finite lists decidable.|results/extensions.md|agents/external/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+B1N|accept|common answer|Simulate test phases with off-promise cutoffs.|results/B.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+B1S|accept|common answer|One late receipt and auxiliary tuple worlds, all promises.|results/B.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+Bunit|accept|common answer|Independent parity padding at stated expansion cost.|results/B.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+Bearly|accept|common answer|Early maximum on tuple construction and finite conflict hierarchy only.|results/B.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+Bsignal|accept|common answer|All messages compatible early with each incident world. Positive finite denominator.|results/B.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+Bproduct|accept|common answer|Rectangular message products with finite domination, coupling across coordinates allowed.|results/B.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+Bperm|accept|common answer|Upward profiles and static permissions.|results/B.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+Bcolor|accept|common answer|Menu chosen after promise, before evidence. Free reads stay local.|results/B.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+BRamsey|accept|common answer|Threshold equivalence. No new numerical Ramsey bound.|results/B.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+Bstrategy|accept|common answer|Arbitrary strategy conflicts despite terminal conflict number two.|results/B.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+Bstop|accept|common answer|Three labels, binary singleton answers and all free reads poolable before purchase.|results/B.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+D1|accept|logic|Structure truth and fixed calculus with length accounting. No universal proof calculus inferred.|results/domains.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+D2|accept|computation|A single machine on every valid name. Extensionality if required.|results/A.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+D3|accept|PC|Passive or explicit intervention semantics. Source authority and documentary proof remain separate.|results/domains.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md
+D4|accept|control|Finite public-recall dynamics. Infinite extension requires separate obligations.|results/domains.md|agents/negative/first.md|agents/verify_ab/review.md|agents/prev/prior.md

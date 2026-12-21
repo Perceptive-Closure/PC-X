@@ -1,0 +1,52 @@
+b6ce562aa91323f2913615b92e91ffb2b9cc4731 6d1d1acb05bea4f932041579e1904a5e052831801f8108e8d778baf31b454a38
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+test_address_lower_bounds_and_explicit_domains (test_audit.OptimizerChecks.test_address_lower_bounds_and_explicit_domains) ... ok
+test_constant_target_and_explicit_full_acquisition (test_audit.OptimizerChecks.test_constant_target_and_explicit_full_acquisition) ... ok
+test_inconsistent_domain_never_certifies (test_audit.OptimizerChecks.test_inconsistent_domain_never_certifies) ... ok
+test_majority_has_strict_local_minimax_gap (test_audit.OptimizerChecks.test_majority_has_strict_local_minimax_gap) ... ok
+test_no_query_and_full_answer_alias_witnesses (test_audit.OptimizerChecks.test_no_query_and_full_answer_alias_witnesses) ... ok
+test_positive_integer_cost_and_prior_required (test_audit.OptimizerChecks.test_positive_integer_cost_and_prior_required) ... ok
+test_routed_touch_and_ablated_interface (test_audit.OptimizerChecks.test_routed_touch_and_ablated_interface) ... ok
+test_weighted_categorical_has_three_attainable_answers (test_audit.OptimizerChecks.test_weighted_categorical_has_three_attainable_answers) ... ok
+test_all_baselines_use_only_allowed_answers (test_audit.PolicyAdversarialChecks.test_all_baselines_use_only_allowed_answers) ... ok
+test_rejects_corrupted_leaf_label (test_audit.PolicyAdversarialChecks.test_rejects_corrupted_leaf_label) ... ok
+test_rejects_hidden_completion_selection (test_audit.PolicyAdversarialChecks.test_rejects_hidden_completion_selection) ... ok
+test_rejects_missing_and_unreachable_answer_branches (test_audit.PolicyAdversarialChecks.test_rejects_missing_and_unreachable_answer_branches) ... ok
+test_rejects_mixed_certification_and_premature_abstention (test_audit.PolicyAdversarialChecks.test_rejects_mixed_certification_and_premature_abstention) ... ok
+test_rejects_repeated_query (test_audit.PolicyAdversarialChecks.test_rejects_repeated_query) ... ok
+test_rejects_unavailable_query (test_audit.PolicyAdversarialChecks.test_rejects_unavailable_query) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.029s
+
+OK
+
+exit 0
+['run.py', '--check']
+fatal: not a git repository (or any of the parent directories): .git
+Traceback (most recent call last):
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-o_g1jzyu\EXPERIMENTS\EXP-X04\run.py", line 329, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-o_g1jzyu\EXPERIMENTS\EXP-X04\run.py", line 318, in main
+    summary, payloads, observations = execute(protocol)
+                                      ~~~~~~~^^^^^^^^^^
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-o_g1jzyu\EXPERIMENTS\EXP-X04\run.py", line 219, in execute
+    predecessor, scopes = load_predecessor(ROOT, protocol["x03"])
+                          ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-o_g1jzyu\EXPERIMENTS\EXP-X04\src\predecessor.py", line 23, in load_predecessor
+    if _git(root, "rev-parse", f"{commit}^{{commit}}").decode().strip() != commit:
+       ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-o_g1jzyu\EXPERIMENTS\EXP-X04\src\predecessor.py", line 16, in _git
+    return subprocess.run(
+           ~~~~~~~~~~~~~~^
+        ["git", *arguments], cwd=root, check=True, stdout=subprocess.PIPE,
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ).stdout
+    ^
+  File "C:\Users\Saif malik\AppData\Local\Programs\Python\Python313\Lib\subprocess.py", line 577, in run
+    raise CalledProcessError(retcode, process.args,
+                             output=stdout, stderr=stderr)
+subprocess.CalledProcessError: Command '['git', 'rev-parse', 'd85fe1cdb76cbc6d03e58e34f320c4c58a3f243c^{commit}']' returned non-zero exit status 128.
+
+exit 1

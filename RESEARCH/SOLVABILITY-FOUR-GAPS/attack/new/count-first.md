@@ -1,0 +1,3 @@
+# C3 supplement first attack
+2026-12-21 17:13 +05. Previously reviewed v1 C3 and proof/new/compose. Only locks/count and compose reopened before this record.
+Each fiber is a weakly decreasing sequence of M+1 thresholds in 0..M+1, including the empty sentinel. Stars and bars gives binom(2M+2,M+1) choices. Realize each by rows for minimal points and distinguish by caps. For N joint choices pack one rank in ceil(log2 N) bits. Try M=q=1, N=6. With an external end marker all six words of lengths one and two suffice instead of three. Including the empty word gives floor(log2 N) worst-case by counting. At M=0 the power of two forces q bits even then.

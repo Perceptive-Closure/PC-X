@@ -1,0 +1,4 @@
+# C3 supplement verdict
+2026-12-21 17:13:46 +05 after count-first. Previously reviewed v1 C3.
+G2 and proof/new/count pass. A minimal antichain has no repeated coordinate. The two selected coordinate sets uniquely recover its decreasing matching, even when both are empty. Complementing the second set gives exactly an s-subset of 2s items for s=M+1. This independently confirms the threshold count. C2 distinguishes every differing tuple, so a joint rank needs exactly ceil(log2 N) fixed bits for N=binom(2s,s)^q classes, excluding pointers with known schema and unlimited computation.
+Free boundaries and an allowed empty word give 2^(L+1)-1 choices, hence floor(log2 N) worst case. At q=M=1 six classes fit two bits versus three. At M=0 both need q, including one at q=1. Prefix-free coding retains the fixed bound. G2 correctly limits its sharpened statement.

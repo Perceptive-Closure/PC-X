@@ -1,0 +1,5 @@
+Explicit vector worlds versus reduced recurrence: 2,176 prices matched.
+Binary construction versus weighted pair cover: 15,309 prices matched.
+Early and late star fixtures: 1,002 prices matched.
+Six labels, three receipts: all 5,984 starting row multisets fit 12 tests.
+All finite comparisons passed.

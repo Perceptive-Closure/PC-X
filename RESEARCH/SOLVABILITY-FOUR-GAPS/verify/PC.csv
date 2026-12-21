@@ -1,0 +1,63 @@
+id,report
+U001,Data only. The reachable cell must have a compatible witness somewhere in it. A representative without a direct world passes when pooled with such a witness.
+U002,Source membership conjoins guard and permission. Flipping permission behind a false guard proves the menu cannot recover authority.
+U003,"Singleton image suffices even with several worlds. Empty image is outside the reachable contract, so treating it as open only describes an extension."
+U004,Agreed. An E branch and an arbitrarily rare R branch generate ER by existential quantification for each coordinate separately.
+U005,Check by prefiltering. No surviving enabled move changes its successor distribution or legal support. Pruning an R branch of ER fails this condition.
+U006,"V6 repair. Identity admits no further split, as attacked. Use names v,w,c,d supporting 01,0,1,0. Partition v|w|cd, H=v, fixed permission. Unit e admits w. Free r splits cd. Grant a stop after e, or instead require one bundled er transaction. Both terminate at 0 with cost 1. Freeze R gives 1 versus infinity. Checked both partitions by enumerating represented worlds at v,w. This realizes the archived batching claim without observing P. No claim of full tree equality."
+U007,Reaching an alias requires legal choice everywhere under that record. Finite height excludes a return loop even if it exits almost surely eventually.
+U008,A finite supported tree induces finitely many decision patterns on visible nodes. Select a positive pattern of common independent coins. Each retained path was already charged.
+U009,Eight separate optimization problems on one entry. With an EA-only closer I get finite coordinates exactly at ∅ and R.
+U010,Agree. Restriction shrinks feasible trees without lowering any retained cost. An infinite baseline gives no defined difference.
+U011,"Definition over all induced labelled trees, including failure and available loops. Matching cheapest successful trees would discard this information."
+U012,Image must range over realized locator maps too. Taking Cartesian products of coordinate images could invent inconsistent signatures.
+U013,Support union at a realized occurrence exists on jointly enabled locators only. Disabled and enabled with no changes are distinct.
+U014,A common penalty class requires all baselines finite. A mixture with even one dead baseline and one live case satisfies neither universal test.
+U015,Alternate proof works. Check additionally the archived ER versus E example by pooling two future names only on ER side and unpooling on fast admission. Backup isolated throughout. Costs after R are backup and unit.
+U016,No backup makes fast deletion fatal. Pure split works too if original name compatible only with 0 and pooled opposite. Sole visible command closes both.
+U017,Indistinguishability on unrestricted trees forces constant predictions. U015 breaks zero-gap invariance and U016 breaks frozen finiteness. Ordinary baseline finiteness persists.
+U018,"Opposite names pooled around 0 make separation possible with H unchanged. Alternate decoder points to an isolated 0 name. Fast write identical, backup changes only H. Requires unanchored interpretation."
+U019,"Delete the backup locator too. The split decoder now has empty frozen menu at an open entry, the admitting decoder still costs one."
+U020,Two values for the same input refute a universally correct point answer. Reporting both survives.
+U021,"Actual transition endpoints retain paths by concatenating edges, including loops. Success status alone would identify open nodes of unequal continuation ability."
+U022,Two-sided labelled incidence gives a mate per edge. No arbitrary successor pairing. Observation-wide interface must invert across the entire relevant menu union.
+U023,"Fixed normalization, checkpoints and support specify each Boolean inequality. An unobserved transient inside one atom adds no endpoint difference."
+U024,Repaired proof passes. At a shared prefix every physical state has some mate. Group matched edges by outcome and next observation to restore this invariant and path sums. Original arbitrary-pair inference fails.
+U025,Pairwise invariance against any single member fixes every coordinate. A duplicate dominated action refutes necessity of isomorphic menus.
+U026,"Proof needs terminal representatives. In archived P01, h_i,w_i support i. Merging h's hides the choice, separating them leaves no opposite witness since w cells must certify their own labels. Extra control signals would defeat the first step."
+U027,"With universal partition the active pool is unchanged by switching names. Erasing that primitive before deriving touch hides E, provided observations do too."
+U028,u supporting both labels keeps both states open through unpooling. Erasing P from primitive data conceals R while retaining decision status.
+U029,False ordinary guard masks a permission change on a reserve command. A remains a change to full authorization.
+U030,At a dead state immediate stop costs zero exactly when already closed. Remove dependent class labels along with status and keep observation constant.
+U031,Compare fast split and isolated admission to label 0. Under R only the latter executes. Projected kernels coincide after removing touch.
+U032,Single forced edge gives its tariff as the optimum. Use a price-independent public letter to avoid duplicating the erased value.
+U033,"Extra trap branch spoils certainty even with identical outcome. Keep both destinations in the state list and remove outcome incidence too, as specified in U047."
+U034,One visible fork bit picks the correct repair for unit cost. A common letter and common observation force the same choice and hence an open trap somewhere.
+U035,Intersection blocks least. Replay any actual tree verbatim there since restored commands need never be used.
+U036,Union blocks most. Any witness here is legal in each member. The bound can be infinite despite all finite actual answers.
+U037,Rectangular families realize both masks by coordinate selection. A common finite baseline permits identical subtraction. Intermediate prices can be missing.
+U038,"Every occurrence on the winning tree must survive, including cheaper branches. Replay gives the missing upper inequality."
+U039,A frozen minimizer attaining the common price is also admissible globally. Only one such optimum is needed.
+U040,Layers are unions of observation classes by induction on identical successor observation sets and filtered menus. One witnessing move per class strictly decreases insertion rank.
+U041,A stable outside state always has a remaining outside response to any surviving command. Iterating until the finite proposed stop yields failure.
+U042,Checked all 6^d partial record and exposure combinations for d=1…6 by enumeration of compatible parity values. A variable outside I∩J always flips parity with no change of represented cell.
+U043,Reads then exposures achieve 2d regardless of answers. Exposure before reading also changes P on singleton-domain records. Removing either operation type prevents certainty.
+U044,Compare available stops at each leaf. Homogeneity for the finer target implies it for the coarser. Replay uses unchanged optional stopping and no mandated report.
+U045,Reverse the same implication to get equal tree sets. Fibrewise homogeneity suffices even without full equality-partition agreement.
+U046,"Both reviews miss the four-name premise. Independently enumerated all 15 partitions of h0,h1,w0,w1. Only h0h1|w0|w1 preserves both open h's and correct w's. Opposite w cannot merge with h by terminal fidelity (reconstruction P01). Shared setup record then forces one repair."
+U047,Remove Y's support-indexed domain as well as adjacency. Either one or two same-letter edges now look identical. A second edge to an open dead node prevents any proper tree.
+U048,"Monotonicity needs no independence. Family 00,10,11 attains both masks without 01. Agreement on extreme values can occur even when extreme masks are absent."
+U049,"With feasible price C, each positive tariff has finitely many possible counts below C inclusive. Maxima are themselves path sums. Zero loops enlarge the tree set only."
+U050,"A history's possible states are exactly the same-letter-and-observation successor union by composability. Induction on proper tree height gives necessity, rank gives sufficiency."
+U051,"Block equality is equality of keys (I,values on I∩J) by construction. Comparing entire partitions instead requires checking all domains."
+U052,"Each target change affects only successful leaves, under every mask. Feasibility inclusion covers infinite values too. Requiring one common reported label would add constraints."
+U053,Public inverse works because two preimages of the same command in different alias menus must coincide by union injectivity. Labelled support coverage then preserves the entire set of attainable sums in each direction.
+U054,Shared free signal and locally singleton menus give left intersection empty versus right {c}. Original observations must omit menu disclosure. Local inverse choices alone fail.
+U055,"D pp.7–8,17 per sources/pc/PC.md leave admission timing open. A stored realm could be admitted early or only at serialization. Underlying implementation and completeness of these readings unverified."
+U056,X1–5 as recovered fix permission and designators and exclude earlier admission. Sole request changes H so exactly masks omitting E retain unit cost. No independent source trace or real tariff verification.
+U057,"K follows from one R route priced 1 and E route priced 2. 135/1080=1/8 on the shared topology. Counts reported in D via PC.md, no independent cell replay here."
+U058,5436−1982−145=3309. D summary distinguishes transport and stops. Matching and assignment unverified. Resolved-only rates need not estimate a paired effect.
+U059,"Split a mixed two-name cell, retain its original representative. Only R deletion prevents the sole closing action. D Appendix H reports a fixed instance, execution unverified here."
+U060,My parity enumeration tests the reconstructed formula only. D Appendix H design counts cannot be validated from that enumeration. Other runs unverified here.
+U061,31.58% cannot be an integer fraction out of all 120 rounded to two places. Conditional 6/19 works. D summary supplies no denominator here. No population inference or record verification.
+U062,"D Appendix J summary reports 90000 opportunities. Even multiplying by 39 gives 3510000, so no one-record-per-condition derivation of the separate 6210384 count. Trace linkage unverified."

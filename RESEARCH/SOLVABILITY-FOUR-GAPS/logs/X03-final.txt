@@ -1,0 +1,27 @@
+d85fe1cdb76cbc6d03e58e34f320c4c58a3f243c 3de548f74718650719f7e8f5c97abd7a3afddf92a5259b66dbd93157e17a1032
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+test_independent_path_values_for_all_complete_contracts (test_experiment.AuthorizationTests.test_independent_path_values_for_all_complete_contracts) ... ok
+test_semantically_meaningful_target_full_cost_and_audit_removal (test_experiment.AuthorizationTests.test_semantically_meaningful_target_full_cost_and_audit_removal) ... ok
+test_corrupted_proofs_and_witnesses_are_rejected (test_experiment.CertificateTests.test_corrupted_proofs_and_witnesses_are_rejected) ... ok
+test_empty_and_homogeneous (test_experiment.CertificateTests.test_empty_and_homogeneous) ... ok
+test_frozen_domain_counts_and_seeds (test_experiment.CertificateTests.test_frozen_domain_counts_and_seeds) ... ok
+test_greedy_cover_trap (test_experiment.CertificateTests.test_greedy_cover_trap) ... ok
+test_inaccessible_and_partly_accessible_realized_scopes (test_experiment.CertificateTests.test_inaccessible_and_partly_accessible_realized_scopes) ... ok
+test_multivalued_answers_and_multiple_minima (test_experiment.CertificateTests.test_multivalued_answers_and_multiple_minima) ... ok
+test_positive_weight_and_shape_validation (test_experiment.CertificateTests.test_positive_weight_and_shape_validation) ... ok
+test_protocol_perturbations (test_experiment.CertificateTests.test_protocol_perturbations) ... ok
+test_strict_global_realized_gap (test_experiment.CertificateTests.test_strict_global_realized_gap) ... ok
+test_weighted_cost_is_distinct_from_inclusion_minimality (test_experiment.CertificateTests.test_weighted_cost_is_distinct_from_inclusion_minimality) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.017s
+
+OK
+
+exit 0
+['run.py', '--check']
+c5b70726ab883d0febbb18335a0a4a1f37741b5509943eeaa3d891a0a46850c9  scopes.csv
+8c442a58174bcf166e1c1bda18584095222041ad84944d522c9f473f5ccda8c0  summary.json
+865 domains, 3828 scopes, 59971 exact subset checks, Python 3.13.7, 1.820s
+
+exit 0

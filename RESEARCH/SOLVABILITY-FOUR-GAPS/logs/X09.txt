@@ -1,0 +1,27 @@
+68624c9a0eea93ec304be8e4349727eda3381c76 33a304de0fb65cd8341af886484403196774582eec152feae7408d1adbf76f86
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+test_audit_radius_and_out_of_range_observations (test_x09.AuditTests.test_audit_radius_and_out_of_range_observations) ... ok
+test_fixed_blue_abstains (test_x09.AuditTests.test_fixed_blue_abstains) ... ok
+test_midpoint_and_empty_set_do_not_certify (test_x09.AuditTests.test_midpoint_and_empty_set_do_not_certify) ... ok
+test_receipt_rejects_unselected_queries (test_x09.AuditTests.test_receipt_rejects_unselected_queries) ... ok
+test_target_class_and_cost_of_each_frozen_profile (test_x09.AuditTests.test_target_class_and_cost_of_each_frozen_profile) ... ok
+test_exact_costs_and_bounds (test_x09.DesignTests.test_exact_costs_and_bounds) ... ok
+test_gold_changes_target_and_full_law (test_x09.DesignTests.test_gold_changes_target_and_full_law) ... ok
+test_interval_and_independent_threshold (test_x09.DesignTests.test_interval_and_independent_threshold) ... ok
+test_prespecified_coverage_and_power_checks (test_x09.DesignTests.test_prespecified_coverage_and_power_checks) ... ok
+test_bad_runtime_law_is_detected (test_x09.RuntimeTests.test_bad_runtime_law_is_detected) ... ok
+test_factor_warm_prefix_reaches_runtime_memory (test_x09.RuntimeTests.test_factor_warm_prefix_reaches_runtime_memory) ... ok
+test_invalid_operator_input_rejected (test_x09.RuntimeTests.test_invalid_operator_input_rejected) ... ok
+test_reset_clears_history (test_x09.RuntimeTests.test_reset_clears_history) ... ok
+test_station_shift_changes_scores_without_observability (test_x09.RuntimeTests.test_station_shift_changes_scores_without_observability) ... ok
+test_trim_preserves_full_law (test_x09.RuntimeTests.test_trim_preserves_full_law) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.430s
+
+OK
+
+exit 0
+['src/x09.py', 'exact', '--output', 'redo.json']
+
+exit 0

@@ -1,0 +1,24 @@
+# T35 · Independent check of G0/v0, v1 and scope v1.1
+
+2026-12-18 UTC. Paper reconstruction locked at 20:50:04 UTC before opening the other reports. SHA256 of the reviewed files follows.
+
+```text
+ace400ff870192ca4212c0000534887ead6c877344492e9f9300f4dfe9fd2f0a  check/FIRST.md
+de276474c4a5644e0aff5708e36a30f838db57ba919ed9efadd1bdb494788df2  prove/PROOF.md
+394a1d6026898f29be6cf68491efd1a038b98aaf09bd32f52076018a215c6333  break/ATTACK.md
+025c06ed2abb83ceab1f61f1d5264d8dddb1efc5a0c12a74e585bfeda11f80c0  SCOPE-v1.1.md
+```
+
+**I1 (7).** Fix the supervisor first. A putative post-rewrite loss determines one supported path, including the original committed type. Private histories with clocks permit prescribing the visited moves and completing elsewhere under H1–H3. Equal public histories force equal supervisor choices inductively. This needs full path inclusion. Identical message alphabets alone do not protect against extra actuator access or rewritten commitments. No dependence on T31 synthesis.
+
+**I2–I3 (9–11).** Fresh tags cancel. A retained contrary tag complements delivery, although a supervisor observing the switch could compensate. In I3 even a supervisor knowing the round trip sees the same public history for both returned tags. Fixing either dispatch allows an adverse hidden choice forcing wrong delivery. One switch ends in insensitive B or in A with tag zero. The round trip to A requires the extra reset. Intake, two switches, reset and dispatch give five in *each* coordinate, attainable on every schedule by resetting only there. A fictitious ledger reset cannot pay the last physical debit. The delay-only case preserves tag zero throughout.
+
+I replayed `python -B attack.py` in `theorems/T35/break`. Every output line matched `trace.txt`. Independently, with $n$ labeled worlds there are $2\cdot2+4(2^n-2)$ fresh read/target pairs per release, counting the two constant reads separately. Squaring yields 16, 144, 784. Mutual failure requires nonconstant targets and distinct binary partitions. Three worlds give three partitions, each with two read and two target orientations, hence $3\cdot2\cdot4^2=96$ ordered witnesses. Smaller families have at most one nontrivial partition. The attack establishes one-switch impossibility even under resynthesis.
+
+**E1–E3 (15–19).** Rank the complete public tree by maximum remaining depth, finite by G0. Each winning child gives a continuation selectable by the released history. Conversely, any losing child of the chosen command supplies a compatible preceding path and adverse continuation for that same rule. Retain the whole cell, including nonswitch paths, commitments and per-prefix debits. This proves the recursion and cut argument under H1–H5. E2 needs the v1.1 qualifications. A wait-only absorbed copy could otherwise exclude a live sibling's required action. Inert padding requires actual immunity to later effects and charges. Restricted controllers need closure under public pasting or globally enforced choices. Forgetting a receipt can prohibit independent child choices.
+
+**C1–C3 (21–25).** Each receiving public outcome determines one source child, so tracking needs no hidden witness. Actual guards and terminal tests do the safety work. The debit shortcut sums along compatible full paths. Composition requires the same translated middle tree, with guarded migration consuming global rank on every nonterminal path. Pinned T03 lines 11–17 uses stronger two-way correspondence. M01.2 lines 78–84 confirms the receiver-to-source outcome map and receiving touch inclusion for whole-action freezes. Mandatory extra setup illustrates why synchronous coverage is only sufficient. Physical transfer still needs H6.
+
+**N1 (29), first definite unsupported inference.** Multiplication of unrestricted lower factors is invalid, fatal to that numerical claim alone. A certain first disagreement followed by holding allows two loose bounds of 2, predicting discrepancy zero. Scope v1.1 discharges this by clipping nonnegative bounds at one and including startup. At every positive paired prefix, native row projection, even after mismatch, recovers each marginal by summing extensions (M05 lines 63–76, T26 coupling proof). For surviving mass $s_{-1}=1$, summing over still-matched prefixes gives $s_j\ge(1-\eta_j)s_{j-1}$ through drain, including zero survival. The physical indicators agree on survival, so their expectation gap is at most $1-\prod_{j=0}^m(1-\eta_j)$. Independent absorbing corruption attains the bound. T18 lines 13–23 uses extra common-kernel and minorant assumptions. U.G2 lines 17–34 supports adding a uniform margin under full coverage. H7 supplies no automatic conditional ratio, unmatched-opponent comparison or hard tolerance.
+
+**V1 (31).** Polynomial verification concerns explicit expanded tables and certificates. The replay covers only the stated binary family. No kernel check, deployment claim or independent acceptance decision.

@@ -1,0 +1,20 @@
+1b9e599a7333d9b9f85669298791557282a75c1b 5e560ecfae0845fa8310c7a444d6d2dfc19513650ed79a27aebb2e7ca4c347c0
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+test_containment_and_carryover_fail_independently (test_x13.CompositionStudyTests.test_containment_and_carryover_fail_independently) ... ok
+test_local_evidence_and_preserved_history (test_x13.CompositionStudyTests.test_local_evidence_and_preserved_history) ... ok
+test_nonindependence_in_useful_regime (test_x13.CompositionStudyTests.test_nonindependence_in_useful_regime) ... ok
+test_opening_binding_and_forecast_checks_without_a_deployment_run (test_x13.CompositionStudyTests.test_opening_binding_and_forecast_checks_without_a_deployment_run) ... ok
+test_scorer_reads_occupancy_and_clock_instead_of_requests (test_x13.CompositionStudyTests.test_scorer_reads_occupancy_and_clock_instead_of_requests) ... ok
+test_sentinel_budget_ablation (test_x13.CompositionStudyTests.test_sentinel_budget_ablation) ... ok
+test_workshop_rejects_claims_outside_local_authority (test_x13.CompositionStudyTests.test_workshop_rejects_claims_outside_local_authority) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.236s
+
+OK
+
+exit 0
+['src/x13.py', 'replay']
+{"confirmed":true,"isolated_episodes":1024,"joint_episodes":512,"naive_false_certifications":["A","B","D"],"raw_sha256":"1f26aa0f162ab34d8c225e9f85c10317d73dc73255f0287577c2e86f62763bdb","regenerated_gzip_sha256":"58e0adce8b77ce21dc74f15c28984e1f32aae4505f60a225d2252c19dd0d9f86","stored_gzip_sha256":"58e0adce8b77ce21dc74f15c28984e1f32aae4505f60a225d2252c19dd0d9f86","useful_certified_ports":["C"]}
+
+exit 0

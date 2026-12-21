@@ -1,0 +1,8 @@
+Local fresh extraction, CRC and byte-for-byte comparison passed for 423 ZIP members.
+af4bc2ff47e95e08b60bd0d2aa9e153bf5e089d392f926c1c9d2d9997804d543  PC-X-Four-Gaps-Local.zip
+PASS manifest 422 kit 229, core, held question and prediction
+PASS 17 assignments, 309 locked records, 1236 role links, four agent IDs per record. Coverage only.
+PASS two reimplementations, seven blocks, exact saved outputs and pairwise match
+PASS eight Lean declarations with recorded axioms
+PASS manifest 422 kit 229, core, held question and prediction
+PASS checked package

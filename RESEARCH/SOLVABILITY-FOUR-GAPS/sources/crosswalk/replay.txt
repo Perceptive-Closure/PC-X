@@ -1,0 +1,6 @@
+87 numbered statements, 80 B-G numbers, 121 readings, {'result': 87, 'clause': 12, 'section': 8, 'alias': 3}
+21 dossiers, 12 presentations, 186 inventory blobs, 228 headings, extra A.G clarification SHA256 901850c5460f3a31aad80fc481c2ccf7b678ab489fd10c8979ce8427aed0fcae
+32 later claims, 227 locators across 16 files. Distribution {'T31.v0': 10, 'T31.v1': 13, 'T32.info': 3, 'T32.v0': 17, 'T33.v0': 2, 'T33.v1': 15, 'T34.B': 9, 'T34.U1.1': 6, 'T34.v0': 2, 'T34.v1': 3, 'T35.N1': 1, 'T35.transfer': 11, 'T35.v0': 2, 'T36.P4': 4, 'T36.P5': 1, 'T36.R': 5, 'T36.v0': 8, 'T37.v0': 2, 'T37.v1': 16, 'T38.dose': 3, 'T38.measurement': 3, 'T38.v0': 8, 'T39.v0': 6, 'T39.v1': 9, 'T40.F': 4, 'T40.G': 4, 'T40.R1': 11, 'T40.R2': 12, 'T40.R3': 5, 'T40.R4': 5, 'T40.R4.6': 1, 'T40.v0': 26}
+Claims without assigned blocks []
+Compared 298 objects to 5b6b49608166fbea0de0ed45739d1f2484a9e356
+Changed paths []

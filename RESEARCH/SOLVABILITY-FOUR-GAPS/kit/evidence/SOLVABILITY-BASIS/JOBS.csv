@@ -1,0 +1,25 @@
+assignment,version,question and role,path,state,agent,files
+pc,v1,"Source reconstruction, original PC P01–7 T0",sources/pc,adjudicated,/root/pc,"inventory.csv,pc.md,pc_check.py,replay.txt,t0.json,t0.py"
+atlas,v1,"Source reconstruction, numbered appendix, aliases and clauses",sources/atlas,adjudicated,/root/atlas,"README.md,aliases.csv,headings.csv,links.csv,objects.csv,reconcile.py,recovery.csv,recovery.psv,register.csv"
+native,v1,Independent public domain judgments and holdout lock,held,adjudicated,/root/native,"lock.txt,public.md,scope.md,sealed.md"
+rival,v1,Independent smaller language,basis/rival,adjudicated,/root/rival,rival.md
+priority,v1,Prior-art challenge IA1 IA2 C0–4 C3q,agents/priority,adjudicated,/root/priority,prior.md
+direct,v1,"Independent native proof, experiments H I A B C Cq",verification/direct,adjudicated,/root/direct,"h.json,measure.py,native.md,raw.json,record.md,resources.json,run.py"
+primary,v1,Implementation H I A B C Cq,verification/primary,adjudicated,/root/primary,"H.json,measure.py,measurements.json,raw.json,run.py"
+derive,v1,Derive each axiom without itself. Independently prove C0–4 C3q,agents/derive,adjudicated,/root/derive,first.md
+hostile,v1,"Blind countermodels IA1 IA2, attacks on C0–4 C3q and domain transfer",agents/hostile,adjudicated,/root/hostile,first.md
+confirm,v1+v2,Final IA countermodel verifier and proof reviewer C0–4 C3q,agents/confirm,adjudicated,/root/confirm,"first.md,review.md"
+obstruct,v1,Independent proof A and D1–4,agents/obstruct,adjudicated,/root/obstruct,first.md
+tuple,v1,Independent proof B and subclaims,agents/tuple,adjudicated,/root/tuple,"first.md,report.md"
+negative,v1,Independent statement-only attacks A B D1–4,agents/negative,adjudicated,/root/negative,first.md
+verify_ab,v1+v2,Final A B D1–4 proof verifier and domain reverse-cost audit,agents/verify_ab,adjudicated,/root/verify_ab,review.md
+prev,v1,Independent novelty A B D1–4,agents/prev,adjudicated,/root/prev,prior.md
+stress,v1,Inherited adverse comparison and scope audit,sources/stress,adjudicated,/root/stress,"README.md,audit.csv"
+priorpc,v1,Inherited prior comparison,sources/priorpc,adjudicated,/root/priorpc,"README.md,check.py,comparisons.csv"
+external,v1+v2,Cross-field significance review and native cost auditor,agents/external,adjudicated,/root/external,"first.md,review.md"
+prior_v2,v2,Priority and reduction C5 v2 incl C5p,agents/prior_v2,adjudicated,/root/prior_v2,prior.md
+grid,v2,V2 fresh exhaustive native grid implementation,verification/grid,adjudicated,/root/grid,"raw.json,report.md,run.py"
+anchor,v2,V2 independent anchor implementation and C5p attack,verification/anchor,adjudicated,/root/anchor,"raw.json,report.md,run.py"
+t3,v1,Disputed D-35 T3(ii) vs affirmative T03 repair,sources/t3,adjudicated,/root/t3,review.md
+p1,v1,Disputed D-35 P1 proof and P01 terminal carriers,sources/p1,adjudicated,/root/p1,review.md
+p2,v1,Disputed D-35 P2 support and P02,sources/p2,adjudicated,/root/p2,review.md

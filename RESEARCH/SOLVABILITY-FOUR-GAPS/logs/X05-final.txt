@@ -1,0 +1,96 @@
+e288a6b5b8ddac24af349913bc68b640a691b2b2 84ddfb37d9cc4ff7b23f45e27513a127745dd84fcc3628a7cc68a4ef84803010
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+test_exact_unequal_costs_and_eager_edges (test_x05.TestSymbolic.test_exact_unequal_costs_and_eager_edges) ... ok
+test_explicit_caps_preserve_partial_counts (test_x05.TestSymbolic.test_explicit_caps_preserve_partial_counts) ... ok
+test_frozen_workload_retains_original_and_matched_strata (test_x05.TestSymbolic.test_frozen_workload_retains_original_and_matched_strata) ... ok
+test_hand_controls_and_guard_refusals (test_x05.TestSymbolic.test_hand_controls_and_guard_refusals) ... ok
+test_positive_weight_subset_stream_is_complete (test_x05.TestSymbolic.test_positive_weight_subset_stream_is_complete) ... ok
+test_representation_labels_can_change_without_touching_r (test_x05.TestSymbolic.test_representation_labels_can_change_without_touching_r) ... ok
+test_second_branch_changes_r_and_sets_the_closing_cost (test_x05.TestSymbolic.test_second_branch_changes_r_and_sets_the_closing_cost) ... ok
+test_unsupported_numeric_range_and_observation_alias (test_x05.TestSymbolic.test_unsupported_numeric_range_and_observation_alias) ... ok
+test_unverifiable_lower_bound_is_rejected (test_x05.TestSymbolic.test_unverifiable_lower_bound_is_rejected) ... ok
+test_witness_cost_and_query_mutations_are_rejected (test_x05.TestSymbolic.test_witness_cost_and_query_mutations_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.022s
+
+OK
+
+exit 0
+['run.py', '--check', '--out', '../../scratch/FG']
+Checked correlated-point
+Checked blocked-but-consistent
+Checked contradictory-evidence
+Checked missing-fast-fact
+Checked full-positive-support
+Checked worst-branch-cost
+Checked unreachable-locator
+Checked correlation-pair-excluded
+Checked forced-work-refusal
+Checked forced-deadline-refusal
+Checked unsupported-observation
+Checked small-w2-n1-free
+Checked small-w2-n1-half
+Checked small-w2-n1-dense
+Checked small-w2-n2-free
+Checked small-w2-n2-half
+Checked small-w2-n2-dense
+Checked small-w2-n3-free
+Checked small-w2-n3-half
+Checked small-w2-n3-dense
+Checked small-w3-n1-free
+Checked small-w3-n1-half
+Checked small-w3-n1-dense
+Checked small-w3-n2-free
+Checked small-w3-n2-half
+Checked small-w3-n2-dense
+Checked small-w3-n3-free
+Checked small-w3-n3-half
+Checked small-w3-n3-dense
+Checked bridge-w2-n4-free
+Checked bridge-w3-n4-free
+Checked large-w2-n8-free
+Checked large-w2-n8-half
+Checked large-w2-n8-dense
+Checked large-w2-n24-free
+Checked large-w2-n24-half
+Checked large-w2-n24-dense
+Checked large-w2-n64-free
+Checked large-w2-n64-half
+Checked large-w2-n64-dense
+Checked large-w3-n8-free
+Checked large-w3-n8-half
+Checked large-w3-n8-dense
+Checked large-w3-n24-free
+Checked large-w3-n24-half
+Checked large-w3-n24-dense
+Checked large-w3-n64-free
+Checked large-w3-n64-half
+Checked large-w3-n64-dense
+Checked large-matched-w2-n8-free
+Checked large-matched-w2-n8-half
+Checked large-matched-w2-n8-dense
+Checked large-matched-w2-n24-free
+Checked large-matched-w2-n24-half
+Checked large-matched-w2-n24-dense
+Checked large-matched-w2-n64-free
+Checked large-matched-w2-n64-half
+Checked large-matched-w2-n64-dense
+Checked large-matched-w3-n8-free
+Checked large-matched-w3-n8-half
+Checked large-matched-w3-n8-dense
+Checked large-matched-w3-n24-free
+Checked large-matched-w3-n24-half
+Checked large-matched-w3-n24-dense
+Checked large-matched-w3-n64-free
+Checked large-matched-w3-n64-half
+Checked large-matched-w3-n64-dense
+Checked probes-w3-n24-free-R-tight
+Checked probes-w3-n24-free-E-middle
+Checked probes-w3-n24-free-A-middle
+1d21391144a3033a1e67ba9b10b6cced758a0ef7483026a7c35560cc0d3ed4ab  summary.json
+52cb11238066fc8fcf612508c4d062fe2cf5b2b086916811bab36c46ddb8431a  invariants.json
+{"beyond_explicit_cap_certified": 35, "cases": 70, "checked_symbolic_unsat_rounds": 125, "checked_witness_pairs": 6446, "false_certifications": 0, "largest_verified_case": {"audit_cost": 254, "case": "large-w3-n64-free", "compatible_count": 6277101735386680763835789423207666416102355444464034512896, "materialized_completions": 0, "oracle_calls": 126, "pivotal_independent_facts": 64, "witness_completions": 126}, "local_and_terminal_signature_checks": 48616, "methods": {"direct-partition": {"status": {"AUDIT_INACCESSIBLE": 1, "CERTIFIED": 27, "IDENTIFIED": 3, "INCONSISTENT": 1, "UNRESOLVED": 38}, "unresolved_reasons": {"completion-cap": 35, "query-subset-cap": 2, "unsupported": 1}}, "dominance-off": {"status": {"AUDIT_INACCESSIBLE": 1, "CERTIFIED": 57, "IDENTIFIED": 3, "INCONSISTENT": 1, "UNRESOLVED": 8}, "unresolved_reasons": {"deadline": 1, "step-cap": 6, "unsupported": 1}}, "eager-disagreement": {"status": {"AUDIT_INACCESSIBLE": 1, "CERTIFIED": 27, "IDENTIFIED": 3, "INCONSISTENT": 1, "UNRESOLVED": 38}, "unresolved_reasons": {"completion-cap": 35, "opposite-pair-cap": 2, "unsupported": 1}}, "lazy": {"status": {"AUDIT_INACCESSIBLE": 1, "CERTIFIED": 62, "IDENTIFIED": 3, "INCONSISTENT": 1, "UNRESOLVED": 3}, "unresolved_reasons": {"deadline": 1, "step-cap": 1, "unsupported": 1}}}, "protocol_version": 1, "strata": {"bridge": 2, "control": 11, "large": 18, "large-matched": 18, "probes": 3, "small": 18}, "unexplained_discrepancies": 0, "whole_completion_signature_checks": 8128, "zero_gap_primary_cases": 65}
+Committed evidence verified.
+
+exit 0

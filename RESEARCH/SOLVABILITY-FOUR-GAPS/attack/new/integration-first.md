@@ -1,0 +1,6 @@
+# Integration blind attacks
+16:18 +05. Exposure seven locks and selector only.
+J1. Check common cap: local factors must inspect ONE cap for a whole component, splitting among scopes double-charges or misallocates. Distinct components require distinct subcaps. Projection before unknown future observations can create false solutions, including hidden commitments. Necessity disappears if only final yes/no tested. Finite assignments must lift consistently to an infinite limit.
+J2. Negative certificates from whole joined prefix and finite elimination. A supplied horizon need not have low running time nor a computable verification of its promise. Constructively require charge for bag decomposition and full reconstruction. Check commitment on formerly hidden field.
+J3. A width bound does not imply a small deletion parameter or vice versa. Matching and receipt blind derivations already use ordinary LP and maximal independent outcomes. Pairwise local blockers need profile and all blocking rights. Ensure no all-different factor secretly has high arity.
+J4. Marker construction in access-first uses single-scope rows, locally computable extension survives all commitments yet joint class arbitrary. If an efficient local modulus is claimed, charge addresses of remote queried data bits and checks for mutual consistency.

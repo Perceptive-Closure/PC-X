@@ -3,3 +3,6 @@ output/pdf/*.pdf binary
 SOLVABILITY-BASIS/** -text
 SOLVABILITY-BASIS/*.zip binary
 solvability-volume/** text eol=lf
+SOLVABILITY-FOUR-GAPS/** -text
+PC-X-Four-Gaps-Local.* -text
+four-gaps-volume/** text eol=lf

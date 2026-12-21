@@ -1,0 +1,2 @@
+C3 supplement v2 | finite grid count
+In the exact model of locks/compose.md, C2 and C3, determine whether the minimum fixed binary summary size for q exports and grid [0,M]^2 is ceil(q log2 binom(2M+2,M+1)) bits excluding witness pointers, with unlimited computation and a known schema. Include empty fibers, q=1 and M=0. Is the same length necessary for non-prefix-free variable-length words? Test the distinction and limit the claim. Known rectangle theorem for PRIOR, no novel priority presumed. This is a sharpening of the C3 encoding count, not a change to the context model.

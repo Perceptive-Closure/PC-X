@@ -1,0 +1,111 @@
+b6ce562aa91323f2913615b92e91ffb2b9cc4731 6d1d1acb05bea4f932041579e1904a5e052831801f8108e8d778baf31b454a38
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+test_address_lower_bounds_and_explicit_domains (test_audit.OptimizerChecks.test_address_lower_bounds_and_explicit_domains) ... ok
+test_constant_target_and_explicit_full_acquisition (test_audit.OptimizerChecks.test_constant_target_and_explicit_full_acquisition) ... ok
+test_inconsistent_domain_never_certifies (test_audit.OptimizerChecks.test_inconsistent_domain_never_certifies) ... ok
+test_majority_has_strict_local_minimax_gap (test_audit.OptimizerChecks.test_majority_has_strict_local_minimax_gap) ... ok
+test_no_query_and_full_answer_alias_witnesses (test_audit.OptimizerChecks.test_no_query_and_full_answer_alias_witnesses) ... ok
+test_positive_integer_cost_and_prior_required (test_audit.OptimizerChecks.test_positive_integer_cost_and_prior_required) ... ok
+test_routed_touch_and_ablated_interface (test_audit.OptimizerChecks.test_routed_touch_and_ablated_interface) ... ok
+test_weighted_categorical_has_three_attainable_answers (test_audit.OptimizerChecks.test_weighted_categorical_has_three_attainable_answers) ... ok
+test_all_baselines_use_only_allowed_answers (test_audit.PolicyAdversarialChecks.test_all_baselines_use_only_allowed_answers) ... ok
+test_rejects_corrupted_leaf_label (test_audit.PolicyAdversarialChecks.test_rejects_corrupted_leaf_label) ... ok
+test_rejects_hidden_completion_selection (test_audit.PolicyAdversarialChecks.test_rejects_hidden_completion_selection) ... ok
+test_rejects_missing_and_unreachable_answer_branches (test_audit.PolicyAdversarialChecks.test_rejects_missing_and_unreachable_answer_branches) ... ok
+test_rejects_mixed_certification_and_premature_abstention (test_audit.PolicyAdversarialChecks.test_rejects_mixed_certification_and_premature_abstention) ... ok
+test_rejects_repeated_query (test_audit.PolicyAdversarialChecks.test_rejects_repeated_query) ... ok
+test_rejects_unavailable_query (test_audit.PolicyAdversarialChecks.test_rejects_unavailable_query) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.025s
+
+OK
+
+exit 0
+['run.py', '--check']
+{
+  "certified_minimax_policies": 47,
+  "family_summary": {
+    "address": {
+      "cases": 2,
+      "statuses": {
+        "CERTIFIED": 2
+      },
+      "strict_minimax_savings": 2,
+      "tied_minimax_static": 0
+    },
+    "control": {
+      "cases": 8,
+      "statuses": {
+        "AUDIT_INACCESSIBLE": 2,
+        "CERTIFIED": 5,
+        "INCONSISTENT": 1
+      },
+      "strict_minimax_savings": 1,
+      "tied_minimax_static": 4
+    },
+    "predecessor_x03": {
+      "cases": 5,
+      "statuses": {
+        "AUDIT_INACCESSIBLE": 1,
+        "CERTIFIED": 4
+      },
+      "strict_minimax_savings": 0,
+      "tied_minimax_static": 4
+    },
+    "routed_pc": {
+      "cases": 9,
+      "statuses": {
+        "AUDIT_INACCESSIBLE": 2,
+        "CERTIFIED": 7
+      },
+      "strict_minimax_savings": 6,
+      "tied_minimax_static": 1
+    },
+    "seeded_aliased": {
+      "cases": 16,
+      "statuses": {
+        "AUDIT_INACCESSIBLE": 16
+      },
+      "strict_minimax_savings": 0,
+      "tied_minimax_static": 0
+    },
+    "seeded_binary": {
+      "cases": 16,
+      "statuses": {
+        "AUDIT_INACCESSIBLE": 5,
+        "CERTIFIED": 11
+      },
+      "strict_minimax_savings": 3,
+      "tied_minimax_static": 8
+    },
+    "seeded_categorical": {
+      "cases": 16,
+      "statuses": {
+        "AUDIT_INACCESSIBLE": 2,
+        "CERTIFIED": 14
+      },
+      "strict_minimax_savings": 4,
+      "tied_minimax_static": 10
+    },
+    "seeded_correlated": {
+      "cases": 16,
+      "statuses": {
+        "AUDIT_INACCESSIBLE": 12,
+        "CERTIFIED": 4
+      },
+      "strict_minimax_savings": 0,
+      "tied_minimax_static": 4
+    }
+  },
+  "independent_reference_disagreements": 0,
+  "independently_replayed_policy_paths": 21062,
+  "measured_cases": 88,
+  "measured_completion_rows": 1038,
+  "routed_coordinate_checks": 14416,
+  "schema": "pcx.exp-x04.results.v1",
+  "validated_inaccessibility_witnesses": 40,
+  "x03_scope_agreements": 37
+}
+
+exit 0

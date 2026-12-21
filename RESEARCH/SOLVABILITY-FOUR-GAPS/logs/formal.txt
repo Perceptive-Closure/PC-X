@@ -1,0 +1,8 @@
+'Gaps.local_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gaps.compose' does not depend on any axioms
+'Gaps.probe' depends on axioms: [propext, Quot.sound]
+'Gaps.jointEscape' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gaps.horizon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gaps.align' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Gaps.noBlock' depends on axioms: [propext, Quot.sound]
+'Gaps.lowerTranscript' depends on axioms: [propext, Classical.choice, Quot.sound]

@@ -1,0 +1,129 @@
+18bc904d7073df3536d9794f18b868b9a3de53bc e5812e2dfb5a0ff75baf589b27114f5cc57c51b75b7a288b8fe6330cd5787c42
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+test_all_branches_contribute_extensional_touch (test_x02.NonrectangularEvidenceTests.test_all_branches_contribute_extensional_touch) ... ERROR
+test_controls_match_preregistered_values_and_refinements (test_x02.NonrectangularEvidenceTests.test_controls_match_preregistered_values_and_refinements) ... ERROR
+test_exclusive_and_contradictory_domains (test_x02.NonrectangularEvidenceTests.test_exclusive_and_contradictory_domains) ... ok
+test_frozen_case_counts_and_unique_names (test_x02.NonrectangularEvidenceTests.test_frozen_case_counts_and_unique_names) ... ok
+test_kernel_drift_is_refused (test_x02.NonrectangularEvidenceTests.test_kernel_drift_is_refused) ... ERROR
+test_no_proper_closer_does_not_mean_inconsistent_evidence (test_x02.NonrectangularEvidenceTests.test_no_proper_closer_does_not_mean_inconsistent_evidence) ... ERROR
+test_partition_relabeling_is_extensional (test_x02.NonrectangularEvidenceTests.test_partition_relabeling_is_extensional) ... ERROR
+test_rectangular_budget_overflow_is_refused (test_x02.NonrectangularEvidenceTests.test_rectangular_budget_overflow_is_refused) ... ERROR
+test_refuses_unsupported_literal_and_cycle (test_x02.NonrectangularEvidenceTests.test_refuses_unsupported_literal_and_cycle) ... ok
+test_rejects_inadmissible_assignment_and_corrupt_signature (test_x02.NonrectangularEvidenceTests.test_rejects_inadmissible_assignment_and_corrupt_signature) ... ERROR
+
+======================================================================
+ERROR: test_all_branches_contribute_extensional_touch (test_x02.NonrectangularEvidenceTests.test_all_branches_contribute_extensional_touch)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\tests\test_x02.py", line 57, in test_all_branches_contribute_extensional_touch
+    untouched_representation = touch_profile(case, materialize(case, (False, True)))[root]
+                                                   ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\model.py", line 134, in materialize
+    api = x01()
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\model.py", line 120, in x01
+    raise ValueError("The X01 model does not match the frozen source digest.")
+ValueError: The X01 model does not match the frozen source digest.
+
+======================================================================
+ERROR: test_controls_match_preregistered_values_and_refinements (test_x02.NonrectangularEvidenceTests.test_controls_match_preregistered_values_and_refinements)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\tests\test_x02.py", line 31, in test_controls_match_preregistered_values_and_refinements
+    results = [evaluate(case, LIMITS) for case in CONTROLS.values()]
+               ~~~~~~~~^^^^^^^^^^^^^^
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\run.py", line 115, in evaluate
+    contract = materialize(case, row)
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\model.py", line 134, in materialize
+    api = x01()
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\model.py", line 120, in x01
+    raise ValueError("The X01 model does not match the frozen source digest.")
+ValueError: The X01 model does not match the frozen source digest.
+
+======================================================================
+ERROR: test_kernel_drift_is_refused (test_x02.NonrectangularEvidenceTests.test_kernel_drift_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\tests\test_x02.py", line 73, in test_kernel_drift_is_refused
+    self.assertEqual(len(negative_kernel_checks()), 4)
+                         ~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\run.py", line 214, in negative_kernel_checks
+    contract = materialize(source, row)
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\model.py", line 134, in materialize
+    api = x01()
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\model.py", line 120, in x01
+    raise ValueError("The X01 model does not match the frozen source digest.")
+ValueError: The X01 model does not match the frozen source digest.
+
+======================================================================
+ERROR: test_no_proper_closer_does_not_mean_inconsistent_evidence (test_x02.NonrectangularEvidenceTests.test_no_proper_closer_does_not_mean_inconsistent_evidence)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\tests\test_x02.py", line 77, in test_no_proper_closer_does_not_mean_inconsistent_evidence
+    outcome = evaluate(case, LIMITS)
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\run.py", line 115, in evaluate
+    contract = materialize(case, row)
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\model.py", line 134, in materialize
+    api = x01()
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\model.py", line 120, in x01
+    raise ValueError("The X01 model does not match the frozen source digest.")
+ValueError: The X01 model does not match the frozen source digest.
+
+======================================================================
+ERROR: test_partition_relabeling_is_extensional (test_x02.NonrectangularEvidenceTests.test_partition_relabeling_is_extensional)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\tests\test_x02.py", line 64, in test_partition_relabeling_is_extensional
+    contract = materialize(case, (True, False))
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\model.py", line 134, in materialize
+    api = x01()
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\model.py", line 120, in x01
+    raise ValueError("The X01 model does not match the frozen source digest.")
+ValueError: The X01 model does not match the frozen source digest.
+
+======================================================================
+ERROR: test_rectangular_budget_overflow_is_refused (test_x02.NonrectangularEvidenceTests.test_rectangular_budget_overflow_is_refused)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\tests\test_x02.py", line 94, in test_rectangular_budget_overflow_is_refused
+    evaluate(case, {**LIMITS, "rectangular_profiles": 3})
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\run.py", line 115, in evaluate
+    contract = materialize(case, row)
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\model.py", line 134, in materialize
+    api = x01()
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\model.py", line 120, in x01
+    raise ValueError("The X01 model does not match the frozen source digest.")
+ValueError: The X01 model does not match the frozen source digest.
+
+======================================================================
+ERROR: test_rejects_inadmissible_assignment_and_corrupt_signature (test_x02.NonrectangularEvidenceTests.test_rejects_inadmissible_assignment_and_corrupt_signature)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\tests\test_x02.py", line 47, in test_rejects_inadmissible_assignment_and_corrupt_signature
+    correct = signature(case, touch_profile(case, materialize(case, row)))
+                                                  ~~~~~~~~~~~^^^^^^^^^^^
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\model.py", line 134, in materialize
+    api = x01()
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\model.py", line 120, in x01
+    raise ValueError("The X01 model does not match the frozen source digest.")
+ValueError: The X01 model does not match the frozen source digest.
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.033s
+
+FAILED (errors=7)
+
+exit 1
+['run.py', '--check', '--details', '../../scratch/detail.json']
+Traceback (most recent call last):
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\run.py", line 372, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\run.py", line 338, in main
+    if tuple(protocol["freeze_order"]) != FREEZE_NAMES or x01().FREEZE_NAMES != FREEZE_NAMES:
+                                                          ~~~^^
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-bwc2lzxq\EXPERIMENTS\EXP-X02\model.py", line 120, in x01
+    raise ValueError("The X01 model does not match the frozen source digest.")
+ValueError: The X01 model does not match the frozen source digest.
+
+exit 1

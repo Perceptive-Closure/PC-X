@@ -1,0 +1,31 @@
+e288a6b5b8ddac24af349913bc68b640a691b2b2 84ddfb37d9cc4ff7b23f45e27513a127745dd84fcc3628a7cc68a4ef84803010
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+test_exact_unequal_costs_and_eager_edges (test_x05.TestSymbolic.test_exact_unequal_costs_and_eager_edges) ... ok
+test_explicit_caps_preserve_partial_counts (test_x05.TestSymbolic.test_explicit_caps_preserve_partial_counts) ... ok
+test_frozen_workload_retains_original_and_matched_strata (test_x05.TestSymbolic.test_frozen_workload_retains_original_and_matched_strata) ... ok
+test_hand_controls_and_guard_refusals (test_x05.TestSymbolic.test_hand_controls_and_guard_refusals) ... ok
+test_positive_weight_subset_stream_is_complete (test_x05.TestSymbolic.test_positive_weight_subset_stream_is_complete) ... ok
+test_representation_labels_can_change_without_touching_r (test_x05.TestSymbolic.test_representation_labels_can_change_without_touching_r) ... ok
+test_second_branch_changes_r_and_sets_the_closing_cost (test_x05.TestSymbolic.test_second_branch_changes_r_and_sets_the_closing_cost) ... ok
+test_unsupported_numeric_range_and_observation_alias (test_x05.TestSymbolic.test_unsupported_numeric_range_and_observation_alias) ... ok
+test_unverifiable_lower_bound_is_rejected (test_x05.TestSymbolic.test_unverifiable_lower_bound_is_rejected) ... ok
+test_witness_cost_and_query_mutations_are_rejected (test_x05.TestSymbolic.test_witness_cost_and_query_mutations_are_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.028s
+
+OK
+
+exit 0
+['run.py', '--check', '--out', 'scratch/FG']
+Traceback (most recent call last):
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-dqatywc9\EXPERIMENTS\EXP-X05\run.py", line 425, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-dqatywc9\EXPERIMENTS\EXP-X05\run.py", line 397, in main
+    output = scratch_destination(args.out)
+  File "C:\Users\SAIFMA~1\AppData\Local\Temp\fg-dqatywc9\EXPERIMENTS\EXP-X05\run.py", line 383, in scratch_destination
+    raise ValueError("output directory must be inside the checkout's ignored scratch directory")
+ValueError: output directory must be inside the checkout's ignored scratch directory
+
+exit 1

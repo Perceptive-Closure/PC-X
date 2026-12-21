@@ -1,0 +1,24 @@
+486671cfcb52405ad226de553ce1df992f66b4fc 3f808091d6101f6c44d3029c1beb6f0b716e73de77e7e89c0a249a0a423a1f93
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+test_custody_uses_disjoint_seed_domains (test_x12.X12Tests.test_custody_uses_disjoint_seed_domains) ... ok
+test_exact_identity_requires_same_storage (test_x12.X12Tests.test_exact_identity_requires_same_storage) ... ok
+test_exact_preflight_verifies_full_eval_and_target_distinct_witnesses (test_x12.X12Tests.test_exact_preflight_verifies_full_eval_and_target_distinct_witnesses) ... ok
+test_family_error_and_fixed_batch_counts (test_x12.X12Tests.test_family_error_and_fixed_batch_counts) ... ok
+test_forecast_fails_closed_on_mismatched_labels (test_x12.X12Tests.test_forecast_fails_closed_on_mismatched_labels) ... ok
+test_forecast_json_is_canonical (test_x12.X12Tests.test_forecast_json_is_canonical) ... ok
+test_independent_scoring_rejects_impossible_queue_machine_record (test_x12.X12Tests.test_independent_scoring_rejects_impossible_queue_machine_record) ... ok
+test_opening_requires_later_verified_sha_and_bound_receipt (test_x12.X12Tests.test_opening_requires_later_verified_sha_and_bound_receipt) ... ok
+test_primary_controls_for_every_public_candidate_using_exact_expected_counts (test_x12.X12Tests.test_primary_controls_for_every_public_candidate_using_exact_expected_counts) ... ok
+test_pulse_uses_actual_passive_placebo_and_audit_branches (test_x12.X12Tests.test_pulse_uses_actual_passive_placebo_and_audit_branches) ... ok
+test_random_and_greedy_batch_baselines (test_x12.X12Tests.test_random_and_greedy_batch_baselines) ... ok
+test_reactive_and_memory_dependent_policy_paths (test_x12.X12Tests.test_reactive_and_memory_dependent_policy_paths) ... ok
+test_support_keeps_the_full_uncovered_contribution (test_x12.X12Tests.test_support_keeps_the_full_uncovered_contribution) ... ok
+test_threshold_strictness_and_worst_context (test_x12.X12Tests.test_threshold_strictness_and_worst_context) ... ok
+test_union_bound_matches_exact_covered_coupling (test_x12.X12Tests.test_union_bound_matches_exact_covered_coupling) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 0.493s
+
+OK
+
+exit 0

@@ -1,0 +1,57 @@
+id,report
+FIA1,MC private minimization requires legal cross-pairs. Excluding one dominated pair preserves minima and still violates pasting. Repricing that pair cheaply can make the violation visible.
+FIA2,MC add bills to eliminate factors. On a single matched pair an arbitrary installed surcharge or discount reverses either affordability implication despite perfect pasting.
+FC0,MC finite elimination extends by approximating each nonempty fiber infimum. Approaching a limit from above recovers the value yet need not produce an installed pair at equality.
+FC1,E greatest minorant preserves prices by exchanging minima. Conversely use the distance cone at each point to read its envelope and attain norm discrepancy. Contacts are extra.
+FC2,E the tariff sum consumes both Lipschitz allowances. A singleton and its cone attain the diameter loss. OR midpoint halves real ambiguity but gives no physical witness.
+FC2f,E maximize tariff improvement net of travel over ordered pairs. Integer competitors force a ceiling on the price difference needed to mask a site. Raw summary substitution lacks that ceiling.
+FC3,"MD pair sorted opposite endpoint halves, reserving straddlers for themselves. Subtract band lengths and halve to obtain disjoint gap charges. Point bands recover the ordinary even median."
+FC3q,"KC clip integer slopes at r, then ceilings resolve the saturated integral alternative up to ceil r. Repeated point and flat bands attain the spread. Arbitrary real slopes defeat recovery."
+FC4,"MC add worst bills after checking Cartesian realization, then minimize over each dial fiber. Encode interval distance by deterministic bills. Arbitrary dial tables can be nonconvex and lack a band inverse."
+FC5,KC clipping and E travel cones reduce the price comparison to integer breakpoints of native bands. Point bands with flat padding recover anchor witnesses. General continuous bills need no integer minimizer.
+FC5p,"Z finite-grid two-pass transforms suggest propagating endpoint cones, KC also handles affine pieces. Merge breakpoints and inspect neighboring integers. Expanding the entire grid would lose the piece bound."
+FA1a,"W negative closed data on a compact product. Intersect admissibility with a commitment, then finite prohibitions suffice for emptiness. Effective witness-size bounds do not follow."
+FA1b,W a missing limit point has every cylinder extendible in the admissible set. Fix its literals as the infinite demand to contradict finite character. Restricted commitments may miss the point.
+FA1c,W apply compactness separately at each closed budget layer. Conversely a failed cap yields a finite failed cut. Integer spacing lets threshold statements reconstruct the price without a limit gap.
+FAU,AU Thm 14 on each finite principal ideal forces strict increases. Taking suprema extends the minimal representation. Without finite character an infinite-only jump is invisible.
+FAE,W Def 3.1 realizes nonempty negative closed choice by streaming forbidden cylinders and conversely. TX diagonalize against candidate outputs. An explicit positive witness changes the representation.
+FAE2,"TX encode a halt at stage t by t forced literals and a joint prohibition, with escape at higher price. A bound permits time-limited decision. A late single contradiction would not."
+FB1N,DE conflict multisets justify combining bounded local simulations via off-promise cutoffs and one common receipt. The region theorem alone does not derive a price table or converse mechanism.
+FB1S,"SA Lemma 1 on powers gives the abstract extension. Recover it operationally with worlds indexed by tuple positions, a minimal answer conflict and late tuple receipt. General domains need not be powers."
+FBunit,"BA parity requires each unit coordinate. Simulate an integer test by deferring its answer to the last coordinate, with fresh padding per test. Sharing those bits could discount several tests."
+FBearly,DE the early tuple signal localizes each conflict and turns the worst price into a maximum over small promises. Revealing it after testing prevents such conditioning.
+FBsignal,SA cover one signal's tuples by denominator powers. Reverse using their unit covering price as the table on all promises. A zero or infinite denominator cannot witness a finite ratio.
+FBproduct,JJ Eq 1 on product incidence incurs only a logarithmic factor in product size. Tensor primal and dual witnesses recover fractional growth under roots. Arbitrary nonrectangular messages need new constraints.
+FBperm,SA replace scalar sum by simultaneous profile addition and static permission union. Conversely realize generators by distinct covering tests. Spent permissions are not reusable in that composition.
+FBcolor,"SA separate promises by the chosen attaining menu. A monochromatic cheap cover is impossible. Conversely close each color by minimum cover costs, retaining local free observations."
+FBRamsey,SA a monochromatic triangle covers a price-four triple by three unit pairs within one menu. Conversely triangle-free pair classes avoid that obstruction for the specified table. No numerical Ramsey estimate.
+FBstrategy,DE policy regions can have arbitrarily large minimal uncovered groups despite binary final actions. A shared cheap transcript can defeat each candidate plan. Pairwise output conflict cannot reconstruct strategy feasibility.
+FBstop,DE pool free observations first. With three live labels two cross-bit pair obligations suffice in a homogeneous-per-label cell. Conversely a late receipt may change which two pairs matter.
+FD1,"TX syntactic search can enumerate accepted words, with bounded enumeration decidable. Truth in one structure gives no proof checker witness. A general printing reduction would need an expressive calculus."
+FD2,W Def 2.2 translates valid-name computation into realization. Conversely finite encodings need explicit conversions and output lengths. Single-valued decoding is extra for multivalued tasks.
+FD3,DE completion regions recover passive common responses. G adds changing state and lawful commands. Successful identification cannot supply a missing authorization or documentary verifier.
+FD4,"G bounded recall histories unfold with mode, clock and debit monitors. Restrict a strategy back to the native table. Infinite repetition does not follow by removing the final tick."
+N01,MC minimizing separately can select incompatible dial settings. Retaining the setting suffices only where matching entails installation and correct addition.
+N02,MC equality joins abstract rows. A missing physical edge between equal keys still satisfies the one-way base implication. The converse requires pasting.
+N03,MC one matching installed pair may have a surcharge. Equality of keys imposes no equation on charges. Additivity is a distinct axiom.
+N04,E two functions can share the same minimum at opposite endpoints. A nonconstant distance tariff separates them. Constant tariffs are the degenerate exception.
+N05,E a second nonconstant tariff can expose a previously clipped slope. Enlarging the original rate by the new allowance restores composition.
+N06,E a singleton and its envelope have identical summaries. A compensating cone can make new settings optimal only for the latter. Contact information is lost.
+N07,"W omit the all-zero limit from Cantor space. Every finite zero prescription extends. Without admissible commitments isolating it, finite tests need not reveal nonclosedness."
+N08,"W replace the compact domain by discrete naturals and forbid each point in succession. Every finite family leaves a point, although all sets are closed."
+N09,AU increasing finite requirements can force arbitrarily high prices with no finite infinite-price subset. Each cap still has its own strict-jump witness.
+N10,W forbid the ith program's diagonal bit upon convergence. Finite requirements remain satisfiable. A uniform program returning a point would contradict its own constraint.
+N11,TX spread one halting-stage conflict across an irredundant list whose cardinality grows with time. Checking any supplied finite list yields no global computable bound.
+N12,DE candidate policies rather than answers determine the obstruction size. One different world can defeat each policy even if final answers only conflict in pairs.
+N13,SA simulations can be concatenated only if earlier tests leave later tests callable. Two mutually disabling purchases can each solve a subpromise yet fail jointly.
+N14,"DE late receipts separate otherwise identical leaves. Without one, free evidence is pooled before purchases and the three-label cost bound applies. A constant receipt alone is removable."
+N15,"TX search concerns derivation. A sentence true in a particular model can fail in another model of the same theory, excluding a sound proof."
+N16,X attribute recovery can identify an applicant while authorization denies the requested action. The fact decoder supplies no permission.
+N17,G a persistent mode can be learned once and reused. Switching after the observation breaks that policy. Robustness under switching restricts back only if staying is legal.
+N18,"RA nearby warning about limiting strategies. A controller may accumulate a finite reserve before an irreversible discharge, with no single infinite delivery strategy. Finite-state implementation needs separate checking."
+N19,KC integer slopes reveal the next integral clipped profile. Raw substitution at a fractional rate can underpay despite exact identification of the requested price.
+N20,KC fractional band endpoints shift slope changes between integers. Testing only integer anchors misses the native minimum. Integral endpoints restore that reduction.
+N21,E even integral internal bands can use a nonintegral boundary as an active constraint. Integer anchor extremizers need admissible flat padding and explicit endpoint checks.
+N22,L successor simulation matches each successor with some mate. Two distinct labeled successors of a system match themselves under identity but fail cross-matching.
+N23,DE a split protecting the control index can also force each represented singleton closed. A two-history example needs additional incompatible fidelity constraints to exclude every faithful quotient.
+N24,G retaining a partial outcome function retains its domain and hence the supported edges. True support erasure also forgets that incidence.

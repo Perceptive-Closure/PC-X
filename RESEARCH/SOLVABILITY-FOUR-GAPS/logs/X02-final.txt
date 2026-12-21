@@ -1,0 +1,30 @@
+18bc904d7073df3536d9794f18b868b9a3de53bc e5812e2dfb5a0ff75baf589b27114f5cc57c51b75b7a288b8fe6330cd5787c42
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+test_all_branches_contribute_extensional_touch (test_x02.NonrectangularEvidenceTests.test_all_branches_contribute_extensional_touch) ... ok
+test_controls_match_preregistered_values_and_refinements (test_x02.NonrectangularEvidenceTests.test_controls_match_preregistered_values_and_refinements) ... ok
+test_exclusive_and_contradictory_domains (test_x02.NonrectangularEvidenceTests.test_exclusive_and_contradictory_domains) ... ok
+test_frozen_case_counts_and_unique_names (test_x02.NonrectangularEvidenceTests.test_frozen_case_counts_and_unique_names) ... ok
+test_kernel_drift_is_refused (test_x02.NonrectangularEvidenceTests.test_kernel_drift_is_refused) ... ok
+test_no_proper_closer_does_not_mean_inconsistent_evidence (test_x02.NonrectangularEvidenceTests.test_no_proper_closer_does_not_mean_inconsistent_evidence) ... ok
+test_partition_relabeling_is_extensional (test_x02.NonrectangularEvidenceTests.test_partition_relabeling_is_extensional) ... ok
+test_rectangular_budget_overflow_is_refused (test_x02.NonrectangularEvidenceTests.test_rectangular_budget_overflow_is_refused) ... ok
+test_refuses_unsupported_literal_and_cycle (test_x02.NonrectangularEvidenceTests.test_refuses_unsupported_literal_and_cycle) ... ok
+test_rejects_inadmissible_assignment_and_corrupt_signature (test_x02.NonrectangularEvidenceTests.test_rejects_inadmissible_assignment_and_corrupt_signature) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.062s
+
+OK
+
+exit 0
+['run.py', '--check', '--details', '../../scratch/detail.json']
+{
+  "details_bytes": 1250806,
+  "details_sha256": "1592f451b0bb64e0132b89d134995b2309659bbf90dc029c5edbed53469a0d92",
+  "protocol_sha256": "f2acf7b305fa6ec074113e337db2ef7539e89e8ab1bb8e0061cf2681df240225",
+  "schema": "pcx-exp-x02-evidence-v1",
+  "summary_sha256": "ccb25a914e8e8587004d25a3cba508d894af6ae05662a5ba6ee26179a5a0ea4f",
+  "x01_commit": "a52d45f1b8c0036b1a69b1fc024f95e48d4ce012"
+}
+
+exit 0

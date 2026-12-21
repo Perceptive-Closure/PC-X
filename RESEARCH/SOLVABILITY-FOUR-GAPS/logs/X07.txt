@@ -1,0 +1,14 @@
+06242b250a7041d40f2f6af32bd8a11742813891 645d37328284a7eeaa1d9403d6061da352214f7bc4c6f0860263de5138446159
+['-m', 'unittest', 'discover', '-s', 'tests', '-v']
+test_native_fields_requires_printed_identifiers_and_time (test_experiment.ExperimentTests.test_native_fields_requires_printed_identifiers_and_time) ... ok
+test_native_status_and_score_accounting (test_experiment.ExperimentTests.test_native_status_and_score_accounting) ... ok
+test_refuse_ambiguity_and_inconsistent_evidence (test_experiment.ExperimentTests.test_refuse_ambiguity_and_inconsistent_evidence) ... ok
+test_uniform_and_realized_minima (test_experiment.ExperimentTests.test_uniform_and_realized_minima) ... ok
+test_wrong_forecast_digest_and_time_rejected (test_experiment.ExperimentTests.test_wrong_forecast_digest_and_time_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.026s
+
+OK
+
+exit 0

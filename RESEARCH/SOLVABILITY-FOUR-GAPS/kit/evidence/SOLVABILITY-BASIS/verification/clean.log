@@ -1,0 +1,29 @@
+Windows AMD64 3.13.7 git version 2.49.0.windows.1
+Inputs and locks OK
+PASS pins 8 documents 3 seed 119 studies 28 claims 32
+Located 227 blocks
+aliases 110
+Counter({'result': 87, 'clause': 12, 'section': 8, 'alias': 3})
+links 33
+register 87
+headings 228
+objects 186
+recovery 121
+Counter({'X': 71, 'D': 45, 'C': 5})
+backup False E, ER, R ['1', 'INF', '1', '1', 'INF', 'INF', '1', 'INF'] ['1', 'INF', 'INF', '1', 'INF', 'INF', 'INF', 'INF'] ['1', '1', 'INF', '1', 'INF', '1', 'INF', 'INF']
+backup True E, ER, R ['1', 'INF', '1', '1', 'INF', 'INF', '1', 'INF'] ['1', 'INF', '3', '1', 'INF', 'INF', '3', 'INF'] ['1', '1', '3', '1', 'INF', '1', '3', 'INF']
+P01 15 partitions, 1 faithful, 0 also separating
+P06 9330 history and exposure pairs for d=1..5
+Stage III archived seal, 3 SHA-256 bindings, derived E-only signature agree
+inventory 62 unique complete records
+PASS independent H 14004, I 256, A 2048, B 229376, C 9, Cq 15
+'Shared.install' does not depend on any axioms
+'Shared.full' does not depend on any axioms
+'Shared.noPaste' does not depend on any axioms
+'Shared.noSum' does not depend on any axioms
+'Shared.localZero' does not depend on any axioms
+'Shared.compression' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Shared.sumBound' depends on axioms: [propext]
+PASS archived suite, historical subset and independent comparison with kit outputs
+No closing manifest yet
+PASS replay full

@@ -1,0 +1,87 @@
+[
+ [
+  "challenge",
+  "selection",
+  "held/selector/public.md"
+ ],
+ [
+  "pcsource",
+  "primary recovery",
+  "sources/pc/PC.md"
+ ],
+ [
+  "crosswalk",
+  "crosswalk",
+  "sources/crosswalk/README.md"
+ ],
+ [
+  "gap_rival",
+  "independent alternative",
+  "supplement/rival/rival.md"
+ ],
+ [
+  "gap_effective",
+  "joint selection obstruction",
+  "supplement/effective/first.md"
+ ],
+ [
+  "gap_unify",
+  "prior unification search",
+  "supplement/unify/first.md"
+ ],
+ [
+  "inherited_prover",
+  "PROVE",
+  "proof/B.csv"
+ ],
+ [
+  "inherited_attack",
+  "ATTACK",
+  "attack/B-lines.csv"
+ ],
+ [
+  "gap_proof",
+  "PROVE new",
+  "proof/new/integration.md"
+ ],
+ [
+  "gap_attack",
+  "ATTACK new",
+  "attack/new/integration.md"
+ ],
+ [
+  "inherited_verify",
+  "VERIFY",
+  "verify/B.csv"
+ ],
+ [
+  "inherited_prior",
+  "PRIOR",
+  "prior/B.csv"
+ ],
+ [
+  "gap_prior",
+  "PRIOR new",
+  "prior/new/integration.md"
+ ],
+ [
+  "gap_verify",
+  "VERIFY new",
+  "verify/new/integration.md"
+ ],
+ [
+  "primary_grid",
+  "primary",
+  "experiments/P/raw.json"
+ ],
+ [
+  "second_grid",
+  "reproduction",
+  "experiments/Q/raw.json"
+ ],
+ [
+  "repair_proof",
+  "PROVE v2",
+  "proof/new/repair.md"
+ ]
+]
